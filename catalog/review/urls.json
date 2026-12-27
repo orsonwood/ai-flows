@@ -524,6 +524,10 @@
       "http": 200,
       "flags": []
     },
+    "https://balsamiq.com/": {
+      "http": 200,
+      "flags": []
+    },
     "https://base44.com/": {
       "http": 200,
       "flags": []
@@ -1330,10 +1334,6 @@
       "http": 200,
       "flags": []
     },
-    "https://durofy.com/": {
-      "http": 200,
-      "flags": []
-    },
     "https://dust.tt/": {
       "http": 200,
       "flags": []
@@ -1589,6 +1589,10 @@
       "flags": [
         "request_failed"
       ]
+    },
+    "https://flowstep.ai/": {
+      "http": 200,
+      "flags": []
     },
     "https://flutterflow.io/": {
       "http": 200,
@@ -3371,12 +3375,9 @@
       "http": 200,
       "flags": []
     },
-    "https://mockup.photos/": {
+    "https://mockflow.com/": {
       "http": 200,
-      "finalHost": "canvy.com",
-      "flags": [
-        "host_changed"
-      ]
+      "flags": []
     },
     "https://modal.com": {
       "http": 403,
@@ -3719,6 +3720,10 @@
       "http": 200,
       "flags": []
     },
+    "https://openpencil.dev/": {
+      "http": 200,
+      "flags": []
+    },
     "https://openpipe.ai/": {
       "http": 200,
       "flags": []
@@ -3812,6 +3817,10 @@
       "flags": []
     },
     "https://pandas-ai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://paper.design/": {
       "http": 200,
       "flags": []
     },
@@ -4072,6 +4081,10 @@
       "flags": []
     },
     "https://pricepertoken.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://principleformac.com/": {
       "http": 200,
       "flags": []
     },
@@ -4786,6 +4799,10 @@
       "http": 200,
       "flags": []
     },
+    "https://stitch.google.com/": {
+      "http": 200,
+      "flags": []
+    },
     "https://storm.genie.stanford.edu/": {
       "http": null,
       "curlError": 35,
@@ -5122,6 +5139,10 @@
       "http": 200,
       "flags": []
     },
+    "https://uxpilot.ai/": {
+      "http": 200,
+      "flags": []
+    },
     "https://v0.dev/": {
       "http": 200,
       "finalHost": "v0.app",
@@ -5272,6 +5293,10 @@
       "flags": []
     },
     "https://weaviate.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://webflow.com/": {
       "http": 200,
       "flags": []
     },
@@ -5512,6 +5537,10 @@
       ]
     },
     "https://www.autotunellm.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.axure.com/": {
       "http": 200,
       "flags": []
     },
@@ -6391,6 +6420,10 @@
       "http": 200,
       "flags": []
     },
+    "https://www.protopie.io/": {
+      "http": 200,
+      "flags": []
+    },
     "https://www.qlik.com/": {
       "http": 404,
       "flags": [
@@ -6406,6 +6439,10 @@
       "flags": []
     },
     "https://www.recall.it/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.relume.ai/": {
       "http": 200,
       "flags": []
     },
@@ -6513,6 +6550,10 @@
         "review_page"
       ]
     },
+    "https://www.sketch.com/": {
+      "http": 200,
+      "flags": []
+    },
     "https://www.skyvern.com/": {
       "http": 200,
       "flags": []
@@ -6554,6 +6595,10 @@
       ]
     },
     "https://www.steve.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.subframe.com/": {
       "http": 200,
       "flags": []
     },
@@ -6675,6 +6720,10 @@
       "flags": []
     },
     "https://www.usemotion.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.uxpin.com/": {
       "http": 200,
       "flags": []
     },

@@ -1,5 +1,25 @@
 {
   "date": "2026-12-27",
+  "official": {
+    "kind": "product_pages",
+    "urls": [
+      "https://www.sketch.com/",
+      "https://www.uxpin.com/",
+      "https://www.protopie.io/",
+      "https://www.axure.com/",
+      "https://webflow.com/",
+      "https://www.relume.ai/",
+      "https://stitch.google.com/",
+      "https://uxpilot.ai/",
+      "https://paper.design/",
+      "https://principleformac.com/",
+      "https://mockflow.com/",
+      "https://balsamiq.com/",
+      "https://www.subframe.com/",
+      "https://flowstep.ai/",
+      "https://openpencil.dev/"
+    ]
+  },
   "base": {
     "url": "https://github.com/orsonwood/ai-flows/tree/v0.0.0",
     "sha256": "11ab8cde3aa79f6d291ea05d1e6860ed827f8ed5697f609e4bbfafa849f5bec5"

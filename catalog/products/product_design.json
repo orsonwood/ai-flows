@@ -1,48 +1,168 @@
 [
   {
-    "id": "anima",
-    "name": "Anima",
-    "type": null,
+    "id": "axure",
+    "name": "Axure RP",
+    "type": "tool",
     "category": "product_design",
     "rule": "curated",
-    "status": "candidate",
-    "url": "https://www.animaapp.com/",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "prototype",
+        "source": "https://www.axure.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "logic",
+        "source": "https://www.axure.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "wireframe",
+        "source": "https://www.axure.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "interaction",
+      "decision": "core",
+      "output": "Прототип с ветвлением и состояниями",
+      "controls": "События, переменные и условия позволяют описывать поведение сложной формы.",
+      "handoff": "Публикация прототипа и спецификаций в Axure Cloud.",
+      "access": "Настольный редактор по подписке с облачной публикацией. Пробный период — 30 дней.",
+      "limits": "Подходит для согласования логики. Доступ в облако сам по себе не даёт прав редактора.",
+      "sources": {
+        "features": "https://www.axure.com/",
+        "plans": "https://www.axure.com/pricing",
+        "terms": "https://www.axure.com/license",
+        "privacy": "https://www.axure.com/privacy",
+        "news": "https://www.axure.com/changelog",
+        "details": "https://www.axure.com/download"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.axure.com/",
     "flags": [],
     "refs": [
       {
-        "source": "awesome",
-        "key": "anima",
-        "name": "Anima",
-        "label": "code-generation-and-development",
-        "sub": "development-tools",
-        "url": "https://www.animaapp.com/"
+        "source": "official",
+        "key": "axure",
+        "name": "Axure RP",
+        "label": "product_design",
+        "url": "https://www.axure.com/"
       }
     ]
   },
   {
-    "id": "bubble",
-    "name": "Bubble",
-    "type": "platform",
+    "id": "balsamiq",
+    "name": "Balsamiq",
+    "type": "tool",
     "category": "product_design",
-    "rule": "prototype",
-    "status": "candidate",
-    "url": "https://bubble.io/",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "wireframe",
+        "source": "https://balsamiq.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://balsamiq.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "screen_flow",
+        "source": "https://balsamiq.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ux",
+      "decision": "core",
+      "output": "Черновые экраны с переходами",
+      "controls": "Упрощённые элементы помогают обсуждать структуру. Из каркасов можно собрать кликабельный прототип.",
+      "handoff": "Обсуждение прототипа по ссылке и работа с ИИ-помощником через MCP.",
+      "access": "Браузер. Пробный доступ на 14 календарных дней, далее оплата за редакторов.",
+      "limits": "Черновой прототип проверяет структуру сценария. Для детальной визуальной системы нужен другой этап.",
+      "sources": {
+        "features": "https://balsamiq.com/",
+        "plans": "https://balsamiq.com/pricing/",
+        "terms": "https://balsamiq.com/legal/",
+        "privacy": "https://balsamiq.com/legal/",
+        "news": "https://balsamiq.com/blog/introducing-prototyping/",
+        "details": "https://balsamiq.com/product/prototypes/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://balsamiq.com/",
     "flags": [],
     "refs": [
       {
-        "source": "base",
-        "key": "bubble",
-        "name": "Bubble",
+        "source": "official",
+        "key": "balsamiq",
+        "name": "Balsamiq",
         "label": "product_design",
-        "vendor": "Bubble"
+        "url": "https://balsamiq.com/"
+      }
+    ]
+  },
+  {
+    "id": "design-os-studio",
+    "name": "DESIGN:OS Studio",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://jangtrinh.github.io/design-os-studio/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
       },
       {
+        "capability": "fig_edit",
+        "source": "https://jangtrinh.github.io/design-os-studio/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "reserve",
+      "output": "Локальная правка файла .fig",
+      "controls": "Панель слоёв и инспектор, работа через MCP и командную строку.",
+      "handoff": "Чтение и запись .fig. Разработчик указывает известные потери форматирования.",
+      "access": "Локальное приложение. Бесплатно по лицензии PolyForm Shield.",
+      "limits": "Оставить в резерве для обмена .fig до уточнения сохранности структуры и условий лицензии.",
+      "sources": {
+        "features": "https://jangtrinh.github.io/design-os-studio/",
+        "plans": "https://jangtrinh.github.io/design-os-studio/",
+        "terms": "https://github.com/jangtrinh/design-os-studio/blob/main/LICENSE",
+        "news": "https://github.com/jangtrinh/design-os-studio/blob/main/CHANGELOG.md"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://jangtrinh.github.io/design-os-studio/",
+    "flags": [],
+    "refs": [
+      {
         "source": "awesome",
-        "key": "bubble",
-        "name": "Bubble",
-        "label": "no-code-low-code-ai",
-        "sub": "ai-app-builders",
-        "url": "https://bubble.io/"
+        "key": "design-os-studio",
+        "name": "DESIGN:OS Studio",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://jangtrinh.github.io/design-os-studio/"
       }
     ]
   },
@@ -51,8 +171,54 @@
     "name": "Figma",
     "type": "platform",
     "category": "product_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://www.figma.com/design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://www.figma.com/design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://www.figma.com/design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://www.figma.com/design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "core",
+      "output": "Командный макет и библиотека компонентов",
+      "controls": "Варианты компонентов, стили и прототип в общем файле.",
+      "handoff": "Dev Mode и MCP передают разработчику контекст макета.",
+      "access": "Браузер и приложение. В Starter есть бесплатные черновики.",
+      "limits": "Права редактора, Dev Mode и лимиты ИИ зависят от места и тарифа.",
+      "sources": {
+        "features": "https://www.figma.com/design/",
+        "plans": "https://www.figma.com/pricing/",
+        "terms": "https://www.figma.com/legal/",
+        "privacy": "https://www.figma.com/legal/",
+        "news": "https://www.figma.com/release-notes/",
+        "statusPage": "https://status.figma.com/",
+        "details": "https://www.figma.com/dev-mode/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://www.figma.com/",
     "flags": [],
     "refs": [
@@ -81,12 +247,116 @@
     ]
   },
   {
+    "id": "flowstep",
+    "name": "Flowstep",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "code"
+    ],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://flowstep.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ai_ui",
+        "source": "https://flowstep.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "screen_flow",
+        "source": "https://flowstep.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://flowstep.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "code_ui",
+      "decision": "specialist",
+      "output": "Редизайн существующего продукта с помощью ИИ",
+      "controls": "Импорт продукта, ручное редактирование и работа с помощником на одном холсте.",
+      "handoff": "Сервис описывает передачу в код. На Starter есть копирование в Figma.",
+      "access": "Браузер. На Free до трёх сообщений в день и 20 в месяц.",
+      "limits": "Многоэкранный режим и число проектов на бесплатном плане ограничены.",
+      "sources": {
+        "features": "https://flowstep.ai/",
+        "plans": "https://flowstep.ai/pricing",
+        "terms": "https://flowstep.ai/terms-of-use",
+        "privacy": "https://flowstep.ai/privacy-policy",
+        "news": "https://flowstep.ai/docs/changelog"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://flowstep.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "flowstep",
+        "name": "Flowstep",
+        "label": "product_design",
+        "url": "https://flowstep.ai/"
+      }
+    ]
+  },
+  {
     "id": "framer",
     "name": "Framer",
-    "type": null,
+    "type": "platform",
     "category": "product_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "layout_web",
+        "source": "https://www.framer.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "publish_site",
+        "source": "https://www.framer.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ai_ui",
+        "source": "https://www.framer.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "site",
+      "decision": "core",
+      "output": "Адаптивная страница с публикацией",
+      "controls": "Вручную меняются компоненты, точки перелома, типографика и эффекты.",
+      "handoff": "Размещение на Framer и подключение своего домена на подходящем плане.",
+      "access": "Веб. План Free включает адрес на домене Framer. Для своего домена сверять выбранный тариф.",
+      "limits": "Для рабочего сайта проверить домен, полосу пропускания и объём контента.",
+      "sources": {
+        "features": "https://www.framer.com/",
+        "plans": "https://www.framer.com/pricing",
+        "terms": "https://www.framer.com/legal/terms-of-service/",
+        "privacy": "https://www.framer.com/legal/privacy-statement/",
+        "news": "https://www.framer.com/updates/",
+        "statusPage": "https://www.framerstatus.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://www.framer.com/",
     "flags": [],
     "refs": [
@@ -110,10 +380,53 @@
   {
     "id": "magic-patterns",
     "name": "Magic Patterns",
-    "type": null,
+    "type": "service",
     "category": "product_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_ui",
+        "source": "https://www.magicpatterns.com/product/ai-prototype-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://www.magicpatterns.com/product/ai-prototype-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://www.magicpatterns.com/product/ai-prototype-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://www.magicpatterns.com/product/ai-prototype-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ai",
+      "decision": "core",
+      "output": "Интерактивный прототип по требованиям",
+      "controls": "Описание, скриншот или требования к продукту можно связать с дизайн-системой.",
+      "handoff": "Заявлены экспорт в Figma и передача кода.",
+      "access": "Веб, бесплатный старт и расход кредитов.",
+      "limits": "Для закрытых проектов отдельно проверить видимость, доступ к экспорту и квоту.",
+      "sources": {
+        "features": "https://www.magicpatterns.com/product/ai-prototype-generator",
+        "plans": "https://www.magicpatterns.com/pricing",
+        "privacy": "https://trust.magicpatterns.com/",
+        "news": "https://www.magicpatterns.com/changelog"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://magicpatterns.com/",
     "flags": [
       "request_failed"
@@ -131,10 +444,51 @@
   {
     "id": "miro",
     "name": "Miro",
-    "type": null,
+    "type": "platform",
     "category": "product_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "wireframe",
+        "source": "https://miro.com/prototyping/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://miro.com/prototyping/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "diagram",
+        "source": "https://miro.com/prototyping/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ux",
+      "decision": "specialist",
+      "output": "Согласованный командой сценарий и прототип",
+      "controls": "Совместная доска, схемы и ранние интерактивные прототипы.",
+      "handoff": "Передача команде через общую доску. Дальнейшую отрисовку можно вынести в редактор интерфейсов.",
+      "access": "Веб. На Free редактируются три последние доски.",
+      "limits": "Проверять доступ к функциям прототипирования и лимиты ИИ отдельно от досок.",
+      "sources": {
+        "features": "https://miro.com/prototyping/",
+        "plans": "https://miro.com/pricing/",
+        "terms": "https://miro.com/legal/terms-of-service/",
+        "privacy": "https://miro.com/legal/privacy-policy/",
+        "news": "https://miro.com/whats-new/",
+        "statusPage": "https://status.miro.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://miro.com/",
     "flags": [
       "request_failed",
@@ -151,53 +505,107 @@
     ]
   },
   {
-    "id": "mockup-photos",
-    "name": "Mockup Photos",
-    "type": null,
+    "id": "mockflow",
+    "name": "MockFlow",
+    "type": "platform",
     "category": "product_design",
     "rule": "curated",
-    "status": "candidate",
-    "url": "https://mockup.photos/",
-    "flags": [
-      "host_changed"
+    "secondaryCategories": [
+      "documents"
     ],
-    "refs": [
+    "capabilities": [
       {
-        "source": "awesome",
-        "key": "mockup-photos",
-        "name": "Mockup Photos",
-        "label": "creativity-and-design",
-        "sub": "design-tools",
-        "url": "https://mockup.photos/"
+        "capability": "wireframe",
+        "source": "https://mockflow.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "diagram",
+        "source": "https://mockflow.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "screen_flow",
+        "source": "https://mockflow.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
       }
-    ]
-  },
-  {
-    "id": "next-ai-draw-io",
-    "name": "Next AI Draw.io",
-    "type": null,
-    "category": "product_design",
-    "rule": "curated",
-    "status": "candidate",
-    "url": "https://next-ai-drawio.jiang.jp/",
+    ],
+    "designReview": {
+      "role": "ux",
+      "decision": "specialist",
+      "output": "Каркас интерфейса и описание сценария на доске",
+      "controls": "Виджеты, наборы элементов интерфейса, совместная работа над структурой экранов.",
+      "handoff": "Схемы и экранные формы обсуждаются в одном пространстве.",
+      "access": "Браузер. В бесплатном Basic три доски и один классический проект WireframePro.",
+      "limits": "У Basic есть ограничения импорта и подключения сторонних инструментов. Для проработки деталей может потребоваться другой редактор.",
+      "sources": {
+        "features": "https://mockflow.com/",
+        "plans": "https://mockflow.com/docs/what-the-basic-plan-includes",
+        "terms": "https://mockflow.com/legal/terms",
+        "privacy": "https://mockflow.com/legal/privacy",
+        "news": "https://mockflow.com/changelog",
+        "details": "https://mockflow.com/pricing/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://mockflow.com/",
     "flags": [],
     "refs": [
       {
-        "source": "bible",
-        "key": "next-ai-draw-io",
-        "name": "Next AI Draw.io",
-        "label": "image-generation",
-        "url": "https://next-ai-drawio.jiang.jp/"
+        "source": "official",
+        "key": "mockflow",
+        "name": "MockFlow",
+        "label": "product_design",
+        "url": "https://mockflow.com/"
       }
     ]
   },
   {
     "id": "onlook",
     "name": "Onlook",
-    "type": null,
+    "type": "developer_tool",
     "category": "product_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [
+      "code"
+    ],
+    "capabilities": [
+      {
+        "capability": "visual_code",
+        "source": "https://www.onlook.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_edit",
+        "source": "https://www.onlook.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "code_ui",
+      "decision": "core",
+      "output": "Визуальные изменения существующего проекта React",
+      "controls": "Редактор работает с компонентами, токенами и структурой проекта.",
+      "handoff": "Изменения относятся к самому коду. Указана работа с Claude и Codex.",
+      "access": "Локальный редактор для Mac и Windows, бесплатный вход.",
+      "limits": "Нужен совместимый проект. Стоимость внешнего ИИ учитывать отдельно.",
+      "sources": {
+        "features": "https://www.onlook.com/",
+        "plans": "https://www.onlook.com/",
+        "terms": "https://www.onlook.com/terms-of-service",
+        "privacy": "https://www.onlook.com/privacy-policy",
+        "news": "https://github.com/onlook-dev/onlook",
+        "details": "https://www.onlook.com/features/ai"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://onlook.com/",
     "flags": [],
     "refs": [
@@ -211,12 +619,179 @@
     ]
   },
   {
-    "id": "pen",
-    "name": "Pen.dev",
-    "type": null,
+    "id": "openpencil",
+    "name": "OpenPencil",
+    "type": "tool",
     "category": "product_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://openpencil.dev/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "fig_edit",
+        "source": "https://openpencil.dev/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "diagram",
+        "source": "https://openpencil.dev/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "specialist",
+      "output": "Локальный редактор макетов с открытым кодом",
+      "controls": "Открывает файлы Figma. Слоями можно управлять вручную или через ИИ-помощника.",
+      "handoff": "Есть MCP, доски и импорт схем draw.io. Допускается самостоятельное размещение.",
+      "access": "Локальный редактор и облако. Облачный Free включает 300 МБ.",
+      "limits": "Самостоятельный проект. Совместимость с файлами .pen по сходству названий не предполагается.",
+      "sources": {
+        "features": "https://openpencil.dev/",
+        "plans": "https://openpencil.dev/cloud/",
+        "terms": "https://openpencil.dev/cloud/legal/terms",
+        "privacy": "https://openpencil.dev/cloud/legal/privacy",
+        "news": "https://github.com/open-pencil/open-pencil"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://openpencil.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "openpencil",
+        "name": "OpenPencil",
+        "label": "product_design",
+        "url": "https://openpencil.dev/"
+      }
+    ]
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "code"
+    ],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://paper.design/docs/mcp",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "html_import",
+        "source": "https://paper.design/docs/mcp",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "visual_code",
+        "source": "https://paper.design/docs/mcp",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://paper.design/docs/mcp",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "code_ui",
+      "decision": "core",
+      "output": "Редактируемый холст на HTML и CSS",
+      "controls": "HTML из файла или браузера можно превратить в слои и править вручную.",
+      "handoff": "MCP даёт помощникам доступ к макету. Выделенный фрагмент можно перевести в код.",
+      "access": "Веб и приложение. В бесплатном плане доступно до 100 вызовов MCP в неделю.",
+      "limits": "Слои HTML и CSS сами по себе не подтверждают готовность приложения или совместимость с конкретной библиотекой.",
+      "sources": {
+        "features": "https://paper.design/docs/mcp",
+        "plans": "https://paper.design/pricing",
+        "terms": "https://paper.design/legal/tos",
+        "privacy": "https://paper.design/legal/privacy",
+        "news": "https://paper.design/build-log",
+        "details": "https://paper.design/docs/paste/html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://paper.design/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "paper",
+        "name": "Paper",
+        "label": "product_design",
+        "url": "https://paper.design/"
+      }
+    ]
+  },
+  {
+    "id": "pen",
+    "name": "pen.dev",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "aliases": [
+      "Pencil.dev",
+      "Pencil"
+    ],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://www.pen.dev/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://www.pen.dev/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ai_ui",
+        "source": "https://www.pen.dev/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "core",
+      "output": "Редактируемый макет в файле .pen",
+      "controls": "ИИ и ручная правка на одном холсте. Компоненты можно переиспользовать.",
+      "handoff": "Внешний помощник подключается по MCP. Доступны совместный просмотр и обсуждение.",
+      "access": "Приложение, веб или подключение в IDE. Бесплатный редактор и пять дней работы с помощником в месяц на Free.",
+      "limits": "Встроенные функции ИИ ограничены тарифом. У внешнего помощника свои условия.",
+      "sources": {
+        "features": "https://www.pen.dev/",
+        "plans": "https://www.pen.dev/pricing",
+        "terms": "https://www.pen.dev/terms-of-use",
+        "privacy": "https://www.pen.dev/privacy-policy",
+        "news": "https://www.pen.dev/changelog",
+        "details": "https://docs.pen.dev/getting-started/ai-integration",
+        "alias": "https://pencil.dev/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://pen.dev/",
     "flags": [],
     "refs": [
@@ -232,10 +807,61 @@
   {
     "id": "penpot",
     "name": "Penpot",
-    "type": "tool",
+    "type": "platform",
     "category": "product_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://penpot.app/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://penpot.app/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://penpot.app/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "layout_web",
+        "source": "https://penpot.app/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://penpot.app/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "core",
+      "output": "Макет с сетками, токенами и общими компонентами",
+      "controls": "Flex и Grid позволяют задать поведение блоков при изменении размера.",
+      "handoff": "Разработчик получает CSS и SVG. Есть подключение через MCP.",
+      "access": "Бесплатный облачный план или собственная установка.",
+      "limits": "При размещении на своём сервере остаются расходы на инфраструктуру.",
+      "sources": {
+        "features": "https://penpot.app/",
+        "plans": "https://penpot.app/pricing",
+        "terms": "https://penpot.app/terms",
+        "privacy": "https://penpot.app/privacy-policy",
+        "news": "https://penpot.app/release-notes",
+        "details": "https://penpot.app/code"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://penpot.app/",
     "flags": [],
     "refs": [
@@ -250,12 +876,409 @@
     ]
   },
   {
+    "id": "principle",
+    "name": "Principle",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "prototype",
+        "source": "https://principleformac.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "motion",
+        "source": "https://principleformac.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "screen_flow",
+        "source": "https://principleformac.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "interaction",
+      "decision": "specialist",
+      "output": "Прототип движения и переходов интерфейса",
+      "controls": "Анимация между состояниями одного экрана или в сценарии из нескольких экранов.",
+      "handoff": "Импорт из Figma и Sketch. Повторный импорт объединяет изменения. Есть показ по веб-ссылке.",
+      "access": "Редактор для Mac. Пробный период — 14 дней фактического использования, затем лицензия на компьютер.",
+      "limits": "Для обновлений после первого года потребуется продление. На других платформах доступен просмотр.",
+      "sources": {
+        "features": "https://principleformac.com/",
+        "plans": "https://principleformac.com/pricing.html",
+        "news": "https://www.principleformac.com/changeLog.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://principleformac.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "principle",
+        "name": "Principle",
+        "label": "product_design",
+        "url": "https://principleformac.com/"
+      }
+    ]
+  },
+  {
+    "id": "protopie",
+    "name": "ProtoPie",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "prototype",
+        "source": "https://www.protopie.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "devices",
+        "source": "https://www.protopie.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "interaction",
+      "decision": "core",
+      "output": "Прототип поведения на нескольких устройствах",
+      "controls": "Взаимодействия, переходы и обмен событиями между устройствами.",
+      "handoff": "Есть импорт из Figma и интерфейс MCP.",
+      "access": "Studio и облако. На Free можно сохранить два прототипа в облаке, до восьми сцен в каждом.",
+      "limits": "Для связки устройств проверять состав плана и требования к дополнительным приложениям.",
+      "sources": {
+        "features": "https://www.protopie.io/",
+        "plans": "https://www.protopie.io/plans",
+        "terms": "https://www.protopie.io/legal",
+        "privacy": "https://www.protopie.io/legal",
+        "news": "https://www.protopie.io/blog/protopie-mcp-official"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.protopie.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "protopie",
+        "name": "ProtoPie",
+        "label": "product_design",
+        "url": "https://www.protopie.io/"
+      }
+    ]
+  },
+  {
+    "id": "relume",
+    "name": "Relume",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "layout_web",
+        "source": "https://www.relume.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "publish_site",
+        "source": "https://www.relume.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://www.relume.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "site",
+      "decision": "specialist",
+      "output": "Маркетинговый сайт из готовых компонентов",
+      "controls": "Блоки страницы собираются из адаптивной библиотеки.",
+      "handoff": "Собственная публикация или передача в Figma, Webflow и React.",
+      "access": "Веб. Есть бесплатный план.",
+      "limits": "Выбор для маркетинговых страниц. Уточнить доступ к библиотеке, экспорту и лицензии компонентов.",
+      "sources": {
+        "features": "https://www.relume.ai/",
+        "plans": "https://www.relume.ai/pricing",
+        "terms": "https://www.relume.ai/legal/terms",
+        "privacy": "https://www.relume.ai/legal/privacy-policy",
+        "news": "https://www.relume.ai/whats-new",
+        "details": "https://www.relume.ai/legal/licensing-agreement"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.relume.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "relume",
+        "name": "Relume",
+        "label": "product_design",
+        "url": "https://www.relume.ai/"
+      }
+    ]
+  },
+  {
+    "id": "sketch",
+    "name": "Sketch",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://www.sketch.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://www.sketch.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://www.sketch.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://www.sketch.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "core",
+      "output": "Макет и прототип в экосистеме Mac",
+      "controls": "Редактирование в приложении для Mac, библиотеки общих элементов.",
+      "handoff": "Просмотр, комментарии и инспекция доступны через браузер.",
+      "access": "Пробный доступ на 30 дней. Далее подписка или лицензия для Mac.",
+      "limits": "Для создания и редактирования нужен совместимый Mac. Возможности лицензии и подписки различаются.",
+      "sources": {
+        "features": "https://www.sketch.com/",
+        "plans": "https://www.sketch.com/pricing/",
+        "terms": "https://www.sketch.com/legal/",
+        "privacy": "https://www.sketch.com/privacy/",
+        "news": "https://www.sketch.com/changelog/",
+        "statusPage": "https://status.sketch.com/",
+        "details": "https://www.sketch.com/docs/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.sketch.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "sketch",
+        "name": "Sketch",
+        "label": "product_design",
+        "url": "https://www.sketch.com/"
+      }
+    ]
+  },
+  {
+    "id": "stitch",
+    "name": "Google Stitch",
+    "type": "service",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_ui",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_edit",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ai",
+      "decision": "core",
+      "output": "Варианты интерфейса из текстового описания",
+      "controls": "Вариации экранов и уточнения на холсте. Допускаются исходные файлы и голосовые команды.",
+      "handoff": "Google описывает передачу в Antigravity и демонстрацию через AI Studio.",
+      "access": "Веб-сервис Google Labs с квотами.",
+      "limits": "Текущая квота и коммерческие условия для конкретного аккаунта не подтверждены. Данные форума не использовать в смете.",
+      "sources": {
+        "features": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/",
+        "plans": "https://discuss.ai.google.dev/t/request-for-a-higher-stitch-daily-credit-limit/210687",
+        "terms": "https://policies.google.com/terms",
+        "privacy": "https://policies.google.com/privacy",
+        "news": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-updates/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://stitch.google.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "stitch",
+        "name": "Google Stitch",
+        "label": "product_design",
+        "url": "https://stitch.google.com/"
+      }
+    ]
+  },
+  {
+    "id": "subframe",
+    "name": "Subframe",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "code"
+    ],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://docs.subframe.com/design/code-mode/overview",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_code",
+        "source": "https://docs.subframe.com/design/code-mode/overview",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://docs.subframe.com/design/code-mode/overview",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://docs.subframe.com/design/code-mode/overview",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "code_ui",
+      "decision": "specialist",
+      "output": "Редактируемый дизайн с экспортом React",
+      "controls": "В режиме экспорта можно менять элементы холста и видеть соответствующие изменения кода.",
+      "handoff": "React, синхронизация компонентов, подключение через CLI и MCP.",
+      "access": "На Free доступен один проект, страницы и прототипы без ограничения.",
+      "limits": "Права и оплата зависят от команды. Для работы ИИ используются отдельные кредиты.",
+      "sources": {
+        "features": "https://docs.subframe.com/design/code-mode/overview",
+        "plans": "https://docs.subframe.com/admin/pricing-and-plans",
+        "privacy": "https://policies.subframe.com/privacy",
+        "news": "https://www.subframe.com/changelog",
+        "details": "https://docs.subframe.com/agent/mcp-server",
+        "app": "https://app.subframe.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.subframe.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "subframe",
+        "name": "Subframe",
+        "label": "product_design",
+        "url": "https://www.subframe.com/"
+      }
+    ]
+  },
+  {
     "id": "uizard",
     "name": "Uizard",
-    "type": null,
+    "type": "service",
     "category": "product_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_ui",
+        "source": "https://uizard.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "wireframe",
+        "source": "https://uizard.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_edit",
+        "source": "https://uizard.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://uizard.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ai",
+      "decision": "reserve",
+      "output": "Экраны по эскизу или скриншоту",
+      "controls": "Перевод наброска в доступный для редактирования интерфейс.",
+      "handoff": "В справке указаны PNG, JPG, PDF и SVG.",
+      "access": "Браузер, есть бесплатный план.",
+      "limits": "Для включения в основной набор не хватает свежего подтверждения развития. Экспорт картинки не гарантирует сохранение компонентов.",
+      "sources": {
+        "features": "https://uizard.io/",
+        "plans": "https://uizard.io/pricing/",
+        "terms": "https://uizard.io/terms-of-service/",
+        "privacy": "https://uizard.io/privacy/",
+        "news": "https://uizard.io/blog/",
+        "details": "https://support.uizard.io/en/articles/6380330-exporting-projects"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://uizard.io/",
     "flags": [
       "request_failed"
@@ -286,12 +1309,231 @@
     ]
   },
   {
-    "id": "whimsical-ai",
-    "name": "Whimsical AI",
-    "type": null,
+    "id": "ux-pilot",
+    "name": "UX Pilot",
+    "type": "service",
     "category": "product_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_ui",
+        "source": "https://uxpilot.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "wireframe",
+        "source": "https://uxpilot.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "screen_flow",
+        "source": "https://uxpilot.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_edit",
+        "source": "https://uxpilot.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ai",
+      "decision": "core",
+      "output": "Серия связанных экранов из требований к продукту",
+      "controls": "Можно начать с описания, снимка экрана или компонентов Figma. Сервис предлагает варианты и связывает экраны.",
+      "handoff": "Описаны работа с Figma и продолжение редактирования в UX Pilot.",
+      "access": "Браузер. На Free один проект и 80 стартовых кредитов.",
+      "limits": "Стартовый пакет не означает ежемесячное пополнение. Экспорт в Figma и код указан для Pro.",
+      "sources": {
+        "features": "https://uxpilot.ai/",
+        "plans": "https://uxpilot.ai/plans",
+        "terms": "https://uxpilot.ai/terms",
+        "privacy": "https://uxpilot.ai/privacy",
+        "news": "https://uxpilot.ai/glide",
+        "details": "https://uxpilot.ai/ai-instructions"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://uxpilot.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "ux-pilot",
+        "name": "UX Pilot",
+        "label": "product_design",
+        "url": "https://uxpilot.ai/"
+      }
+    ]
+  },
+  {
+    "id": "uxpin",
+    "name": "UXPin",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "code"
+    ],
+    "capabilities": [
+      {
+        "capability": "ui_edit",
+        "source": "https://www.uxpin.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "systems",
+        "source": "https://www.uxpin.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "prototype",
+        "source": "https://www.uxpin.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "visual_code",
+        "source": "https://www.uxpin.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ui",
+      "decision": "core",
+      "output": "Прототип из компонентов React",
+      "controls": "Merge позволяет проектировать на компонентах команды и менять их свойства.",
+      "handoff": "Синхронизация библиотек из Git, Storybook или npm.",
+      "access": "Веб-платформа с пробным доступом.",
+      "limits": "Для сценария с собственной библиотекой проверить доступ к Merge и поддерживаемый способ синхронизации.",
+      "sources": {
+        "features": "https://www.uxpin.com/",
+        "plans": "https://www.uxpin.com/pricing",
+        "terms": "https://www.uxpin.com/tos",
+        "privacy": "https://www.uxpin.com/privacy",
+        "news": "https://www.uxpin.com/changelog",
+        "statusPage": "https://status.uxpin.com/",
+        "details": "https://www.uxpin.com/merge"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.uxpin.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "uxpin",
+        "name": "UXPin",
+        "label": "product_design",
+        "url": "https://www.uxpin.com/"
+      }
+    ]
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "code"
+    ],
+    "capabilities": [
+      {
+        "capability": "layout_web",
+        "source": "https://webflow.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "publish_site",
+        "source": "https://webflow.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "site",
+      "decision": "core",
+      "output": "Сайт со структурированным контентом",
+      "controls": "Визуальная вёрстка и управление коллекциями CMS.",
+      "handoff": "Публикация в Webflow, ведение контента в CMS.",
+      "access": "Веб. Есть бесплатный Starter с ограничениями на публикацию и объём контента.",
+      "limits": "Сопоставлять условия площадки и рабочей области отдельно. Проверять домен и лимиты CMS.",
+      "sources": {
+        "features": "https://webflow.com/",
+        "plans": "https://webflow.com/pricing",
+        "terms": "https://webflow.com/legal/terms",
+        "privacy": "https://webflow.com/legal/privacy",
+        "news": "https://webflow.com/updates",
+        "statusPage": "https://status.webflow.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://webflow.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "webflow",
+        "name": "Webflow",
+        "label": "product_design",
+        "url": "https://webflow.com/"
+      }
+    ]
+  },
+  {
+    "id": "whimsical-ai",
+    "name": "Whimsical",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "wireframe",
+        "source": "https://whimsical.com/ai",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "diagram",
+        "source": "https://whimsical.com/ai",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "ux",
+      "decision": "specialist",
+      "output": "Пользовательский путь и каркас экранов",
+      "controls": "Схемы, связи и каркасы можно редактировать на доске.",
+      "handoff": "Внешний ИИ-помощник может создавать и изменять объекты доски.",
+      "access": "Веб, бесплатный план.",
+      "limits": "Помощник подключается отдельно. Не считать каркас полноценной дизайн-системой.",
+      "sources": {
+        "features": "https://whimsical.com/ai",
+        "plans": "https://whimsical.com/pricing",
+        "terms": "https://whimsical.com/terms",
+        "privacy": "https://whimsical.com/privacy",
+        "statusPage": "https://status.whimsical.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://whimsical.com/ai",
     "flags": [
       "request_failed"

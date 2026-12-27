@@ -150,26 +150,6 @@
     ]
   },
   {
-    "id": "design-os-studio",
-    "name": "DESIGN:OS Studio",
-    "type": null,
-    "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
-    "url": "https://jangtrinh.github.io/design-os-studio/",
-    "flags": [],
-    "refs": [
-      {
-        "source": "awesome",
-        "key": "design-os-studio",
-        "name": "DESIGN:OS Studio",
-        "label": "creativity-and-design",
-        "sub": "design-tools",
-        "url": "https://jangtrinh.github.io/design-os-studio/"
-      }
-    ]
-  },
-  {
     "id": "editableimage",
     "name": "EditableImage",
     "type": null,

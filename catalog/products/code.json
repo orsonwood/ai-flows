@@ -526,6 +526,60 @@
     ]
   },
   {
+    "id": "anima",
+    "name": "Anima",
+    "type": "developer_tool",
+    "category": "code",
+    "rule": "curated",
+    "secondaryCategories": [
+      "product_design"
+    ],
+    "capabilities": [
+      {
+        "capability": "ui_code",
+        "source": "https://www.animaapp.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_export",
+        "source": "https://www.animaapp.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "handoff",
+      "decision": "related",
+      "output": "Код из готового дизайна",
+      "controls": "Преобразует макет из Figma в код. Подходит для этапа реализации.",
+      "handoff": "Заявлены React и HTML, работа через плагин и API.",
+      "access": "Плагин и веб. Есть бесплатные генерации с лимитами.",
+      "limits": "Разделять генерацию кода и автономный выпуск приложения.",
+      "sources": {
+        "features": "https://www.animaapp.com/",
+        "plans": "https://www.animaapp.com/pricing/",
+        "terms": "https://www.animaapp.com/tos/TOS.pdf",
+        "privacy": "https://docs.animaapp.com/docs/training-data-and-privacy",
+        "news": "https://www.animaapp.com/changelog"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.animaapp.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "anima",
+        "name": "Anima",
+        "label": "code-generation-and-development",
+        "sub": "development-tools",
+        "url": "https://www.animaapp.com/"
+      }
+    ]
+  },
+  {
     "id": "anyscale",
     "name": "Anyscale",
     "type": "developer_tool",
@@ -1129,6 +1183,68 @@
         "name": "Browserbase",
         "label": "agents",
         "url": "https://www.browserbase.com/"
+      }
+    ]
+  },
+  {
+    "id": "bubble",
+    "name": "Bubble",
+    "type": "platform",
+    "category": "code",
+    "rule": "curated",
+    "secondaryCategories": [
+      "product_design"
+    ],
+    "capabilities": [
+      {
+        "capability": "app_builder",
+        "source": "https://bubble.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ui_edit",
+        "source": "https://bubble.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "handoff",
+      "decision": "related",
+      "output": "Работающее веб- или мобильное приложение",
+      "controls": "Визуальный редактор объединяет интерфейс и логику приложения.",
+      "handoff": "Публикация приложения на платформе Bubble.",
+      "access": "Веб. Разработка доступна бесплатно, запуск на платном плане.",
+      "limits": "Для сметы требуется профиль нагрузки и способ запуска.",
+      "sources": {
+        "features": "https://bubble.io/",
+        "plans": "https://bubble.io/pricing",
+        "terms": "https://bubble.io/terms",
+        "privacy": "https://bubble.io/privacy",
+        "news": "https://bubble.io/releases",
+        "statusPage": "https://status.bubble.io/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://bubble.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "bubble",
+        "name": "Bubble",
+        "label": "product_design",
+        "vendor": "Bubble"
+      },
+      {
+        "source": "awesome",
+        "key": "bubble",
+        "name": "Bubble",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://bubble.io/"
       }
     ]
   },

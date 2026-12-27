@@ -464,26 +464,6 @@
     ]
   },
   {
-    "id": "durofy",
-    "name": "Durofy",
-    "type": null,
-    "category": "image",
-    "rule": "inferred",
-    "status": "candidate",
-    "url": "https://durofy.com/",
-    "flags": [],
-    "refs": [
-      {
-        "source": "awesome",
-        "key": "durofy",
-        "name": "Durofy",
-        "label": "creativity-and-design",
-        "sub": "image-generation-and-art",
-        "url": "https://durofy.com/"
-      }
-    ]
-  },
-  {
     "id": "fal-ai",
     "name": "Fal.ai",
     "type": null,

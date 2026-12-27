@@ -461,6 +461,52 @@
     ]
   },
   {
+    "id": "next-ai-draw-io",
+    "name": "Next AI Draw.io",
+    "type": "tool",
+    "category": "documents",
+    "rule": "curated",
+    "secondaryCategories": [
+      "product_design"
+    ],
+    "capabilities": [
+      {
+        "capability": "diagram",
+        "source": "https://next-ai-drawio.jiang.jp/en/about",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "handoff",
+      "decision": "related",
+      "output": "Редактируемая схема draw.io",
+      "controls": "Текст, изображение или PDF превращаются в диаграмму. Есть история изменений.",
+      "handoff": "Передача файла draw.io и подключение через MCP.",
+      "access": "Демо с лимитами, собственный ключ или самостоятельная установка.",
+      "limits": "Для этого этапа нужен файл диаграммы. Согласовать обработку входных данных у поставщика модели.",
+      "sources": {
+        "features": "https://next-ai-drawio.jiang.jp/en/about",
+        "plans": "https://next-ai-drawio.jiang.jp/en/about",
+        "terms": "https://github.com/DayuanJiang/next-ai-draw-io",
+        "news": "https://github.com/DayuanJiang/next-ai-draw-io"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://next-ai-drawio.jiang.jp/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "next-ai-draw-io",
+        "name": "Next AI Draw.io",
+        "label": "image-generation",
+        "url": "https://next-ai-drawio.jiang.jp/"
+      }
+    ]
+  },
+  {
     "id": "notegen",
     "name": "NoteGen",
     "type": null,
