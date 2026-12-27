@@ -1,0 +1,147 @@
+[
+  {
+    "id": "meshy",
+    "name": "Meshy",
+    "type": null,
+    "category": "3d",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.meshy.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "meshy",
+        "name": "Meshy",
+        "label": "3d",
+        "vendor": "Meshy"
+      }
+    ]
+  },
+  {
+    "id": "promethean-ai",
+    "name": "Promethean AI",
+    "type": null,
+    "category": "3d",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.prometheanai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "promethean-ai",
+        "name": "Promethean AI",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://www.prometheanai.com/"
+      }
+    ]
+  },
+  {
+    "id": "rodin",
+    "name": "Rodin",
+    "type": null,
+    "category": "3d",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://hyper3d.ai/rodin",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "rodin",
+        "name": "Rodin",
+        "label": "3d",
+        "vendor": "Hyper3D"
+      }
+    ]
+  },
+  {
+    "id": "spline",
+    "name": "Spline",
+    "type": null,
+    "category": "3d",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://spline.design/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "spline",
+        "name": "Spline",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://spline.design/"
+      }
+    ]
+  },
+  {
+    "id": "threenative-studio",
+    "name": "ThreeNative Studio",
+    "type": null,
+    "category": "3d",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://threenative.com/studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "threenative-studio",
+        "name": "ThreeNative Studio",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://threenative.com/studio/"
+      }
+    ]
+  },
+  {
+    "id": "tripo",
+    "name": "Tripo",
+    "type": null,
+    "category": "3d",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.tripo3d.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "tripo",
+        "name": "Tripo",
+        "label": "3d",
+        "vendor": "Tripo"
+      }
+    ]
+  },
+  {
+    "id": "unity-ai",
+    "name": "Unity AI",
+    "type": null,
+    "category": "3d",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://unity.com/products/ai",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "unity-ai",
+        "name": "Unity AI",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://unity.com/products/ai"
+      }
+    ]
+  }
+]

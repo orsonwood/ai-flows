@@ -1,0 +1,2814 @@
+[
+  {
+    "id": "agentset",
+    "name": "Agentset",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://agentset.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agentset",
+        "name": "Agentset",
+        "label": "rag",
+        "url": "https://agentset.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ai-anime-finder",
+    "name": "AI Anime Finder",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://zlvox.com/tools/anime-finder",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-anime-finder",
+        "name": "AI Anime Finder",
+        "label": "rag",
+        "url": "https://zlvox.com/tools/anime-finder"
+      }
+    ]
+  },
+  {
+    "id": "airweave",
+    "name": "Airweave",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://airweave.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "airweave",
+        "name": "Airweave",
+        "label": "rag",
+        "url": "https://airweave.ai/"
+      }
+    ]
+  },
+  {
+    "id": "aitoolindex",
+    "name": "AIToolIndex",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aitoolindex.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "aitoolindex",
+        "name": "AIToolIndex",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://aitoolindex.io/"
+      }
+    ]
+  },
+  {
+    "id": "aitrustlist",
+    "name": "AITrustList",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aitrustlist.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "aitrustlist",
+        "name": "AITrustList",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://aitrustlist.com/"
+      }
+    ]
+  },
+  {
+    "id": "alphaxiv",
+    "name": "alphaXiv",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.alphaxiv.org/",
+    "repositories": [
+      "alphaxiv/feedback"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "alphaxiv",
+        "name": "alphaXiv",
+        "label": "rag",
+        "url": "https://www.alphaxiv.org/"
+      }
+    ]
+  },
+  {
+    "id": "anythingllm",
+    "name": "AnythingLLM",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://anythingllm.com/",
+    "repositories": [
+      "Mintplex-Labs/anything-llm"
+    ],
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "anythingllm",
+        "name": "AnythingLLM",
+        "label": "rag",
+        "url": "https://anythingllm.com/"
+      }
+    ]
+  },
+  {
+    "id": "application-signal",
+    "name": "Application Signal",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ycreport.rxlab.app",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "application-signal",
+        "name": "Application Signal",
+        "label": "rag",
+        "url": "https://ycreport.rxlab.app"
+      }
+    ]
+  },
+  {
+    "id": "arc-search",
+    "name": "Arc Search",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://arc.net/search",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "arc-search",
+        "name": "Arc Search",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://arc.net/search"
+      }
+    ]
+  },
+  {
+    "id": "arcmira",
+    "name": "Arcmira: YouTube Transcript Search",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://arcmira.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "arcmira",
+        "name": "Arcmira: YouTube Transcript Search",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://arcmira.com"
+      }
+    ]
+  },
+  {
+    "id": "aris-auto-research-in-sleep",
+    "name": "ARIS (Auto-Research-In-Sleep)",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "repositories": [
+      "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "wanshuiyin/auto-claude-code-research-in-sleep"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aris-auto-research-in-sleep",
+        "name": "ARIS (Auto-Research-In-Sleep)",
+        "label": "agents",
+        "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
+      }
+    ]
+  },
+  {
+    "id": "arxiv",
+    "name": "arXiv",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://arxiv.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "arxiv",
+        "name": "arXiv",
+        "label": "research-and-education",
+        "sub": "research-platforms",
+        "url": "https://arxiv.org/"
+      }
+    ]
+  },
+  {
+    "id": "brainly",
+    "name": "Brainly",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://brainly.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "brainly",
+        "name": "Brainly",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://brainly.com/"
+      }
+    ]
+  },
+  {
+    "id": "brave-search",
+    "name": "Brave Search",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://search.brave.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "brave-search",
+        "name": "Brave Search",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://search.brave.com/"
+      }
+    ]
+  },
+  {
+    "id": "carnegie-learning",
+    "name": "Carnegie Learning",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.carnegielearning.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "carnegie-learning",
+        "name": "Carnegie Learning",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://www.carnegielearning.com/"
+      }
+    ]
+  },
+  {
+    "id": "chat-for-search",
+    "name": "AI Chat for Search",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aichat4search.com/",
+    "flags": [
+      "renamed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatgpt-for-google",
+        "name": "ChatGPT for Google",
+        "label": "agents",
+        "url": "https://aichat4search.com/",
+        "lifecycle": "renamed"
+      }
+    ]
+  },
+  {
+    "id": "citeme",
+    "name": "CiteMe",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://citeme.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "citeme",
+        "name": "CiteMe",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://citeme.app/"
+      }
+    ]
+  },
+  {
+    "id": "citepod",
+    "name": "CitePod",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://citepod.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "citepod",
+        "name": "CitePod",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://citepod.com/"
+      }
+    ]
+  },
+  {
+    "id": "cognee",
+    "name": "Cognee",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.cognee.ai/",
+    "repositories": [
+      "topoteretes/cognee"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cognee",
+        "name": "Cognee",
+        "label": "rag",
+        "url": "https://www.cognee.ai/"
+      }
+    ]
+  },
+  {
+    "id": "cognii",
+    "name": "Cognii",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.cognii.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "cognii",
+        "name": "Cognii",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://www.cognii.com/"
+      }
+    ]
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cohere.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cohere",
+        "name": "Cohere",
+        "label": "rag",
+        "url": "https://cohere.com/"
+      }
+    ]
+  },
+  {
+    "id": "connected-papers",
+    "name": "Connected Papers",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.connectedpapers.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "connected-papers",
+        "name": "Connected Papers",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://www.connectedpapers.com/"
+      }
+    ]
+  },
+  {
+    "id": "consensus",
+    "name": "Consensus",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://consensus.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "consensus",
+        "name": "Consensus",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://consensus.app/"
+      }
+    ]
+  },
+  {
+    "id": "context-data",
+    "name": "Context Data",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://contextdata.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "context-data",
+        "name": "Context Data",
+        "label": "rag",
+        "url": "https://contextdata.ai/"
+      }
+    ]
+  },
+  {
+    "id": "count",
+    "name": "Count",
+    "type": "platform",
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://count.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "count",
+        "name": "Count",
+        "label": "agents",
+        "url": "https://count.co/"
+      }
+    ]
+  },
+  {
+    "id": "coursera",
+    "name": "Coursera",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.coursera.org/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "coursera",
+        "name": "Coursera",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://www.coursera.org/"
+      },
+      {
+        "source": "awesome",
+        "key": "coursera-ai-courses",
+        "name": "Coursera AI Courses",
+        "label": "getting-started",
+        "sub": "learning-resources",
+        "url": "https://www.coursera.org/browse/data-science/machine-learning"
+      }
+    ]
+  },
+  {
+    "id": "cube",
+    "name": "Cube",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cube.dev/",
+    "repositories": [
+      "cube-js/cube.js"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cube",
+        "name": "Cube",
+        "label": "rag",
+        "url": "https://cube.dev/"
+      }
+    ]
+  },
+  {
+    "id": "datalab",
+    "name": "Datalab",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.datalab.to/",
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "datalab",
+        "name": "Datalab",
+        "label": "rag",
+        "url": "https://www.datalab.to/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "deepsearcher",
+    "name": "DeepSearcher",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://zilliztech.github.io/deep-searcher",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "deepsearcher",
+        "name": "DeepSearcher",
+        "label": "rag",
+        "url": "https://zilliztech.github.io/deep-searcher"
+      }
+    ]
+  },
+  {
+    "id": "disconfirmai",
+    "name": "DisconfirmAI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://disconfirmai.com/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "disconfirmai",
+        "name": "DisconfirmAI",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://disconfirmai.com/en"
+      }
+    ]
+  },
+  {
+    "id": "domo",
+    "name": "Domo",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.domo.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "domo",
+        "name": "Domo",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://www.domo.com/"
+      }
+    ]
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.duolingo.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "duolingo",
+        "name": "Duolingo",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://www.duolingo.com/"
+      }
+    ]
+  },
+  {
+    "id": "earlylore",
+    "name": "EarlyLore",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://earlylore.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "earlylore",
+        "name": "EarlyLore",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://earlylore.com/"
+      }
+    ]
+  },
+  {
+    "id": "edison-scientific",
+    "name": "Edison Scientific",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://docs.edisonscientific.com/",
+    "flags": [
+      "renamed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "futurehouse-platform",
+        "name": "FutureHouse Platform",
+        "label": "rag",
+        "url": "https://docs.edisonscientific.com/",
+        "lifecycle": "renamed"
+      }
+    ]
+  },
+  {
+    "id": "elicit",
+    "name": "Elicit",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://elicit.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "elicit",
+        "name": "Elicit",
+        "label": "rag",
+        "url": "https://elicit.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "elicit",
+        "name": "Elicit",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://elicit.org/"
+      }
+    ]
+  },
+  {
+    "id": "elispeak",
+    "name": "Elispeak",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://app.elispeak.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "elispeak",
+        "name": "Elispeak",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://app.elispeak.com/"
+      }
+    ]
+  },
+  {
+    "id": "emergent-mind",
+    "name": "Emergent Mind",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://emergentmind.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "emergent-mind",
+        "name": "Emergent Mind",
+        "label": "rag",
+        "url": "https://emergentmind.com/"
+      }
+    ]
+  },
+  {
+    "id": "everos",
+    "name": "EverOS",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://evermind.ai/everos",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "everos",
+        "name": "EverOS",
+        "label": "rag",
+        "url": "https://evermind.ai/everos"
+      }
+    ]
+  },
+  {
+    "id": "exa",
+    "name": "Exa",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://exa.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "exa",
+        "name": "Exa",
+        "label": "rag",
+        "url": "https://exa.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "exa",
+        "name": "Exa",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://exa.ai/"
+      }
+    ]
+  },
+  {
+    "id": "explainpaper",
+    "name": "Explainpaper",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://explainpaper.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "explainpaper",
+        "name": "Explainpaper",
+        "label": "rag",
+        "url": "https://explainpaper.com/"
+      }
+    ]
+  },
+  {
+    "id": "falcoscan",
+    "name": "FalcoScan",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://falcoscan.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "falcoscan",
+        "name": "FalcoScan",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://falcoscan.com/"
+      }
+    ]
+  },
+  {
+    "id": "finchat",
+    "name": "FinChat (Fiscal.ai)",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://finchat.io/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "finchat",
+        "name": "FinChat (Fiscal.ai)",
+        "label": "rag",
+        "url": "https://finchat.io/"
+      }
+    ]
+  },
+  {
+    "id": "findborg",
+    "name": "Findborg",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.findborg.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "findborg",
+        "name": "Findborg",
+        "label": "rag",
+        "url": "https://www.findborg.com/"
+      }
+    ]
+  },
+  {
+    "id": "ga4",
+    "name": "Google Analytics 4",
+    "type": null,
+    "category": "search",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://marketingplatform.google.com/about/analytics/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "ga4",
+        "name": "Google Analytics 4",
+        "label": "search",
+        "vendor": "Google"
+      }
+    ]
+  },
+  {
+    "id": "galichat",
+    "name": "GaliChat",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://galichat.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "galichat",
+        "name": "GaliChat",
+        "label": "rag",
+        "url": "https://galichat.com/"
+      }
+    ]
+  },
+  {
+    "id": "genei",
+    "name": "Genei",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://genei.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "genei",
+        "name": "Genei",
+        "label": "rag",
+        "url": "https://genei.io/"
+      }
+    ]
+  },
+  {
+    "id": "genspark",
+    "name": "Genspark",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.genspark.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "genspark",
+        "name": "Genspark",
+        "label": "agents",
+        "url": "https://www.genspark.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "genspark",
+        "name": "Genspark",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://genspark.ai/"
+      }
+    ]
+  },
+  {
+    "id": "glasp-youtube-summary-chatgpt",
+    "name": "YouTube Summary & ChatGPT by Glasp",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/chatgpt-for-chrome-youtub/cdjifpfganmhoojfclednjdnnpooaojb",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "glasp-youtube-summary-chatgpt",
+        "name": "YouTube Summary & ChatGPT by Glasp",
+        "label": "agents",
+        "url": "https://chromewebstore.google.com/detail/chatgpt-for-chrome-youtub/cdjifpfganmhoojfclednjdnnpooaojb"
+      }
+    ]
+  },
+  {
+    "id": "glean",
+    "name": "Glean",
+    "type": "platform",
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.glean.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "glean",
+        "name": "Glean",
+        "label": "agents",
+        "url": "https://www.glean.com/"
+      }
+    ]
+  },
+  {
+    "id": "google-scholar",
+    "name": "Google Scholar",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://scholar.google.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-scholar",
+        "name": "Google Scholar",
+        "label": "research-and-education",
+        "sub": "research-platforms",
+        "url": "https://scholar.google.com/"
+      }
+    ]
+  },
+  {
+    "id": "gpt-researcher",
+    "name": "GPT Researcher",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://gptr.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpt-researcher",
+        "name": "GPT Researcher",
+        "label": "agents",
+        "url": "https://gptr.dev/"
+      }
+    ]
+  },
+  {
+    "id": "graphify",
+    "name": "Graphify",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://graphifylabs.ai/",
+    "repositories": [
+      "safishamsi/graphify"
+    ],
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "graphify",
+        "name": "Graphify",
+        "label": "rag",
+        "url": "https://graphifylabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ielts-writing-practice",
+    "name": "IELTS Writing Practice",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ieltswritingpractice.app/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ielts-writing-practice",
+        "name": "IELTS Writing Practice",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://ieltswritingpractice.app/"
+      }
+    ]
+  },
+  {
+    "id": "kaggle",
+    "name": "Kaggle",
+    "type": "platform",
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.kaggle.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "kaggle",
+        "name": "Kaggle",
+        "label": "data-science-and-analytics",
+        "sub": "research-tools",
+        "url": "https://www.kaggle.com/"
+      }
+    ]
+  },
+  {
+    "id": "kagi",
+    "name": "Kagi",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kagi.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "kagi",
+        "name": "Kagi",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://kagi.com/"
+      }
+    ]
+  },
+  {
+    "id": "keenable",
+    "name": "Keenable",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://keenable.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "keenable",
+        "name": "Keenable",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://keenable.ai/"
+      }
+    ]
+  },
+  {
+    "id": "khan-academy",
+    "name": "Khan Academy",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.khanacademy.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "khan-academy",
+        "name": "Khan Academy",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://www.khanacademy.org/"
+      }
+    ]
+  },
+  {
+    "id": "khoj",
+    "name": "Khoj",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://khoj.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "khoj",
+        "name": "Khoj",
+        "label": "agents",
+        "url": "https://khoj.dev/"
+      }
+    ]
+  },
+  {
+    "id": "komo-ai",
+    "name": "Komo",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://komo.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "komo-ai",
+        "name": "Komo",
+        "label": "agents",
+        "url": "https://komo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "kotaemon",
+    "name": "Kotaemon",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cinnamon.github.io/kotaemon",
+    "repositories": [
+      "Cinnamon/kotaemon"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kotaemon",
+        "name": "Kotaemon",
+        "label": "rag",
+        "url": "https://cinnamon.github.io/kotaemon"
+      }
+    ]
+  },
+  {
+    "id": "langchain-chatchat",
+    "name": "Langchain-Chatchat",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/chatchat-space/Langchain-Chatchat",
+    "repositories": [
+      "chatchat-space/Langchain-Chatchat"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "langchain-chatchat",
+        "name": "Langchain-Chatchat",
+        "label": "rag",
+        "url": "https://github.com/chatchat-space/Langchain-Chatchat"
+      }
+    ]
+  },
+  {
+    "id": "libreai",
+    "name": "LibreAI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://libreaihub.vercel.app",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "libreai",
+        "name": "LibreAI",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://libreaihub.vercel.app"
+      }
+    ]
+  },
+  {
+    "id": "llmware",
+    "name": "llmware",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://llmware-ai.github.io/llmware/",
+    "repositories": [
+      "llmware-ai/llmware"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "llmware",
+        "name": "llmware",
+        "label": "rag",
+        "url": "https://llmware-ai.github.io/llmware/"
+      }
+    ]
+  },
+  {
+    "id": "looker-studio",
+    "name": "Looker Studio",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lookerstudio.google.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "looker-studio",
+        "name": "Looker Studio",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://lookerstudio.google.com/"
+      }
+    ]
+  },
+  {
+    "id": "marketmuse",
+    "name": "MarketMuse",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://marketmuse.com/",
+    "flags": [
+      "host_changed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "marketmuse",
+        "name": "MarketMuse",
+        "label": "writing",
+        "url": "https://marketmuse.com/"
+      }
+    ]
+  },
+  {
+    "id": "maxkb",
+    "name": "MaxKB",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://maxkb.cn/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "maxkb",
+        "name": "MaxKB",
+        "label": "rag",
+        "url": "https://maxkb.cn/"
+      }
+    ]
+  },
+  {
+    "id": "meet-cosmos",
+    "name": "Cosmos",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://meetcosmos.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "meet-cosmos",
+        "name": "Cosmos",
+        "label": "rag",
+        "url": "https://meetcosmos.com/"
+      }
+    ]
+  },
+  {
+    "id": "memori",
+    "name": "Memori",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://memorilabs.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "memori",
+        "name": "Memori",
+        "label": "rag",
+        "url": "https://memorilabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "metabase",
+    "name": "Metabase",
+    "type": "platform",
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://metabase.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "metabase",
+        "name": "Metabase",
+        "label": "agents",
+        "url": "https://metabase.com/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-power-bi",
+    "name": "Microsoft Power BI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://powerbi.microsoft.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "microsoft-power-bi",
+        "name": "Microsoft Power BI",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://powerbi.microsoft.com/"
+      }
+    ]
+  },
+  {
+    "id": "mode",
+    "name": "Mode",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mode.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "mode",
+        "name": "Mode",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://mode.com/"
+      }
+    ]
+  },
+  {
+    "id": "neuron-by-momenta-analytics",
+    "name": "Neuron by Momenta Analytics",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.momentaanalytics.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "neuron-by-momenta-analytics",
+        "name": "Neuron by Momenta Analytics",
+        "label": "rag",
+        "url": "https://www.momentaanalytics.com/"
+      }
+    ]
+  },
+  {
+    "id": "nomic-atlas",
+    "name": "Nomic Atlas",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://atlas.nomic.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nomic-atlas",
+        "name": "Nomic Atlas",
+        "label": "rag",
+        "url": "https://atlas.nomic.ai/"
+      }
+    ]
+  },
+  {
+    "id": "notebooker",
+    "name": "Notebooker",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://notebooker.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "notebooker",
+        "name": "Notebooker",
+        "label": "rag",
+        "url": "https://notebooker.ai/"
+      }
+    ]
+  },
+  {
+    "id": "notebooklm",
+    "name": "Gemini Notebook",
+    "type": "service",
+    "category": "search",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "document_analysis",
+        "source": "https://notebook.google/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://notebooklm.google.com/",
+    "evidence": "https://notebook.google/",
+    "flags": [
+      "host_changed",
+      "renamed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "notebooklm",
+        "name": "NotebookLM",
+        "label": "search",
+        "vendor": "Google"
+      },
+      {
+        "source": "bible",
+        "key": "notebooklm",
+        "name": "NotebookLM",
+        "label": "rag",
+        "url": "https://notebooklm.google.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "notebooklm",
+        "name": "NotebookLM",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://notebooklm.google/"
+      }
+    ]
+  },
+  {
+    "id": "nujan",
+    "name": "Nujan",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://nujan.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "nujan",
+        "name": "Nujan",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://nujan.app/"
+      }
+    ]
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://onyx.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "onyx",
+        "name": "Onyx",
+        "label": "rag",
+        "url": "https://onyx.app/"
+      }
+    ]
+  },
+  {
+    "id": "open-deep-research-dzhng",
+    "name": "Open Deep Research",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://github.com/dzhng/deep-research",
+    "repositories": [
+      "dzhng/deep-research"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "open-deep-research-dzhng",
+        "name": "Open Deep Research",
+        "label": "agents",
+        "url": "https://github.com/dzhng/deep-research"
+      }
+    ]
+  },
+  {
+    "id": "openbb",
+    "name": "OpenBB",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://openbb.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openbb",
+        "name": "OpenBB",
+        "label": "agents",
+        "url": "https://openbb.co/"
+      }
+    ]
+  },
+  {
+    "id": "ozbrain",
+    "name": "OzBrain",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ozbrain.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ozbrain",
+        "name": "OzBrain",
+        "label": "rag",
+        "url": "https://ozbrain.com/"
+      }
+    ]
+  },
+  {
+    "id": "pageindex",
+    "name": "PageIndex",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pageindex.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pageindex",
+        "name": "PageIndex",
+        "label": "rag",
+        "url": "https://pageindex.ai/"
+      }
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "type": "service",
+    "category": "search",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "web_search",
+        "source": "https://www.perplexity.ai/help-center/en/articles/10352155-what-is-perplexity",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://www.perplexity.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "perplexity",
+        "name": "Perplexity",
+        "label": "search",
+        "vendor": "Perplexity"
+      },
+      {
+        "source": "bible",
+        "key": "perplexity-ai",
+        "name": "Perplexity AI",
+        "label": "rag",
+        "url": "https://www.perplexity.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "perplexity-ai",
+        "name": "Perplexity AI",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://www.perplexity.ai/"
+      }
+    ]
+  },
+  {
+    "id": "perplexity-comet",
+    "name": "Perplexity Comet",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://comet.perplexity.ai/",
+    "flags": [
+      "request_failed",
+      "host_changed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "perplexity-comet",
+        "name": "Perplexity Comet",
+        "label": "agents",
+        "url": "https://comet.perplexity.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "perplexity-comet",
+        "name": "Perplexity Comet",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://www.perplexity.ai/comet"
+      }
+    ]
+  },
+  {
+    "id": "phind",
+    "name": "Phind",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://phind.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "phind",
+        "name": "Phind",
+        "label": "coding",
+        "url": "https://phind.com/"
+      }
+    ]
+  },
+  {
+    "id": "photomath",
+    "name": "Photomath",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://photomath.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "photomath",
+        "name": "Photomath",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://photomath.com/"
+      }
+    ]
+  },
+  {
+    "id": "posthog",
+    "name": "PostHog",
+    "type": null,
+    "category": "search",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://posthog.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "posthog",
+        "name": "PostHog",
+        "label": "search",
+        "vendor": "PostHog"
+      }
+    ]
+  },
+  {
+    "id": "powerdrill-bloom",
+    "name": "Powerdrill Bloom",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://powerdrill.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "powerdrill-bloom",
+        "name": "Powerdrill Bloom",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://powerdrill.ai/"
+      }
+    ]
+  },
+  {
+    "id": "privategpt",
+    "name": "PrivateGPT",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.zylon.ai/private-gpt",
+    "repositories": [
+      "zylon-ai/private-gpt"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "privategpt",
+        "name": "PrivateGPT",
+        "label": "rag",
+        "url": "https://www.zylon.ai/private-gpt"
+      }
+    ]
+  },
+  {
+    "id": "pulse",
+    "name": "Pulse",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pulsecorp.co",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pulse",
+        "name": "Pulse",
+        "label": "data-science-and-analytics",
+        "sub": "research-tools",
+        "url": "https://pulsecorp.co"
+      }
+    ]
+  },
+  {
+    "id": "qlik-predict",
+    "name": "Qlik Predict",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.qlik.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "qlik-predict",
+        "name": "Qlik Predict",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://www.qlik.com/"
+      }
+    ]
+  },
+  {
+    "id": "quivr",
+    "name": "Quivr",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://core.quivr.com/",
+    "repositories": [
+      "quivrhq/megaparse"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "quivr",
+        "name": "Quivr",
+        "label": "rag",
+        "url": "https://core.quivr.com/"
+      }
+    ]
+  },
+  {
+    "id": "quizlet",
+    "name": "Quizlet",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://quizlet.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "quizlet",
+        "name": "Quizlet",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://quizlet.com/"
+      }
+    ]
+  },
+  {
+    "id": "ragflow",
+    "name": "RAGFlow",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ragflow.io/",
+    "repositories": [
+      "infiniflow/ragflow"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ragflow",
+        "name": "RAGFlow",
+        "label": "rag",
+        "url": "https://ragflow.io/"
+      }
+    ]
+  },
+  {
+    "id": "rankedaitool",
+    "name": "RankedAITool",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rankedaitool.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "rankedaitool",
+        "name": "RankedAITool",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://rankedaitool.com/"
+      }
+    ]
+  },
+  {
+    "id": "rayyan",
+    "name": "Rayyan",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rayyan.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rayyan",
+        "name": "Rayyan",
+        "label": "rag",
+        "url": "https://rayyan.ai/"
+      }
+    ]
+  },
+  {
+    "id": "recall",
+    "name": "Recall",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.recall.it/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "recall",
+        "name": "Recall",
+        "label": "rag",
+        "url": "https://www.recall.it/"
+      }
+    ]
+  },
+  {
+    "id": "reducto",
+    "name": "Reducto",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://reducto.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "reducto",
+        "name": "Reducto",
+        "label": "rag",
+        "url": "https://reducto.ai/"
+      }
+    ]
+  },
+  {
+    "id": "refinder-ai",
+    "name": "Refinder AI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://refinder.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "refinder-ai",
+        "name": "Refinder AI",
+        "label": "rag",
+        "url": "https://refinder.ai/"
+      }
+    ]
+  },
+  {
+    "id": "researchgate",
+    "name": "ResearchGate",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.researchgate.net/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "researchgate",
+        "name": "ResearchGate",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://www.researchgate.net/"
+      }
+    ]
+  },
+  {
+    "id": "rivestack",
+    "name": "Rivestack",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rivestack.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rivestack",
+        "name": "Rivestack",
+        "label": "rag",
+        "url": "https://rivestack.io/"
+      }
+    ]
+  },
+  {
+    "id": "scientific-figure",
+    "name": "Scientific Figure",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://scientificfigure.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "scientific-figure",
+        "name": "Scientific Figure",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://scientificfigure.com/"
+      }
+    ]
+  },
+  {
+    "id": "scispace",
+    "name": "SciSpace",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://scispace.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "scispace",
+        "name": "SciSpace",
+        "label": "rag",
+        "url": "https://scispace.com/"
+      }
+    ]
+  },
+  {
+    "id": "scite",
+    "name": "Scite",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://scite.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "scite",
+        "name": "Scite",
+        "label": "rag",
+        "url": "https://scite.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "scite",
+        "name": "Scite",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://scite.ai/"
+      }
+    ]
+  },
+  {
+    "id": "screenpipe",
+    "name": "screenpipe",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://screenpipe.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "screenpipe",
+        "name": "screenpipe",
+        "label": "rag",
+        "url": "https://screenpipe.com/"
+      }
+    ]
+  },
+  {
+    "id": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.semanticscholar.org/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "semantic-scholar",
+        "name": "Semantic Scholar",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://www.semanticscholar.org/"
+      }
+    ]
+  },
+  {
+    "id": "setoku",
+    "name": "Setoku",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://setoku.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "setoku",
+        "name": "Setoku",
+        "label": "rag",
+        "url": "https://setoku.com/"
+      }
+    ]
+  },
+  {
+    "id": "singlebase-cloud",
+    "name": "Singlebase Cloud",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://singlebase.cloud/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "singlebase-cloud",
+        "name": "Singlebase Cloud",
+        "label": "rag",
+        "url": "https://singlebase.cloud/"
+      }
+    ]
+  },
+  {
+    "id": "sisense",
+    "name": "Sisense",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.sisense.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "sisense",
+        "name": "Sisense",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://www.sisense.com/"
+      }
+    ]
+  },
+  {
+    "id": "sitegpt",
+    "name": "SiteGPT",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sitegpt.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sitegpt",
+        "name": "SiteGPT",
+        "label": "rag",
+        "url": "https://sitegpt.ai/"
+      }
+    ]
+  },
+  {
+    "id": "sitespeakai",
+    "name": "SiteSpeakAI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sitespeak.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sitespeakai",
+        "name": "SiteSpeakAI",
+        "label": "rag",
+        "url": "https://sitespeak.ai/"
+      }
+    ]
+  },
+  {
+    "id": "sourcely",
+    "name": "Sourcely",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://sourcely.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sourcely",
+        "name": "Sourcely",
+        "label": "writing",
+        "url": "https://sourcely.net/"
+      }
+    ]
+  },
+  {
+    "id": "storm",
+    "name": "STORM",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://storm.genie.stanford.edu/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "storm",
+        "name": "STORM",
+        "label": "writing",
+        "url": "https://storm.genie.stanford.edu/"
+      }
+    ]
+  },
+  {
+    "id": "studyarena",
+    "name": "StudyArena",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://studyarena.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "studyarena",
+        "name": "StudyArena",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://studyarena.com"
+      }
+    ]
+  },
+  {
+    "id": "superset",
+    "name": "Superset",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://superset.sh/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "superset",
+        "name": "Superset",
+        "label": "agents",
+        "url": "https://superset.sh/"
+      }
+    ]
+  },
+  {
+    "id": "synthesis",
+    "name": "Synthesis",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.synthesis.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "synthesis",
+        "name": "Synthesis",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://www.synthesis.com/"
+      }
+    ]
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "type": "platform",
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.tableau.com/",
+    "flags": [
+      "host_changed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tableau",
+        "name": "Tableau",
+        "label": "agents",
+        "url": "https://www.tableau.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "tableau",
+        "name": "Tableau",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://www.tableau.com/"
+      }
+    ]
+  },
+  {
+    "id": "tavily",
+    "name": "Tavily",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://tavily.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tavily",
+        "name": "Tavily",
+        "label": "rag",
+        "url": "https://tavily.com/"
+      }
+    ]
+  },
+  {
+    "id": "thoughtspot",
+    "name": "ThoughtSpot",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.thoughtspot.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "thoughtspot",
+        "name": "ThoughtSpot",
+        "label": "data-science-and-analytics",
+        "sub": "data-analysis-and-visualization",
+        "url": "https://www.thoughtspot.com/"
+      }
+    ]
+  },
+  {
+    "id": "tokenpath",
+    "name": "TokenPath",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tokenpath.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tokenpath",
+        "name": "TokenPath",
+        "label": "rag",
+        "url": "https://tokenpath.ai"
+      }
+    ]
+  },
+  {
+    "id": "tubesum",
+    "name": "TubeSum",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/tubesum/hkhihfjmjgledkdhmlohldmpnolcoabm",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tubesum",
+        "name": "TubeSum",
+        "label": "agents",
+        "url": "https://chromewebstore.google.com/detail/tubesum/hkhihfjmjgledkdhmlohldmpnolcoabm"
+      }
+    ]
+  },
+  {
+    "id": "tuneai",
+    "name": "TuneAI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tuneai.vnshk.ru",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tuneai",
+        "name": "TuneAI",
+        "label": "rag",
+        "url": "https://tuneai.vnshk.ru"
+      }
+    ]
+  },
+  {
+    "id": "ultrarag",
+    "name": "UltraRAG",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ultrarag.github.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ultrarag",
+        "name": "UltraRAG",
+        "label": "rag",
+        "url": "https://ultrarag.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "vane",
+    "name": "Vane",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/ItzCrazyKns/Vane",
+    "repositories": [
+      "ItzCrazyKns/Vane",
+      "itzcrazykns/vane"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vane",
+        "name": "Vane",
+        "label": "rag",
+        "url": "https://github.com/ItzCrazyKns/Vane"
+      }
+    ]
+  },
+  {
+    "id": "vectara",
+    "name": "Vectara",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.vectara.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vectara",
+        "name": "Vectara",
+        "label": "rag",
+        "url": "https://www.vectara.com/"
+      }
+    ]
+  },
+  {
+    "id": "watch-youtube-highlights",
+    "name": "Watch YouTube Highlights",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://funcove.dev/watchhighlights/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "watch-youtube-highlights",
+        "name": "Watch YouTube Highlights",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://funcove.dev/watchhighlights/"
+      }
+    ]
+  },
+  {
+    "id": "whiteboard-ai-tutor",
+    "name": "Whiteboard AI Tutor",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/molly554/whiteboard-ai-tutor",
+    "repositories": [
+      "molly554/whiteboard-ai-tutor"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "whiteboard-ai-tutor",
+        "name": "Whiteboard AI Tutor",
+        "label": "research-and-education",
+        "url": "https://github.com/molly554/whiteboard-ai-tutor"
+      }
+    ]
+  },
+  {
+    "id": "world-monitor",
+    "name": "World Monitor",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://worldmonitor.app/",
+    "repositories": [
+      "koala73/worldmonitor"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "world-monitor",
+        "name": "World Monitor",
+        "label": "agents",
+        "url": "https://worldmonitor.app/"
+      }
+    ]
+  },
+  {
+    "id": "wren-ai",
+    "name": "Wren AI",
+    "type": null,
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://getwren.ai/oss",
+    "repositories": [
+      "Canner/WrenAI"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "wren-ai",
+        "name": "Wren AI",
+        "label": "rag",
+        "url": "https://getwren.ai/oss"
+      }
+    ]
+  },
+  {
+    "id": "youcom",
+    "name": "You.com",
+    "type": "service",
+    "category": "search",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "web_search",
+        "source": "https://you.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://you.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "youcom",
+        "name": "You.com",
+        "label": "search",
+        "vendor": "You.com"
+      },
+      {
+        "source": "bible",
+        "key": "you-com",
+        "name": "You.com",
+        "label": "rag",
+        "url": "https://you.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "you-com",
+        "name": "You.com",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://you.com/"
+      }
+    ]
+  },
+  {
+    "id": "youtube-summary-with-chatgpt-claude",
+    "name": "YouTube Summary with ChatGPT & Claude",
+    "type": null,
+    "category": "search",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/youtube-summary-with-chatgpt/nmmicjeknamkfloonkhhcjmomieiodli",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "youtube-summary-with-chatgpt-claude",
+        "name": "YouTube Summary with ChatGPT & Claude",
+        "label": "agents",
+        "url": "https://chromewebstore.google.com/detail/youtube-summary-with-chatgpt/nmmicjeknamkfloonkhhcjmomieiodli"
+      }
+    ]
+  },
+  {
+    "id": "yuxi",
+    "name": "Yuxi",
+    "type": "platform",
+    "category": "search",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://xerrors.github.io/Yuxi",
+    "repositories": [
+      "xerrors/Yuxi"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "yuxi",
+        "name": "Yuxi",
+        "label": "rag",
+        "url": "https://xerrors.github.io/Yuxi"
+      }
+    ]
+  }
+]

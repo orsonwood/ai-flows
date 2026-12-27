@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "aicaller",
+    "name": "AICaller",
+    "type": null,
+    "category": "voice",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aicaller.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aicaller",
+        "name": "AICaller",
+        "label": "agents",
+        "url": "https://aicaller.io/"
+      }
+    ]
+  },
+  {
+    "id": "ainterview",
+    "name": "AInterview",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ainterview.space/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ainterview",
+        "name": "AInterview",
+        "label": "audio",
+        "url": "https://ainterview.space/"
+      }
+    ]
+  },
+  {
+    "id": "assemblyai",
+    "name": "AssemblyAI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.assemblyai.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "assemblyai",
+        "name": "AssemblyAI",
+        "label": "audio",
+        "url": "https://www.assemblyai.com"
+      },
+      {
+        "source": "awesome",
+        "key": "assembly-ai",
+        "name": "Assembly AI",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://www.assemblyai.com/"
+      }
+    ]
+  },
+  {
+    "id": "audify-ai",
+    "name": "Audify AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://audify-ai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "audify-ai",
+        "name": "Audify AI",
+        "label": "audio",
+        "url": "https://audify-ai.com/"
+      }
+    ]
+  },
+  {
+    "id": "audio-cutter-ai",
+    "name": "Audio Cutter AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://audiocutter.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "audio-cutter-ai",
+        "name": "Audio Cutter AI",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://audiocutter.ai/"
+      }
+    ]
+  },
+  {
+    "id": "azure-neural-tts",
+    "name": "Azure AI Speech (Neural TTS)",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://azure.microsoft.com/en-us/products/ai-services/text-to-speech",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "azure-neural-tts",
+        "name": "Azure AI Speech (Neural TTS)",
+        "label": "audio",
+        "url": "https://azure.microsoft.com/en-us/products/ai-services/text-to-speech"
+      }
+    ]
+  },
+  {
+    "id": "bland-ai",
+    "name": "Bland AI",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.bland.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "bland-ai",
+        "name": "Bland AI",
+        "label": "audio",
+        "url": "https://www.bland.ai/"
+      }
+    ]
+  },
+  {
+    "id": "chorus-by-zoominfo",
+    "name": "Chorus by ZoomInfo",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.zoominfo.com/products/chorus",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chorus-by-zoominfo",
+        "name": "Chorus by ZoomInfo",
+        "label": "audio",
+        "url": "https://www.zoominfo.com/products/chorus"
+      }
+    ]
+  },
+  {
+    "id": "deepgram",
+    "name": "Deepgram",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://deepgram.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "deepgram",
+        "name": "Deepgram",
+        "label": "audio",
+        "url": "https://deepgram.com/"
+      }
+    ]
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "type": null,
+    "category": "voice",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.descript.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "descript",
+        "name": "Descript",
+        "label": "voice",
+        "vendor": "Descript"
+      },
+      {
+        "source": "bible",
+        "key": "descript",
+        "name": "Descript",
+        "label": "video",
+        "url": "https://www.descript.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "descript",
+        "name": "Descript",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://www.descript.com/"
+      }
+    ]
+  },
+  {
+    "id": "diallink",
+    "name": "DialLink",
+    "type": null,
+    "category": "voice",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://diallink.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "diallink",
+        "name": "DialLink",
+        "label": "agents",
+        "url": "https://diallink.com/"
+      }
+    ]
+  },
+  {
+    "id": "dictator-for-windows",
+    "name": "Dictator for Windows",
+    "type": null,
+    "category": "voice",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://diktator.uz/",
+    "repositories": [
+      "sarvarbekabdupattoyev/dictator-win"
+    ],
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "dictator-for-windows",
+        "name": "Dictator for Windows",
+        "label": "agents",
+        "url": "https://diktator.uz/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "ekhos-ai",
+    "name": "EKHOS AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ekhos.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ekhos-ai",
+        "name": "EKHOS AI",
+        "label": "audio",
+        "url": "https://ekhos.ai/"
+      }
+    ]
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "type": "service",
+    "category": "voice",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://elevenlabs.io",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "elevenlabs",
+        "name": "ElevenLabs",
+        "label": "voice",
+        "vendor": "ElevenLabs"
+      },
+      {
+        "source": "bible",
+        "key": "elevenlabs",
+        "name": "ElevenLabs",
+        "label": "audio",
+        "url": "https://elevenlabs.io"
+      },
+      {
+        "source": "bible",
+        "key": "elevenlabs-conversational-ai",
+        "name": "ElevenLabs Conversational AI",
+        "label": "audio",
+        "url": "https://elevenlabs.io/conversational-ai"
+      },
+      {
+        "source": "awesome",
+        "key": "elevenlabs",
+        "name": "ElevenLabs",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://elevenlabs.io/"
+      }
+    ]
+  },
+  {
+    "id": "fathom",
+    "name": "Fathom",
+    "type": null,
+    "category": "voice",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://fathom.video/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "fathom",
+        "name": "Fathom",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://fathom.video/"
+      }
+    ]
+  },
+  {
+    "id": "fireflies-ai",
+    "name": "Fireflies.ai",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://fireflies.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "fireflies-ai",
+        "name": "Fireflies.ai",
+        "label": "audio",
+        "url": "https://fireflies.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "fireflies-ai",
+        "name": "Fireflies.ai",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://fireflies.ai/"
+      }
+    ]
+  },
+  {
+    "id": "fish-audio",
+    "name": "Fish Audio",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://fish.audio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "fish-audio",
+        "name": "Fish Audio",
+        "label": "audio",
+        "url": "https://fish.audio/"
+      }
+    ]
+  },
+  {
+    "id": "gong",
+    "name": "Gong",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.gong.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gong",
+        "name": "Gong",
+        "label": "audio",
+        "url": "https://www.gong.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "gong",
+        "name": "Gong",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.gong.io/"
+      }
+    ]
+  },
+  {
+    "id": "grain",
+    "name": "Grain",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://grain.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "grain",
+        "name": "Grain",
+        "label": "audio",
+        "url": "https://grain.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "grain",
+        "name": "Grain",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://grain.com/"
+      }
+    ]
+  },
+  {
+    "id": "happyscribe",
+    "name": "HappyScribe",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.happyscribe.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "happyscribe",
+        "name": "HappyScribe",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://www.happyscribe.com/"
+      }
+    ]
+  },
+  {
+    "id": "horch",
+    "name": "Horch",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://horch.app",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "horch",
+        "name": "Horch",
+        "label": "audio",
+        "url": "https://horch.app"
+      }
+    ]
+  },
+  {
+    "id": "hume-ai",
+    "name": "Hume AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.hume.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hume-ai",
+        "name": "Hume AI",
+        "label": "audio",
+        "url": "https://www.hume.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ispeech",
+    "name": "iSpeech",
+    "type": "developer_tool",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ispeech.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ispeech",
+        "name": "iSpeech",
+        "label": "audio",
+        "url": "https://ispeech.org/"
+      }
+    ]
+  },
+  {
+    "id": "jamie",
+    "name": "Jamie",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://meetjamie.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "jamie",
+        "name": "Jamie",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://meetjamie.ai/"
+      }
+    ]
+  },
+  {
+    "id": "krisp",
+    "name": "Krisp",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://krisp.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "krisp",
+        "name": "Krisp",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://krisp.ai/"
+      }
+    ]
+  },
+  {
+    "id": "lovo-ai",
+    "name": "LOVO AI",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lovo.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lovo-ai",
+        "name": "LOVO AI",
+        "label": "audio",
+        "url": "https://lovo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "meetily",
+    "name": "Meetily",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://meetily.ai/",
+    "repositories": [
+      "Zackriya-Solutions/meetily"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "meetily",
+        "name": "Meetily",
+        "label": "audio",
+        "url": "https://meetily.ai/"
+      }
+    ]
+  },
+  {
+    "id": "mockingbird",
+    "name": "MockingBird",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/babysor/MockingBird",
+    "repositories": [
+      "babysor/MockingBird"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mockingbird",
+        "name": "MockingBird",
+        "label": "audio",
+        "url": "https://github.com/babysor/MockingBird"
+      }
+    ]
+  },
+  {
+    "id": "murf",
+    "name": "Murf",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://murf.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "murf",
+        "name": "Murf",
+        "label": "audio",
+        "url": "https://murf.ai"
+      },
+      {
+        "source": "bible",
+        "key": "murf-ai",
+        "name": "Murf AI",
+        "label": "audio",
+        "url": "https://murf.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "murf-ai",
+        "name": "Murf AI",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://murf.ai/"
+      }
+    ]
+  },
+  {
+    "id": "otter-ai",
+    "name": "Otter.ai",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://otter.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "otter-ai",
+        "name": "Otter.ai",
+        "label": "audio",
+        "url": "https://otter.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "otter-ai",
+        "name": "Otter.ai",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://otter.ai/"
+      }
+    ]
+  },
+  {
+    "id": "read-ai",
+    "name": "Read AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://read.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "read-ai",
+        "name": "Read AI",
+        "label": "audio",
+        "url": "https://read.ai/"
+      }
+    ]
+  },
+  {
+    "id": "resemble-ai",
+    "name": "Resemble.ai",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.resemble.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "resemble-ai",
+        "name": "Resemble.ai",
+        "label": "audio",
+        "url": "https://www.resemble.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "resemble-ai",
+        "name": "Resemble AI",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://www.resemble.ai/"
+      }
+    ]
+  },
+  {
+    "id": "respeecher",
+    "name": "Respeecher",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://respeecher.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "respeecher",
+        "name": "Respeecher",
+        "label": "audio",
+        "url": "https://respeecher.com/"
+      }
+    ]
+  },
+  {
+    "id": "retell-ai",
+    "name": "Retell AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.retellai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "retell-ai",
+        "name": "Retell AI",
+        "label": "audio",
+        "url": "https://www.retellai.com/"
+      }
+    ]
+  },
+  {
+    "id": "rev",
+    "name": "Rev",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.rev.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "rev",
+        "name": "Rev",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://www.rev.com/"
+      }
+    ]
+  },
+  {
+    "id": "scribbl",
+    "name": "Scribbl",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://scribbl.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "scribbl",
+        "name": "Scribbl",
+        "label": "audio",
+        "url": "https://scribbl.co/"
+      }
+    ]
+  },
+  {
+    "id": "seed-audio-ai",
+    "name": "Seed Audio AI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://seedaud.io/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "seed-audio-ai",
+        "name": "Seed Audio AI",
+        "label": "audio",
+        "url": "https://seedaud.io/"
+      }
+    ]
+  },
+  {
+    "id": "sesame",
+    "name": "Sesame",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.sesame.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sesame",
+        "name": "Sesame",
+        "label": "audio",
+        "url": "https://www.sesame.com/"
+      }
+    ]
+  },
+  {
+    "id": "speechify",
+    "name": "Speechify",
+    "type": null,
+    "category": "voice",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://speechify.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "speechify",
+        "name": "Speechify",
+        "label": "voice",
+        "vendor": "Speechify"
+      }
+    ]
+  },
+  {
+    "id": "supernormal",
+    "name": "Supernormal",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://supernormal.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "supernormal",
+        "name": "Supernormal",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://supernormal.com/"
+      }
+    ]
+  },
+  {
+    "id": "threadfork",
+    "name": "Threadfork",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.threadfork.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "threadfork",
+        "name": "Threadfork",
+        "label": "audio",
+        "url": "https://www.threadfork.com/"
+      }
+    ]
+  },
+  {
+    "id": "tl-dv",
+    "name": "tl;dv",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tldv.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "tl-dv",
+        "name": "tl;dv",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://tldv.io/"
+      }
+    ]
+  },
+  {
+    "id": "transcribe-video-to-the-text",
+    "name": "Transcribe Video: To The Text",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://video2text.ttt.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "transcribe-video-to-the-text",
+        "name": "Transcribe Video: To The Text",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://video2text.ttt.so/"
+      }
+    ]
+  },
+  {
+    "id": "transgate",
+    "name": "Transgate",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://transgate.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "transgate",
+        "name": "Transgate",
+        "label": "audio",
+        "url": "https://transgate.ai/"
+      }
+    ]
+  },
+  {
+    "id": "vapi",
+    "name": "Vapi",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://vapi.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vapi",
+        "name": "Vapi",
+        "label": "audio",
+        "url": "https://vapi.ai/"
+      }
+    ]
+  },
+  {
+    "id": "veritone-voice",
+    "name": "Veritone Voice",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.veritonevoice.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "veritone-voice",
+        "name": "Veritone Voice",
+        "label": "audio",
+        "url": "https://www.veritonevoice.com/"
+      }
+    ]
+  },
+  {
+    "id": "vibe-transcribe",
+    "name": "Vibe",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://thewh1teagle.github.io/vibe",
+    "repositories": [
+      "thewh1teagle/vibe"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vibe-transcribe",
+        "name": "Vibe",
+        "label": "audio",
+        "url": "https://thewh1teagle.github.io/vibe"
+      }
+    ]
+  },
+  {
+    "id": "vocal-separator",
+    "name": "Vocal Separator",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://vocalseparator.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "vocal-separator",
+        "name": "Vocal Separator",
+        "label": "audio-and-music",
+        "url": "https://vocalseparator.com/"
+      }
+    ]
+  },
+  {
+    "id": "voicebox",
+    "name": "Voicebox",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://voicebox.sh/",
+    "repositories": [
+      "jamiepine/voicebox"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "voicebox",
+        "name": "Voicebox",
+        "label": "audio",
+        "url": "https://voicebox.sh/"
+      }
+    ]
+  },
+  {
+    "id": "voqusa",
+    "name": "Voqusa",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.voqusa.com/en/free/instagram-transcript",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "voqusa",
+        "name": "Voqusa",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://www.voqusa.com/en/free/instagram-transcript"
+      }
+    ]
+  },
+  {
+    "id": "voxai",
+    "name": "VoxAI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://voxai.ethanflow.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "voxai",
+        "name": "VoxAI",
+        "label": "audio",
+        "url": "https://voxai.ethanflow.com/"
+      }
+    ]
+  },
+  {
+    "id": "wellsaid",
+    "name": "WellSaid",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://wellsaid.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "wellsaid",
+        "name": "WellSaid",
+        "label": "audio",
+        "url": "https://wellsaid.io/"
+      },
+      {
+        "source": "bible",
+        "key": "wellsaid-labs",
+        "name": "WellSaid Labs",
+        "label": "audio",
+        "url": "https://wellsaid.io/"
+      }
+    ]
+  },
+  {
+    "id": "whisper-api",
+    "name": "WhisperAPI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://whisper-api.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "whisper-api",
+        "name": "WhisperAPI",
+        "label": "audio",
+        "url": "https://whisper-api.com/"
+      }
+    ]
+  },
+  {
+    "id": "whodunnitai",
+    "name": "WhoDunnitAI",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.whodunnitai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "whodunnitai",
+        "name": "WhoDunnitAI",
+        "label": "audio",
+        "url": "https://www.whodunnitai.com/"
+      }
+    ]
+  },
+  {
+    "id": "wispr-flow",
+    "name": "Wispr Flow",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://wisprflow.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "wispr-flow",
+        "name": "Wispr Flow",
+        "label": "audio",
+        "url": "https://wisprflow.ai/"
+      }
+    ]
+  },
+  {
+    "id": "yarn-quebec",
+    "name": "Yarn Quebec",
+    "type": null,
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://quebec.yarn.so/",
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "yarn-quebec",
+        "name": "Yarn Quebec",
+        "label": "audio",
+        "url": "https://quebec.yarn.so/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "zenmic",
+    "name": "ZenMic",
+    "type": "platform",
+    "category": "voice",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://zenmic.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "zenmic",
+        "name": "ZenMic",
+        "label": "audio",
+        "url": "https://zenmic.com/"
+      }
+    ]
+  },
+  {
+    "id": "zoom-ai-companion",
+    "name": "Zoom AI Companion",
+    "type": null,
+    "category": "voice",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.zoom.com/en/products/ai-assistant/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "zoom-ai-companion",
+        "name": "Zoom AI Companion",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://www.zoom.com/en/products/ai-assistant/"
+      }
+    ]
+  }
+]

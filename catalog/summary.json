@@ -1,0 +1,45 @@
+{
+  "version": "0.1.0",
+  "importedAt": "2026-12-27",
+  "inputs": {
+    "base": 72,
+    "bible": 1024,
+    "awesome": 512
+  },
+  "grouped": 232,
+  "products": 1258,
+  "byCategory": {
+    "text": 137,
+    "image": 76,
+    "video": 83,
+    "music": 21,
+    "voice": 58,
+    "3d": 7,
+    "product_design": 13,
+    "graphic_design": 22,
+    "documents": 32,
+    "search": 131,
+    "code": 415,
+    "agents": 263
+  },
+  "byRule": {
+    "curated": 251,
+    "inferred": 940,
+    "prototype": 67
+  },
+  "separate": {
+    "reference": 24,
+    "component": 18,
+    "model": 38,
+    "unresolved": 9,
+    "repository_review": 20,
+    "archive": 5,
+    "organization": 4
+  },
+  "checkedUrls": 1488,
+  "primaryHttp200": 1079,
+  "flagged": 279,
+  "providers": 330,
+  "offers": 10872,
+  "distinctIdStrings": 4538
+}

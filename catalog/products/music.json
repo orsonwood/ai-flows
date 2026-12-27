@@ -1,0 +1,503 @@
+[
+  {
+    "id": "ai-song-maker",
+    "name": "AI Song Maker",
+    "type": "platform",
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aisongmaker.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-song-maker",
+        "name": "AI Song Maker",
+        "label": "audio",
+        "url": "https://aisongmaker.io/"
+      }
+    ]
+  },
+  {
+    "id": "aiva",
+    "name": "AIVA",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aiva.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aiva",
+        "name": "AIVA",
+        "label": "audio",
+        "url": "https://aiva.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "aiva",
+        "name": "AIVA",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://www.aiva.ai/"
+      }
+    ]
+  },
+  {
+    "id": "audiocraft",
+    "name": "AudioCraft",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://audiocraft.metademolab.com/",
+    "repositories": [
+      "facebookresearch/audiocraft"
+    ],
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "audiocraft",
+        "name": "AudioCraft",
+        "label": "audio",
+        "url": "https://audiocraft.metademolab.com/"
+      }
+    ]
+  },
+  {
+    "id": "beatoven-ai",
+    "name": "Beatoven.ai",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://beatoven.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "beatoven-ai",
+        "name": "Beatoven.ai",
+        "label": "audio",
+        "url": "https://beatoven.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "beatoven-ai",
+        "name": "Beatoven.ai",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://www.beatoven.ai/"
+      }
+    ]
+  },
+  {
+    "id": "boomy",
+    "name": "Boomy",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://boomy.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "boomy",
+        "name": "Boomy",
+        "label": "audio",
+        "url": "https://boomy.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "boomy",
+        "name": "Boomy",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://boomy.com/"
+      }
+    ]
+  },
+  {
+    "id": "easymusic-ai",
+    "name": "EasyMusic.AI",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://easymusic.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "easymusic-ai",
+        "name": "EasyMusic.AI",
+        "label": "audio",
+        "url": "https://easymusic.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ecrett-music",
+    "name": "Ecrett Music",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://ecrettmusic.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ecrett-music",
+        "name": "Ecrett Music",
+        "label": "audio",
+        "url": "https://ecrettmusic.com/"
+      }
+    ]
+  },
+  {
+    "id": "free-music-creator",
+    "name": "Free Music Creator",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://freemusiccreator.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "free-music-creator",
+        "name": "Free Music Creator",
+        "label": "audio",
+        "url": "https://freemusiccreator.ai/"
+      }
+    ]
+  },
+  {
+    "id": "loudly",
+    "name": "Loudly",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://loudly.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "loudly",
+        "name": "Loudly",
+        "label": "audio",
+        "url": "https://loudly.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "loudly",
+        "name": "Loudly",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://www.loudly.com/"
+      }
+    ]
+  },
+  {
+    "id": "mubert",
+    "name": "Mubert",
+    "type": null,
+    "category": "music",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://mubert.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "mubert",
+        "name": "Mubert",
+        "label": "music",
+        "vendor": "Mubert"
+      },
+      {
+        "source": "bible",
+        "key": "mubert",
+        "name": "Mubert",
+        "label": "audio",
+        "url": "https://mubert.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "mubert",
+        "name": "Mubert",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://mubert.com/"
+      }
+    ]
+  },
+  {
+    "id": "musicaura-ai",
+    "name": "Musicaura",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://musicaura.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "musicaura-ai",
+        "name": "Musicaura",
+        "label": "audio",
+        "url": "https://musicaura.ai/"
+      }
+    ]
+  },
+  {
+    "id": "remusic",
+    "name": "Remusic",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://remusic.ai/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "remusic",
+        "name": "Remusic",
+        "label": "audio",
+        "url": "https://remusic.ai/en"
+      }
+    ]
+  },
+  {
+    "id": "riffusion",
+    "name": "Riffusion",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.riffusion.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "riffusion",
+        "name": "Riffusion",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://www.riffusion.com/"
+      }
+    ]
+  },
+  {
+    "id": "soundful",
+    "name": "Soundful",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://soundful.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "soundful",
+        "name": "Soundful",
+        "label": "audio",
+        "url": "https://soundful.com/"
+      }
+    ]
+  },
+  {
+    "id": "soundraw",
+    "name": "Soundraw",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://soundraw.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "soundraw",
+        "name": "Soundraw",
+        "label": "audio",
+        "url": "https://soundraw.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "soundraw",
+        "name": "Soundraw",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://soundraw.io/"
+      }
+    ]
+  },
+  {
+    "id": "stableaudio",
+    "name": "Stable Audio",
+    "type": null,
+    "category": "music",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://stability.ai/stable-audio",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "stableaudio",
+        "name": "Stable Audio",
+        "label": "music",
+        "vendor": "Stability AI"
+      },
+      {
+        "source": "bible",
+        "key": "stable-audio",
+        "name": "Stable Audio",
+        "label": "audio",
+        "url": "https://stability.ai/stable-audio"
+      }
+    ]
+  },
+  {
+    "id": "suede",
+    "name": "Suede",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://suedeai.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "suede",
+        "name": "Suede",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://suedeai.ai/"
+      }
+    ]
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "type": "service",
+    "category": "music",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://suno.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "suno",
+        "name": "Suno",
+        "label": "music",
+        "vendor": "Suno"
+      },
+      {
+        "source": "bible",
+        "key": "suno",
+        "name": "Suno",
+        "label": "audio",
+        "url": "https://suno.com"
+      },
+      {
+        "source": "awesome",
+        "key": "suno",
+        "name": "Suno",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://suno.ai/"
+      }
+    ]
+  },
+  {
+    "id": "taranify",
+    "name": "Taranify",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://taranify.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "taranify",
+        "name": "Taranify",
+        "label": "agents",
+        "url": "https://taranify.com/"
+      }
+    ]
+  },
+  {
+    "id": "udio",
+    "name": "Udio",
+    "type": "service",
+    "category": "music",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.udio.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "udio",
+        "name": "Udio",
+        "label": "music",
+        "vendor": "Udio"
+      },
+      {
+        "source": "bible",
+        "key": "udio",
+        "name": "Udio",
+        "label": "audio",
+        "url": "https://www.udio.com"
+      },
+      {
+        "source": "awesome",
+        "key": "udio",
+        "name": "Udio",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://udio.com/"
+      }
+    ]
+  },
+  {
+    "id": "voicetoinstrument-com",
+    "name": "voicetoinstrument.com",
+    "type": null,
+    "category": "music",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://voicetoinstrument.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "voicetoinstrument-com",
+        "name": "voicetoinstrument.com",
+        "label": "audio-and-music",
+        "sub": "music-generation-and-composition",
+        "url": "https://voicetoinstrument.com"
+      }
+    ]
+  }
+]

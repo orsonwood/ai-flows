@@ -1,0 +1,536 @@
+[
+  {
+    "id": "addogs",
+    "name": "AdDogs",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.addogs.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "addogs",
+        "name": "AdDogs",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.addogs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "applore",
+    "name": "APPLORE",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://applore.app/ai-app-icon-generator",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "applore",
+        "name": "APPLORE",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://applore.app/ai-app-icon-generator"
+      }
+    ]
+  },
+  {
+    "id": "brandmark",
+    "name": "Brandmark",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://brandmark.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "brandmark",
+        "name": "Brandmark",
+        "label": "image-generation",
+        "url": "https://brandmark.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "brandmark",
+        "name": "Brandmark",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://brandmark.io/"
+      }
+    ]
+  },
+  {
+    "id": "breatic",
+    "name": "Breatic",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/orime-org/breatic",
+    "repositories": [
+      "orime-org/breatic"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "breatic",
+        "name": "Breatic",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://github.com/orime-org/breatic"
+      }
+    ]
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "presentation",
+        "source": "https://www.canva.com/create/presentations/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://www.canva.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "canva",
+        "name": "Canva Magic Studio",
+        "label": "graphic_design",
+        "vendor": "Canva"
+      },
+      {
+        "source": "bible",
+        "key": "canva",
+        "name": "Canva",
+        "label": "image-generation",
+        "url": "https://www.canva.com/"
+      },
+      {
+        "source": "bible",
+        "key": "canva-ai",
+        "name": "Canva AI",
+        "label": "image-generation",
+        "url": "https://www.canva.com/ai-image-generator/"
+      },
+      {
+        "source": "bible",
+        "key": "canva-magic-studio",
+        "name": "Canva Magic Studio",
+        "label": "image-generation",
+        "url": "https://www.canva.com/magic-studio/"
+      },
+      {
+        "source": "awesome",
+        "key": "canva-ai",
+        "name": "Canva AI",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.canva.com/"
+      }
+    ]
+  },
+  {
+    "id": "design-os-studio",
+    "name": "DESIGN:OS Studio",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://jangtrinh.github.io/design-os-studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "design-os-studio",
+        "name": "DESIGN:OS Studio",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://jangtrinh.github.io/design-os-studio/"
+      }
+    ]
+  },
+  {
+    "id": "editableimage",
+    "name": "EditableImage",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://editableimage.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "editableimage",
+        "name": "EditableImage",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://editableimage.com/"
+      }
+    ]
+  },
+  {
+    "id": "freepik-ai",
+    "name": "Freepik AI",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.freepik.com/ai",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "freepik-ai",
+        "name": "Freepik AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.freepik.com/ai"
+      }
+    ]
+  },
+  {
+    "id": "kittl",
+    "name": "Kittl",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.kittl.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kittl",
+        "name": "Kittl",
+        "label": "image-generation",
+        "url": "https://www.kittl.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "kittl",
+        "name": "Kittl",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.kittl.com/"
+      }
+    ]
+  },
+  {
+    "id": "klaruvo",
+    "name": "Klaruvo",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "klaruvo",
+        "name": "Klaruvo",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo"
+      }
+    ]
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://krea.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "krea",
+        "name": "Krea AI",
+        "label": "graphic_design",
+        "vendor": "Krea"
+      },
+      {
+        "source": "bible",
+        "key": "krea",
+        "name": "Krea",
+        "label": "image-generation",
+        "url": "https://krea.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "krea-ai",
+        "name": "Krea AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.krea.ai/"
+      }
+    ]
+  },
+  {
+    "id": "launch-automation-redesign",
+    "name": "Launch Automation Redesign",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://launchautomation.ai/redesign",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "launch-automation-redesign",
+        "name": "Launch Automation Redesign",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://launchautomation.ai/redesign"
+      }
+    ]
+  },
+  {
+    "id": "logoai",
+    "name": "LogoAI",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.logoai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "logoai",
+        "name": "LogoAI",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.logoai.com/"
+      }
+    ]
+  },
+  {
+    "id": "looka",
+    "name": "Looka",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://looka.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "looka",
+        "name": "Looka",
+        "label": "graphic_design",
+        "vendor": "Looka"
+      },
+      {
+        "source": "awesome",
+        "key": "looka",
+        "name": "Looka",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://looka.com/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-designer",
+    "name": "Microsoft Designer",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://designer.microsoft.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "microsoft-designer",
+        "name": "Microsoft Designer",
+        "label": "image-generation",
+        "url": "https://designer.microsoft.com/"
+      }
+    ]
+  },
+  {
+    "id": "napkin-ai",
+    "name": "Napkin AI",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://napkin.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "napkin-ai",
+        "name": "Napkin AI",
+        "label": "image-generation",
+        "url": "https://napkin.ai/"
+      }
+    ]
+  },
+  {
+    "id": "objekto",
+    "name": "objekto.io",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://objekto.io/en",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "objekto",
+        "name": "objekto.io",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://objekto.io/en"
+      }
+    ]
+  },
+  {
+    "id": "recraft",
+    "name": "Recraft",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://recraft.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "recraft",
+        "name": "Recraft AI",
+        "label": "graphic_design",
+        "vendor": "Recraft"
+      },
+      {
+        "source": "bible",
+        "key": "recraft",
+        "name": "Recraft",
+        "label": "image-generation",
+        "url": "https://recraft.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "recraft",
+        "name": "Recraft",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://recraft.ai/"
+      }
+    ]
+  },
+  {
+    "id": "seede-ai",
+    "name": "Seede AI",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://seede.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "seede-ai",
+        "name": "Seede AI",
+        "label": "image-generation",
+        "url": "https://seede.ai/"
+      }
+    ]
+  },
+  {
+    "id": "simplified-ai",
+    "name": "Simplified AI",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://simplified.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "simplified-ai",
+        "name": "Simplified AI",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://simplified.com/"
+      }
+    ]
+  },
+  {
+    "id": "svgstud-io",
+    "name": "SVGStud.io",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://svgstud.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "svgstud-io",
+        "name": "SVGStud.io",
+        "label": "image-generation",
+        "url": "https://svgstud.io/"
+      }
+    ]
+  },
+  {
+    "id": "vectorart-ai",
+    "name": "VectorArt.ai",
+    "type": null,
+    "category": "graphic_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://vectorart.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vectorart-ai",
+        "name": "VectorArt.ai",
+        "label": "image-generation",
+        "url": "https://vectorart.ai/"
+      }
+    ]
+  }
+]

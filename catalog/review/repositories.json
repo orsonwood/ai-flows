@@ -1,0 +1,1649 @@
+{
+  "checkedAt": "2026-12-27",
+  "results": {
+    "0x4m4/hexstrike-ai": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-08-03T14:33:09Z",
+      "repo": "0x4m4/hexstrike-ai"
+    },
+    "0xPlaygrounds/rig": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:26:05Z",
+      "repo": "0xPlaygrounds/rig"
+    },
+    "0xplaygrounds/rig": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:26:05Z",
+      "repo": "0xPlaygrounds/rig"
+    },
+    "ATH-MaaS/ComfyUI-Copilot": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-09-11T02:19:06Z",
+      "repo": "ATH-MaaS/ComfyUI-Copilot"
+    },
+    "AUTOMATIC1111/stable-diffusion-webui": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-03-02T07:00:53Z",
+      "repo": "AUTOMATIC1111/stable-diffusion-webui"
+    },
+    "AgentOps-AI/agentops": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-06-25T08:25:03Z",
+      "repo": "AgentOps-AI/agentops"
+    },
+    "Aider-AI/aider": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-05-22T14:02:20Z",
+      "repo": "Aider-AI/aider"
+    },
+    "AlexsJones/llmfit": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:24:20Z",
+      "repo": "AlexsJones/llmfit"
+    },
+    "All-Hands-AI/OpenHands": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T12:03:41Z",
+      "repo": "OpenHands/OpenHands"
+    },
+    "AntonOsika/gpt-engineer": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2025-05-14T10:15:10Z",
+      "repo": "AntonOsika/gpt-engineer"
+    },
+    "AstrBotDevs/AstrBot": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:44:08Z",
+      "repo": "AstrBotDevs/AstrBot"
+    },
+    "Azure/azure-mcp": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-02-06T15:52:58Z",
+      "repo": "Azure/azure-mcp"
+    },
+    "Canner/WrenAI": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T11:23:56Z",
+      "repo": "Canner/WrenAI"
+    },
+    "ChatLab/ChatLab": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T07:43:03Z",
+      "repo": "ChatLab/ChatLab"
+    },
+    "CherryHQ/cherry-studio": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:44:29Z",
+      "repo": "CherryHQ/cherry-studio"
+    },
+    "Cinnamon/kotaemon": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-07-14T16:53:59Z",
+      "repo": "Cinnamon/kotaemon"
+    },
+    "ConardLi/garden-skills": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-13T17:20:38Z",
+      "repo": "ConardLi/garden-skills"
+    },
+    "Ducksss/codex-profiles": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T20:54:36Z",
+      "repo": "Ducksss/codex-profiles"
+    },
+    "Edwardxlai/easyread": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:02:45Z",
+      "repo": "Edwardxlai/easyread"
+    },
+    "EpistasisLab/tpot": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-09-11T21:32:19Z",
+      "repo": "EpistasisLab/tpot"
+    },
+    "EschatiaLabs/localdive": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:38:31Z",
+      "repo": "EschatiaLabs/localdive"
+    },
+    "FlagOpen/FlagEmbedding": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-27T09:50:16Z",
+      "repo": "FlagOpen/FlagEmbedding"
+    },
+    "FlowiseAI/Flowise": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-08-13T12:38:19Z",
+      "repo": "FlowiseAI/Flowise"
+    },
+    "Flux159/mcp-server-kubernetes": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T07:18:31Z",
+      "repo": "Flux159/mcp-server-kubernetes"
+    },
+    "GAIR-NLP/OlympicArena": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-03-06T12:45:52Z",
+      "repo": "GAIR-NLP/OlympicArena"
+    },
+    "GLips/Figma-Context-MCP": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-20T06:26:13Z",
+      "repo": "GLips/Figma-Context-MCP"
+    },
+    "GeeeekExplorer/nano-vllm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-04-26T05:10:12Z",
+      "repo": "GeeeekExplorer/nano-vllm"
+    },
+    "Giskard-AI/giskard": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T18:16:01Z",
+      "repo": "Giskard-AI/giskard-oss"
+    },
+    "GoogleCloudPlatform/generative-ai": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T13:07:27Z",
+      "repo": "GoogleCloudPlatform/generative-ai"
+    },
+    "GreyDGL/PentestGPT": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T04:14:25Z",
+      "repo": "GreyDGL/PentestGPT"
+    },
+    "HelixDB/helix-db": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T11:07:23Z",
+      "repo": "HelixDB/helix-db"
+    },
+    "Ironclad/rivet": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-18T22:46:29Z",
+      "repo": "Ironclad/rivet"
+    },
+    "ItzCrazyKns/Vane": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-01T18:45:16Z",
+      "repo": "ItzCrazyKns/Vane"
+    },
+    "Kiln-AI/Kiln": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T09:15:13Z",
+      "repo": "Kiln-AI/Kiln"
+    },
+    "Kilo-Org/kilocode": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:22:44Z",
+      "repo": "Kilo-Org/kilocode"
+    },
+    "Leonard-IT/fix-this-page": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-11-26T07:42:35Z",
+      "repo": "Leonard-IT/fix-this-page"
+    },
+    "Leonxlnx/taste-skill": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:48:35Z",
+      "repo": "Leonxlnx/taste-skill"
+    },
+    "MemTensor/MemOS": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T10:55:06Z",
+      "repo": "MemTensor/MemOS"
+    },
+    "Mintplex-Labs/anything-llm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T05:06:15Z",
+      "repo": "Mintplex-Labs/anything-llm"
+    },
+    "Narcooo/inkos": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-13T06:29:32Z",
+      "repo": "Narcooo/inkos"
+    },
+    "NirDiamant/GenAI_Agents": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-11-24T09:20:28Z",
+      "repo": "NirDiamant/GenAI_Agents"
+    },
+    "NousResearch/hermes-agent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:29:09Z",
+      "repo": "NousResearch/hermes-agent"
+    },
+    "OakcoderX/solopup-memory": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T07:04:31Z",
+      "repo": "OakcoderX/solopup-memory"
+    },
+    "OpenHands/OpenHands": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T12:03:41Z",
+      "repo": "OpenHands/OpenHands"
+    },
+    "OpenPipe/ART": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-18T20:53:31Z",
+      "repo": "OpenPipe/ART"
+    },
+    "Orkas-AI/Orkas-VideoStudio": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T09:23:02Z",
+      "repo": "Orkas-AI/Orkas-VideoStudio"
+    },
+    "PaddlePaddle/PaddleNLP": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-05-23T02:54:28Z",
+      "repo": "PaddlePaddle/PaddleNLP"
+    },
+    "Panniantong/Agent-Reach": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T13:38:02Z",
+      "repo": "Panniantong/Agent-Reach"
+    },
+    "PrefectHQ/fastmcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:42:41Z",
+      "repo": "PrefectHQ/fastmcp"
+    },
+    "Psycoy/MixEval": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2024-11-10T02:23:50Z",
+      "repo": "JinjieNi/MixEval"
+    },
+    "PySpur-Dev/pyspur": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-06-29T17:53:12Z",
+      "repo": "PySpur-Dev/pyspur"
+    },
+    "Pythagora-io/gpt-pilot": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-06-18T18:38:25Z",
+      "repo": "Pythagora-io/gpt-pilot"
+    },
+    "Quinnod345/ponder": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-16T05:10:35Z",
+      "repo": "Quinnod345/ponder"
+    },
+    "RSSNext/Folo": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:57:42Z",
+      "repo": "RSSNext/Folo"
+    },
+    "RamiAwar/dataline": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-02-11T11:11:58Z",
+      "repo": "RamiAwar/dataline"
+    },
+    "RightNow-AI/openfang": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-12-22T10:26:34Z",
+      "repo": "RightNow-AI/openfang"
+    },
+    "RyanCodrai/turbovec": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-07T06:55:09Z",
+      "repo": "RyanCodrai/turbovec"
+    },
+    "SWE-agent/mini-swe-agent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-21T23:24:21Z",
+      "repo": "SWE-agent/mini-swe-agent"
+    },
+    "SciPhi-AI/R2R": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-11-07T01:02:44Z",
+      "repo": "ehl-markets/R2R"
+    },
+    "ScrapeGraphAI/Scrapegraph-ai": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-06T08:27:54Z",
+      "repo": "ScrapeGraphAI/Scrapegraph-ai"
+    },
+    "Shiaoming123/readme-skills": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-20T09:36:46Z",
+      "repo": "Shiaoming123/readme-skills"
+    },
+    "ShishirPatil/gorilla": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-17T06:06:24Z",
+      "repo": "ShishirPatil/gorilla"
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:17:56Z",
+      "repo": "Significant-Gravitas/AutoGPT"
+    },
+    "Skyvern-AI/skyvern": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T22:44:23Z",
+      "repo": "Skyvern-AI/skyvern"
+    },
+    "StevenStavrakis/obsidian-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-08T10:08:26Z",
+      "repo": "StevenStavrakis/obsidian-mcp"
+    },
+    "THUDM/GLM-4": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-08-05T07:08:46Z",
+      "repo": "zai-org/GLM-4"
+    },
+    "TencentCloud/TencentDB-Agent-Memory": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T14:06:15Z",
+      "repo": "TencentCloud/TencentDB-Agent-Memory"
+    },
+    "TheR1D/shell_gpt": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-07-02T06:03:01Z",
+      "repo": "TheR1D/shell_gpt"
+    },
+    "UKGovernmentBEIS/inspect_ai": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:52:05Z",
+      "repo": "UKGovernmentBEIS/inspect_ai"
+    },
+    "Zackriya-Solutions/meetily": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T13:48:38Z",
+      "repo": "Zackriya-Solutions/meetily"
+    },
+    "a2aproject/A2A": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-16T11:10:35Z",
+      "repo": "a2aproject/A2A"
+    },
+    "adhikasp/mcp-reddit": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-05-11T12:18:01Z",
+      "repo": "adhikasp/mcp-reddit"
+    },
+    "agenta-ai/agenta": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:45:11Z",
+      "repo": "Agenta-AI/agenta"
+    },
+    "agentskills/agentskills": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-11-04T19:47:27Z",
+      "repo": "agentskills/agentskills"
+    },
+    "ahujasid/blender-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-21T11:01:24Z",
+      "repo": "ahujasid/mcp-for-blender"
+    },
+    "ai-shifu/ChatALL": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-10-25T21:38:28Z",
+      "repo": "ai-shifu/ChatALL"
+    },
+    "ai-shifu/chatall": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-10-25T21:38:28Z",
+      "repo": "ai-shifu/ChatALL"
+    },
+    "aliasrobotics/cai": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-08-22T13:05:58Z",
+      "repo": "aliasrobotics/cai"
+    },
+    "alibaba/MNN": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T14:12:38Z",
+      "repo": "alibaba/MNN"
+    },
+    "alibaba/mnn": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T14:12:38Z",
+      "repo": "alibaba/MNN"
+    },
+    "alibaba/page-agent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T06:21:52Z",
+      "repo": "alibaba/page-agent"
+    },
+    "alphaxiv/feedback": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-10-13T19:16:37Z",
+      "repo": "alphaXiv/feedback"
+    },
+    "anaisbetts/mcp-youtube": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-08-16T10:30:36Z",
+      "repo": "anaisbetts/mcp-youtube"
+    },
+    "anthropics/claude-agent-sdk-demos": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-08-27T16:40:18Z",
+      "repo": "anthropics/claude-agent-sdk-demos"
+    },
+    "apache/singa": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-09T13:41:26Z",
+      "repo": "apache/singa"
+    },
+    "arthur-ai/arthur-engine": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T09:00:37Z",
+      "repo": "arthur-ai/arthur-engine"
+    },
+    "ath-maas/comfyui-copilot": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-09-11T02:19:06Z",
+      "repo": "ATH-MaaS/ComfyUI-Copilot"
+    },
+    "awslabs/mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T01:55:17Z",
+      "repo": "awslabs/mcp"
+    },
+    "babysor/MockingBird": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T02:21:30Z",
+      "repo": "babysor/UniversalThroat"
+    },
+    "bentoml/BentoML": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-10T01:31:09Z",
+      "repo": "bentoml/BentoML"
+    },
+    "black-forest-labs/flux": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-07-31T13:58:55Z",
+      "repo": "black-forest-labs/flux"
+    },
+    "browser-use/browser-use": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T16:58:17Z",
+      "repo": "browser-use/browser-use"
+    },
+    "browser-use/web-ui": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-11T17:40:59Z",
+      "repo": "browser-use/web-ui"
+    },
+    "business-science/ai-data-science-team": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-01-28T15:44:35Z",
+      "repo": "business-science/ai-data-science-team"
+    },
+    "camel-ai/camel": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-21T12:47:53Z",
+      "repo": "camel-ai/camel"
+    },
+    "camenduru/stable-diffusion-webui-colab": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-12-16T05:49:10Z",
+      "repo": "camenduru/stable-diffusion-webui-colab"
+    },
+    "can1357/oh-my-pi": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:48:47Z",
+      "repo": "can1357/oh-my-pi"
+    },
+    "charmbracelet/crush": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T05:04:34Z",
+      "repo": "charmbracelet/crush"
+    },
+    "chatchat-space/Langchain-Chatchat": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-11-10T09:27:42Z",
+      "repo": "chatchat-space/Langchain-Chatchat"
+    },
+    "chopratejas/headroom": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T22:08:24Z",
+      "repo": "headroomlabs-ai/headroom"
+    },
+    "chroma-core/chroma": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T21:08:18Z",
+      "repo": "chroma-core/chroma"
+    },
+    "chroma-core/chroma-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-09-17T20:20:13Z",
+      "repo": "chroma-core/chroma-mcp"
+    },
+    "cline/cline": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T21:24:18Z",
+      "repo": "cline/cline"
+    },
+    "cloudflare/mcp-server-cloudflare": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-21T10:57:48Z",
+      "repo": "cloudflare/mcp-server-cloudflare"
+    },
+    "cocoindex-io/cocoindex": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T00:14:16Z",
+      "repo": "cocoindex-io/cocoindex"
+    },
+    "code-yeongyu/oh-my-openagent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:36:47Z",
+      "repo": "code-yeongyu/oh-my-openagent"
+    },
+    "codeflash-ai/codeflash": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-11-26T01:14:00Z",
+      "repo": "codeflash-ai/codeflash"
+    },
+    "coleam00/Archon": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T15:53:27Z",
+      "repo": "coleam00/Archon"
+    },
+    "comet-ml/opik": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:42:19Z",
+      "repo": "comet-ml/opik"
+    },
+    "comfyanonymous/ComfyUI": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:46:43Z",
+      "repo": "Comfy-Org/ComfyUI"
+    },
+    "conardli/garden-skills": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-13T17:20:38Z",
+      "repo": "ConardLi/garden-skills"
+    },
+    "coze-dev/coze-studio": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-07-29T03:18:43Z",
+      "repo": "coze-dev/coze-studio"
+    },
+    "crystaldba/postgres-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T07:14:50Z",
+      "repo": "crystaldba/postgres-mcp"
+    },
+    "cube-js/cube.js": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:47:49Z",
+      "repo": "cube-js/cube"
+    },
+    "danielmiessler/Fabric": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T13:16:35Z",
+      "repo": "danielmiessler/Fabric"
+    },
+    "danielmiessler/LifeOS": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-13T23:07:55Z",
+      "repo": "danielmiessler/LifeOS"
+    },
+    "danielmiessler/fabric": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T13:16:35Z",
+      "repo": "danielmiessler/Fabric"
+    },
+    "danielmiessler/lifeos": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-13T23:07:55Z",
+      "repo": "danielmiessler/LifeOS"
+    },
+    "danny-avila/LibreChat": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:52:01Z",
+      "repo": "LibreChat-AI/LibreChat"
+    },
+    "dataelement/bisheng": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T04:52:32Z",
+      "repo": "dataelement/bisheng"
+    },
+    "deepseek-ai/Janus": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-02-01T07:58:29Z",
+      "repo": "deepseek-ai/Janus"
+    },
+    "deepseek-ai/janus": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-02-01T07:58:29Z",
+      "repo": "deepseek-ai/Janus"
+    },
+    "deepset-ai/haystack": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T14:23:01Z",
+      "repo": "deepset-ai/haystack"
+    },
+    "domdomegg/airtable-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T16:22:08Z",
+      "repo": "domdomegg/airtable-mcp-server"
+    },
+    "dyad-sh/dyad": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T06:31:36Z",
+      "repo": "dyad-sh/dyad"
+    },
+    "dzhng/deep-research": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T17:02:37Z",
+      "repo": "dzhng/deep-research"
+    },
+    "erithwik/mcp-hn": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-07-14T02:15:28Z",
+      "repo": "erithwik/mcp-hn"
+    },
+    "esengine/DeepSeek-Reasonix": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-11-12T08:30:31Z",
+      "repo": "esengine/DeepSeek-Reasonix"
+    },
+    "eth-sri/lmql": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-05-22T07:32:31Z",
+      "repo": "eth-sri/lmql"
+    },
+    "exa-labs/exa-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-19T03:34:34Z",
+      "repo": "exa-labs/exa-mcp-server"
+    },
+    "facebookresearch/audiocraft": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-03-03T21:50:32Z",
+      "repo": "facebookresearch/audiocraft"
+    },
+    "facebookresearch/detectron2": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T02:20:19Z",
+      "repo": "facebookresearch/detectron2"
+    },
+    "firecrawl/firecrawl": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T10:57:52Z",
+      "repo": "firecrawl/firecrawl"
+    },
+    "firecrawl/firecrawl-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T10:17:33Z",
+      "repo": "firecrawl/firecrawl-mcp-server"
+    },
+    "frankbria/ralph-claude-code": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T08:30:14Z",
+      "repo": "frankbria/ralph-claude-code"
+    },
+    "future-agi/future-agi": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:52:32Z",
+      "repo": "future-agi/future-agi"
+    },
+    "geeeekexplorer/nano-vllm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-04-26T05:10:12Z",
+      "repo": "GeeeekExplorer/nano-vllm"
+    },
+    "getsentry/sentry-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T09:04:43Z",
+      "repo": "getsentry/toolkit"
+    },
+    "github/github-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T16:24:22Z",
+      "repo": "github/github-mcp-server"
+    },
+    "googleapis/mcp-toolbox": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T14:59:35Z",
+      "repo": "googleapis/mcp-toolbox"
+    },
+    "grafana/mcp-grafana": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T00:36:51Z",
+      "repo": "grafana/mcp-grafana"
+    },
+    "great-expectations/great_expectations": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T20:31:32Z",
+      "repo": "fivetran/great_expectations"
+    },
+    "greydgl/pentestgpt": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T04:14:25Z",
+      "repo": "GreyDGL/PentestGPT"
+    },
+    "hacksider/Deep-Live-Cam": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T06:15:11Z",
+      "repo": "hacksider/Deep-Live-Cam"
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T10:35:13Z",
+      "repo": "harry0703/MoneyPrinterTurbo"
+    },
+    "hexabot-ai/hexabot": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T06:49:48Z",
+      "repo": "hexabot-ai/Hexabot"
+    },
+    "heygen-com/hyperframes": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:30:49Z",
+      "repo": "heygen-com/hyperframes"
+    },
+    "hiyouga/LLaMA-Factory": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T03:02:10Z",
+      "repo": "hiyouga/LlamaFactory"
+    },
+    "huggingface/smolagents": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T08:59:24Z",
+      "repo": "huggingface/smolagents"
+    },
+    "hugohe3/ppt-master": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:37:06Z",
+      "repo": "hugohe3/ppt-master"
+    },
+    "iii-hq/iii": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T11:16:18Z",
+      "repo": "iii-hq/iii"
+    },
+    "infiniflow/ragflow": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T13:06:50Z",
+      "repo": "infiniflow/ragflow"
+    },
+    "itzcrazykns/vane": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-01T18:45:16Z",
+      "repo": "ItzCrazyKns/Vane"
+    },
+    "jamiepine/voicebox": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-16T05:30:15Z",
+      "repo": "jamiepine/voicebox"
+    },
+    "jan-bogaerts/md2": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T16:23:56Z",
+      "repo": "jan-bogaerts/md2"
+    },
+    "janhq/jan": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-11-23T07:01:13Z",
+      "repo": "janhq/jan"
+    },
+    "jerhadf/linear-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-05-01T19:45:31Z",
+      "repo": "jerhadf/linear-mcp-server"
+    },
+    "jina-ai/jina": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2025-03-24T13:59:54Z",
+      "repo": "jina-ai/serve"
+    },
+    "jlowin/fastmcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:42:41Z",
+      "repo": "PrefectHQ/fastmcp"
+    },
+    "jo-inc/camofox-browser": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T09:59:39Z",
+      "repo": "jo-inc/camofox-browser"
+    },
+    "jundot/omlx": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:04:32Z",
+      "repo": "jundot/omlx"
+    },
+    "kagisearch/kagimcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-08T21:54:34Z",
+      "repo": "kagisearch/kagimcp"
+    },
+    "koala73/worldmonitor": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:53:13Z",
+      "repo": "koala73/worldmonitor"
+    },
+    "langchain-ai/langgraph": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T12:17:30Z",
+      "repo": "langchain-ai/langgraph"
+    },
+    "langflow-ai/langflow": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T00:23:53Z",
+      "repo": "langflow-ai/langflow"
+    },
+    "langfuse/langfuse": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T10:42:45Z",
+      "repo": "langfuse/langfuse"
+    },
+    "lastmile-ai/mcp-agent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-01-25T16:35:16Z",
+      "repo": "lastmile-ai/mcp-agent"
+    },
+    "llmware-ai/llmware": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:11:45Z",
+      "repo": "llmware-ai/llmware"
+    },
+    "logspace-ai/langflow": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T00:23:53Z",
+      "repo": "langflow-ai/langflow"
+    },
+    "lsdefine/GenericAgent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T06:07:42Z",
+      "repo": "lsdefine/GenericAgent"
+    },
+    "lsdefine/genericagent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T06:07:42Z",
+      "repo": "lsdefine/GenericAgent"
+    },
+    "ludwig-ai/ludwig": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:31:44Z",
+      "repo": "ludwig-ai/ludwig"
+    },
+    "lyogavin/airllm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T06:11:44Z",
+      "repo": "lyogavin/airllm"
+    },
+    "makenotion/notion-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-18T18:30:48Z",
+      "repo": "makenotion/notion-mcp-server"
+    },
+    "makorise/codex-local-hub": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T11:43:33Z",
+      "repo": "makorise/codex-local-hub"
+    },
+    "marcotcr/lime": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2024-07-25T20:32:21Z",
+      "repo": "marcotcr/lime"
+    },
+    "maximhq/bifrost": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:32:35Z",
+      "repo": "maximhq/bifrost"
+    },
+    "mckaywrigley/chatbot-ui": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2024-08-03T00:38:07Z",
+      "repo": "mckaywrigley/chatbot-ui"
+    },
+    "mendableai/firecrawl-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T10:17:33Z",
+      "repo": "firecrawl/firecrawl-mcp-server"
+    },
+    "microsoft/autogen": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-11-12T10:19:36Z",
+      "repo": "microsoft/autogen"
+    },
+    "microsoft/playwright-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T00:58:04Z",
+      "repo": "microsoft/playwright-mcp"
+    },
+    "microsoft/semantic-kernel": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T14:45:01Z",
+      "repo": "microsoft/semantic-kernel"
+    },
+    "mlflow/mlflow": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:51:12Z",
+      "repo": "mlflow/mlflow"
+    },
+    "modelcontextprotocol/python-sdk": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T10:42:02Z",
+      "repo": "modelcontextprotocol/python-sdk"
+    },
+    "modelcontextprotocol/servers": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T01:33:07Z",
+      "repo": "modelcontextprotocol/servers"
+    },
+    "modelcontextprotocol/servers-archived": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2025-05-28T17:57:12Z",
+      "repo": "modelcontextprotocol/servers-archived"
+    },
+    "modelcontextprotocol/typescript-sdk": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T16:11:01Z",
+      "repo": "modelcontextprotocol/typescript-sdk"
+    },
+    "modelscope/agentscope": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T10:11:02Z",
+      "repo": "agentscope-ai/agentscope"
+    },
+    "modzy/chassis": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2024-04-24T18:57:41Z",
+      "repo": "chassisml/chassis"
+    },
+    "molly554/whiteboard-ai-tutor": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T13:29:01Z",
+      "repo": "molly554/whiteboard-ai-tutor"
+    },
+    "mudler/LocalAI": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:36:55Z",
+      "repo": "mudler/LocalAI"
+    },
+    "mukul975/Anthropic-Cybersecurity-Skills": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-10T04:50:04Z",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills"
+    },
+    "n8n-io/n8n": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:01:40Z",
+      "repo": "n8n-io/n8n"
+    },
+    "narcooo/inkos": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-13T06:29:32Z",
+      "repo": "Narcooo/inkos"
+    },
+    "nari-labs/dia": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-11-19T21:11:55Z",
+      "repo": "nari-labs/dia"
+    },
+    "nexu-io/html-anything": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T00:37:06Z",
+      "repo": "nexu-io/openmotion"
+    },
+    "nickclyde/duckduckgo-mcp-server": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T19:03:14Z",
+      "repo": "nickclyde/duckduckgo-mcp-server"
+    },
+    "obra/superpowers": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T21:18:50Z",
+      "repo": "obra/superpowers"
+    },
+    "onnx/onnx": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T06:38:21Z",
+      "repo": "onnx/onnx"
+    },
+    "op7418/guizang-ppt-skill": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-30T12:45:28Z",
+      "repo": "op7418/guizang-ppt-skill"
+    },
+    "open-mmlab/mmagic": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2024-08-06T07:19:40Z",
+      "repo": "open-mmlab/mmagic"
+    },
+    "openai/evals": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T01:02:54Z",
+      "repo": "openai/evals"
+    },
+    "openai/swarm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-04-15T17:10:28Z",
+      "repo": "openai/swarm"
+    },
+    "openai/whisper": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-08-31T17:19:19Z",
+      "repo": "openai/whisper"
+    },
+    "opendataloader-project/opendataloader-pdf": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T05:29:36Z",
+      "repo": "opendataloader-project/opendataloader-pdf"
+    },
+    "optuna/optuna": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-11T09:23:11Z",
+      "repo": "optuna/optuna"
+    },
+    "orbi-build/orbi": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T10:26:36Z",
+      "repo": "orbi-build/orbi"
+    },
+    "orime-org/breatic": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T10:07:47Z",
+      "repo": "orime-org/breatic"
+    },
+    "panniantong/agent-reach": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T13:38:02Z",
+      "repo": "Panniantong/Agent-Reach"
+    },
+    "perplexityai/modelcontextprotocol": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T23:29:18Z",
+      "repo": "perplexityai/modelcontextprotocol"
+    },
+    "postgresml/postgresml": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-07-01T12:26:02Z",
+      "repo": "postgresml/postgresml"
+    },
+    "ppl-ai/modelcontextprotocol": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T23:29:18Z",
+      "repo": "perplexityai/modelcontextprotocol"
+    },
+    "pycaret/pycaret": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-07-23T00:34:25Z",
+      "repo": "pycaret/pycaret"
+    },
+    "qdrant/mcp-server-qdrant": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T18:13:09Z",
+      "repo": "qdrant/mcp-server-qdrant"
+    },
+    "quivrhq/megaparse": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-15T11:49:36Z",
+      "repo": "The-Vibe-Company/megaparse"
+    },
+    "rabrain/ai-chat": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-01-08T14:30:39Z",
+      "repo": "rabrain/ai-chat"
+    },
+    "ray-project/ray": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:06:54Z",
+      "repo": "ray-project/ray"
+    },
+    "recommenders-team/recommenders": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T18:30:25Z",
+      "repo": "recommenders-team/recommenders"
+    },
+    "rember/rember-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-03-28T09:29:27Z",
+      "repo": "rember/rember-mcp"
+    },
+    "replicate/replicate-javascript": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-11-17T22:50:08Z",
+      "repo": "replicate/replicate-javascript"
+    },
+    "rlaope/oh-my-hermes": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:48:39Z",
+      "repo": "rlaope/oh-my-hermes"
+    },
+    "rohitg00/agentmemory": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:44:28Z",
+      "repo": "rohitg00/agentmemory"
+    },
+    "rtk-ai/rtk": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T12:18:29Z",
+      "repo": "rtk-ai/rtk"
+    },
+    "run-llama/rags": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2024-04-05T05:36:59Z",
+      "repo": "run-llama/rags"
+    },
+    "safishamsi/graphify": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:34:42Z",
+      "repo": "Graphify-Labs/graphify"
+    },
+    "salesforce/CodeT5": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-06-25T16:27:18Z",
+      "repo": "salesforce/CodeT5"
+    },
+    "sarvarbekabdupattoyev/dictator-win": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-17T17:39:06Z",
+      "repo": "sarvarbekabdupattoyev/dictator-win"
+    },
+    "sciphi-ai/r2r": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-11-07T01:02:44Z",
+      "repo": "ehl-markets/R2R"
+    },
+    "sgl-project/sglang": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:45:35Z",
+      "repo": "sgl-project/sglang"
+    },
+    "sigoden/aichat": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-02-23T11:16:42Z",
+      "repo": "sigoden/aichat"
+    },
+    "simonw/llm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-14T15:48:15Z",
+      "repo": "simonw/llm"
+    },
+    "sinaptik-ai/pandas-ai": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-10-28T10:02:13Z",
+      "repo": "sinaptik-ai/pandas-ai"
+    },
+    "sirmews/apple-notes-mcp": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2024-12-11T08:20:57Z",
+      "repo": "sirmews/apple-notes-mcp"
+    },
+    "slundberg/shap": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:13:51Z",
+      "repo": "shap/shap"
+    },
+    "spikonado/sprocket": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:51:53Z",
+      "repo": "spikonado/sprocket"
+    },
+    "stripe/agent-toolkit": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T20:11:38Z",
+      "repo": "stripe/ai"
+    },
+    "stripe/ai": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T20:11:38Z",
+      "repo": "stripe/ai"
+    },
+    "svc-develop-team/so-vits-svc": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2023-11-11T13:11:31Z",
+      "repo": "svc-develop-team/so-vits-svc"
+    },
+    "systempromptio/systemprompt-template": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-16T19:36:45Z",
+      "repo": "systempromptio/systemprompt-template"
+    },
+    "szczyglis-dev/py-gpt": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-06T02:37:46Z",
+      "repo": "szczyglis-dev/py-gpt"
+    },
+    "tatsu-lab/alpaca_eval": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-08-09T07:23:36Z",
+      "repo": "tatsu-lab/alpaca_eval"
+    },
+    "tevonsb/homeassistant-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-01-25T20:52:22Z",
+      "repo": "tevonsb/homeassistant-mcp"
+    },
+    "ther1d/shell_gpt": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-07-02T06:03:01Z",
+      "repo": "TheR1D/shell_gpt"
+    },
+    "thewh1teagle/vibe": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-01T23:38:29Z",
+      "repo": "thewh1teagle/vibe"
+    },
+    "timescale/pgai": {
+      "archived": true,
+      "disabled": false,
+      "pushedAt": "2026-05-27T13:37:44Z",
+      "repo": "timescale/pgai"
+    },
+    "topoteretes/cognee": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:58:33Z",
+      "repo": "topoteretes/cognee"
+    },
+    "treeverse/dvc": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T11:39:03Z",
+      "repo": "treeverse/dvc"
+    },
+    "truera/trulens": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T12:58:11Z",
+      "repo": "truera/trulens"
+    },
+    "trycua/cua": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:52:56Z",
+      "repo": "trycua/cua"
+    },
+    "ultralytics/ultralytics": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:48:14Z",
+      "repo": "ultralytics/ultralytics"
+    },
+    "unslothai/unsloth": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:54:28Z",
+      "repo": "unslothai/unsloth"
+    },
+    "varunneal/spotify-mcp": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-03-11T14:15:06Z",
+      "repo": "varunneal/spotify-mcp"
+    },
+    "vellum-ai/vellum-assistant": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-17T08:08:51Z",
+      "repo": "vellum-ai/vellum-assistant"
+    },
+    "vespa-engine/sample-apps": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T19:21:14Z",
+      "repo": "vespa-engine/sample-apps"
+    },
+    "vllm-project/vllm": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:38:07Z",
+      "repo": "vllm-project/vllm"
+    },
+    "volcengine/MineContext": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-05-07T13:23:05Z",
+      "repo": "volcengine/MineContext"
+    },
+    "vostride/agent-qa": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T12:30:09Z",
+      "repo": "vostride/agent-qa"
+    },
+    "wanshuiyin/Auto-claude-code-research-in-sleep": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T10:10:42Z",
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep"
+    },
+    "wanshuiyin/auto-claude-code-research-in-sleep": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T10:10:42Z",
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep"
+    },
+    "web-arena-x/visualwebarena": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2024-11-09T00:47:00Z",
+      "repo": "web-arena-x/visualwebarena"
+    },
+    "xbtlin/ai-berkshire": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:34:35Z",
+      "repo": "xbtlin/ai-berkshire"
+    },
+    "xerrors/Yuxi": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-26T13:24:54Z",
+      "repo": "xerrors/Yuxi"
+    },
+    "yamadashy/repomix": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T16:34:03Z",
+      "repo": "yamadashy/repomix"
+    },
+    "yylo-dev/yylo": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-25T02:53:52Z",
+      "repo": "yylo-dev/yylo"
+    },
+    "zai-org/CogVideo": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2025-11-04T11:19:04Z",
+      "repo": "zai-org/CogVideo"
+    },
+    "zed-industries/zed": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:57:30Z",
+      "repo": "zed-industries/zed"
+    },
+    "zylon-ai/private-gpt": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T08:12:41Z",
+      "repo": "zylon-ai/private-gpt"
+    },
+    "microsoft/agent-lightning": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-18T09:05:25Z",
+      "repo": "microsoft/agent-lightning"
+    },
+    "bytedance/deer-flow": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T15:47:27Z",
+      "repo": "bytedance/deer-flow"
+    },
+    "promptfoo/promptfoo": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-27T17:52:51Z",
+      "repo": "promptfoo/promptfoo"
+    },
+    "github/spec-kit": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-24T21:53:14Z",
+      "repo": "github/spec-kit"
+    },
+    "cyclotruc/gitingest": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-23T22:32:05Z",
+      "repo": "coderamp-labs/gitingest"
+    },
+    "run-llama/llama_index": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-22T22:04:05Z",
+      "repo": "run-llama/llama_index"
+    },
+    "SWE-agent/SWE-agent": {
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-21T23:24:58Z",
+      "repo": "SWE-agent/SWE-agent"
+    }
+  }
+}

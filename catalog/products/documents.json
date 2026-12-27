@@ -1,0 +1,720 @@
+[
+  {
+    "id": "ai-ebook-pro",
+    "name": "AI eBook Pro",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aiebookpro.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ai-ebook-pro",
+        "name": "AI eBook Pro",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://aiebookpro.com/"
+      }
+    ]
+  },
+  {
+    "id": "aipdf",
+    "name": "aiPDF",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aipdf.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aipdf",
+        "name": "aiPDF",
+        "label": "rag",
+        "url": "https://aipdf.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ankidecks-ai",
+    "name": "AnkiDecks AI",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://anki-decks.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ankidecks-ai",
+        "name": "AnkiDecks AI",
+        "label": "writing",
+        "url": "https://anki-decks.com/"
+      }
+    ]
+  },
+  {
+    "id": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.beautiful.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "beautiful-ai",
+        "name": "Beautiful.ai",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://www.beautiful.ai/"
+      }
+    ]
+  },
+  {
+    "id": "bricks",
+    "name": "Bricks",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://thebricks.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "bricks",
+        "name": "Bricks",
+        "label": "writing",
+        "url": "https://thebricks.com/"
+      }
+    ]
+  },
+  {
+    "id": "chat-with-pdf-copilot",
+    "name": "Chat With PDF by Copilot.us",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://copilot.us/apps/chat-with-pdf",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chat-with-pdf-copilot",
+        "name": "Chat With PDF by Copilot.us",
+        "label": "rag",
+        "url": "https://copilot.us/apps/chat-with-pdf"
+      }
+    ]
+  },
+  {
+    "id": "chatpdf",
+    "name": "ChatPDF",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://chatpdf.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatpdf",
+        "name": "ChatPDF",
+        "label": "rag",
+        "url": "https://chatpdf.com/"
+      }
+    ]
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "type": "platform",
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://clickup.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "clickup",
+        "name": "ClickUp",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://clickup.com/"
+      }
+    ]
+  },
+  {
+    "id": "coda",
+    "name": "Superhuman Docs",
+    "type": "service",
+    "category": "documents",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "wiki",
+        "source": "https://coda.io/solutions/scenario/knowledge-management",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://coda.io/",
+    "evidence": "https://help.superhuman.com/hc/en-us/articles/46210093285773-What-s-changing-Coda-becomes-Superhuman-Docs",
+    "flags": [
+      "request_failed",
+      "renamed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "coda",
+        "name": "Coda AI",
+        "label": "documents",
+        "vendor": "Coda"
+      }
+    ]
+  },
+  {
+    "id": "docgpt-ai-writer",
+    "name": "DocGPT AI Writer for Docs",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://workspace.google.com/u/0/marketplace/app/docgpt_ai_writer_for_docs/466607203252",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "docgpt-ai-writer",
+        "name": "DocGPT AI Writer for Docs",
+        "label": "writing",
+        "url": "https://workspace.google.com/u/0/marketplace/app/docgpt_ai_writer_for_docs/466607203252"
+      }
+    ]
+  },
+  {
+    "id": "easyread",
+    "name": "EasyRead",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://edwardxlai.github.io/easyread/",
+    "repositories": [
+      "Edwardxlai/easyread"
+    ],
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "easyread",
+        "name": "EasyRead",
+        "label": "rag",
+        "url": "https://edwardxlai.github.io/easyread/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "fynk",
+    "name": "Fynk",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://fynk.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "fynk",
+        "name": "Fynk",
+        "label": "writing",
+        "url": "https://fynk.com/"
+      }
+    ]
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "type": "service",
+    "category": "documents",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "presentation",
+        "source": "https://gamma.app/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://gamma.app/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "gamma",
+        "name": "Gamma",
+        "label": "documents",
+        "vendor": "Gamma"
+      },
+      {
+        "source": "bible",
+        "key": "gamma",
+        "name": "Gamma",
+        "label": "writing",
+        "url": "https://gamma.app/"
+      },
+      {
+        "source": "awesome",
+        "key": "gamma",
+        "name": "Gamma",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://gamma.app/"
+      }
+    ]
+  },
+  {
+    "id": "gpt-for-sheets",
+    "name": "GPT for Sheets",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://workspace.google.com/marketplace/app/gpt_for_sheets_docs_forms_slides/466607203252",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpt-for-sheets",
+        "name": "GPT for Sheets",
+        "label": "writing",
+        "url": "https://workspace.google.com/marketplace/app/gpt_for_sheets_docs_forms_slides/466607203252"
+      }
+    ]
+  },
+  {
+    "id": "gpt-for-sheets-and-docs",
+    "name": "GPT for Sheets and Docs",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpt-for-sheets-and-docs",
+        "name": "GPT for Sheets and Docs",
+        "label": "writing",
+        "url": "https://workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654"
+      }
+    ]
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.granola.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "granola",
+        "name": "Granola",
+        "label": "writing",
+        "url": "https://www.granola.ai/"
+      }
+    ]
+  },
+  {
+    "id": "htmlslides",
+    "name": "htmlslides",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.htmlslides.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "htmlslides",
+        "name": "htmlslides",
+        "label": "writing",
+        "url": "https://www.htmlslides.ai/"
+      }
+    ]
+  },
+  {
+    "id": "humata-ai",
+    "name": "Humata.ai",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://humata.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "humata-ai",
+        "name": "Humata.ai",
+        "label": "rag",
+        "url": "https://humata.ai/"
+      }
+    ]
+  },
+  {
+    "id": "imagineyourbook",
+    "name": "ImagineYourBook",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.imagineyourbook.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "imagineyourbook",
+        "name": "ImagineYourBook",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://www.imagineyourbook.com/"
+      }
+    ]
+  },
+  {
+    "id": "jenni-ai",
+    "name": "Jenni AI",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://jenni.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "jenni-ai",
+        "name": "Jenni AI",
+        "label": "writing",
+        "url": "https://jenni.ai/"
+      }
+    ]
+  },
+  {
+    "id": "mem",
+    "name": "Mem",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://mem.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mem-ai",
+        "name": "Mem",
+        "label": "writing",
+        "url": "https://mem.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "mem",
+        "name": "Mem",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://mem.ai/"
+      }
+    ]
+  },
+  {
+    "id": "notegen",
+    "name": "NoteGen",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://notegen.top/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "notegen",
+        "name": "NoteGen",
+        "label": "writing",
+        "url": "https://notegen.top/"
+      }
+    ]
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "type": "platform",
+    "category": "documents",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "wiki",
+        "source": "https://www.notion.com/product/wikis",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://www.notion.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "notion",
+        "name": "Notion AI",
+        "label": "documents",
+        "vendor": "Notion"
+      },
+      {
+        "source": "bible",
+        "key": "notion-ai",
+        "name": "Notion AI",
+        "label": "writing",
+        "url": "https://www.notion.so/product/ai"
+      },
+      {
+        "source": "awesome",
+        "key": "notion",
+        "name": "Notion",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://www.notion.so"
+      },
+      {
+        "source": "awesome",
+        "key": "notion-ai",
+        "name": "Notion AI",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://www.notion.so/product/ai"
+      }
+    ]
+  },
+  {
+    "id": "plainer",
+    "name": "Plainer",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://plainer.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "plainer",
+        "name": "Plainer",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://plainer.app/"
+      }
+    ]
+  },
+  {
+    "id": "plus-ai",
+    "name": "Plus AI for Google Slides",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.plusai.com/plus-ai-for-google-slides",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "plus-ai",
+        "name": "Plus AI for Google Slides",
+        "label": "writing",
+        "url": "https://www.plusai.com/plus-ai-for-google-slides"
+      }
+    ]
+  },
+  {
+    "id": "ppt-master",
+    "name": "PPT Master",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://hugohe3.github.io/ppt-master",
+    "repositories": [
+      "hugohe3/ppt-master"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ppt-master",
+        "name": "PPT Master",
+        "label": "writing",
+        "url": "https://hugohe3.github.io/ppt-master"
+      }
+    ]
+  },
+  {
+    "id": "presenton",
+    "name": "Presenton",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://presenton.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "presenton",
+        "name": "Presenton",
+        "label": "writing",
+        "url": "https://presenton.ai/"
+      }
+    ]
+  },
+  {
+    "id": "reflect",
+    "name": "Reflect",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://reflect.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "reflect",
+        "name": "Reflect",
+        "label": "writing",
+        "url": "https://reflect.app/"
+      }
+    ]
+  },
+  {
+    "id": "rember",
+    "name": "Rember",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://rember.com/",
+    "repositories": [
+      "rember/rember-mcp"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rember",
+        "name": "Rember",
+        "label": "writing",
+        "url": "https://rember.com/"
+      }
+    ]
+  },
+  {
+    "id": "slideswizard",
+    "name": "SlidesWizard",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://slideswizard.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "slideswizard",
+        "name": "SlidesWizard",
+        "label": "writing",
+        "url": "https://slideswizard.io/"
+      }
+    ]
+  },
+  {
+    "id": "taskade",
+    "name": "Taskade",
+    "type": null,
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://taskade.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "taskade",
+        "name": "Taskade",
+        "label": "agents",
+        "url": "https://taskade.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "taskade",
+        "name": "Taskade",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://www.taskade.com/"
+      }
+    ]
+  },
+  {
+    "id": "x-doc-ai",
+    "name": "X-doc AI",
+    "type": "platform",
+    "category": "documents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://x-doc.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "x-doc-ai",
+        "name": "X-doc AI",
+        "label": "writing",
+        "url": "https://x-doc.ai/"
+      }
+    ]
+  }
+]

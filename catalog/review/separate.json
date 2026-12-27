@@ -1,0 +1,2337 @@
+[
+  {
+    "id": "a2a-protocol",
+    "name": "A2A Protocol",
+    "reason": "reference",
+    "url": "https://a2a-protocol.org/",
+    "repositories": [
+      "a2aproject/A2A"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "a2a-protocol",
+        "name": "A2A Protocol",
+        "label": "agents",
+        "url": "https://a2a-protocol.org/"
+      }
+    ]
+  },
+  {
+    "id": "agent-skills",
+    "name": "Agent Skills",
+    "reason": "component",
+    "url": "https://agentskills.io/",
+    "repositories": [
+      "agentskills/agentskills"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agent-skills",
+        "name": "Agent Skills",
+        "label": "agents",
+        "url": "https://agentskills.io/"
+      }
+    ]
+  },
+  {
+    "id": "alpaca-eval",
+    "name": "AlpacaEval",
+    "reason": "reference",
+    "url": "https://tatsu-lab.github.io/alpaca_eval",
+    "repositories": [
+      "tatsu-lab/alpaca_eval"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "alpaca-eval",
+        "name": "AlpacaEval",
+        "label": "eval",
+        "url": "https://tatsu-lab.github.io/alpaca_eval"
+      }
+    ]
+  },
+  {
+    "id": "amazon-nova-reel",
+    "name": "Amazon Nova Reel",
+    "reason": "model",
+    "url": "https://aws.amazon.com/ai/generative-ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "amazon-nova-reel",
+        "name": "Amazon Nova Reel",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://aws.amazon.com/ai/generative-ai/"
+      }
+    ]
+  },
+  {
+    "id": "amazon-q",
+    "name": "Amazon Q",
+    "reason": "unresolved",
+    "url": "https://aws.amazon.com/q",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "amazon-q",
+        "name": "Amazon Q",
+        "label": "coding",
+        "url": "https://aws.amazon.com/q"
+      }
+    ]
+  },
+  {
+    "id": "anthropic-cybersecurity-skills",
+    "name": "Anthropic Cybersecurity Skills",
+    "reason": "component",
+    "url": "https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/",
+    "repositories": [
+      "mukul975/Anthropic-Cybersecurity-Skills"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "anthropic-cybersecurity-skills",
+        "name": "Anthropic Cybersecurity Skills",
+        "label": "agents",
+        "url": "https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/"
+      }
+    ]
+  },
+  {
+    "id": "apache-mxnet",
+    "name": "Apache MXNet",
+    "reason": "unresolved",
+    "url": "https://mxnet.apache.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "apache-mxnet",
+        "name": "Apache MXNet",
+        "label": "miscellaneous",
+        "sub": "specialized-ai-applications",
+        "url": "https://mxnet.apache.org/"
+      }
+    ]
+  },
+  {
+    "id": "apple-notes-mcp",
+    "name": "Apple Notes MCP",
+    "reason": "repository_review",
+    "url": "https://github.com/sirmews/apple-notes-mcp",
+    "repositories": [
+      "sirmews/apple-notes-mcp"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "apple-notes-mcp",
+        "name": "Apple Notes MCP",
+        "label": "mcp-servers",
+        "url": "https://github.com/sirmews/apple-notes-mcp"
+      }
+    ]
+  },
+  {
+    "id": "autogen",
+    "name": "AutoGen",
+    "reason": "repository_review",
+    "url": "https://microsoft.github.io/autogen/",
+    "repositories": [
+      "microsoft/autogen"
+    ],
+    "flags": [
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "autogen",
+        "name": "AutoGen",
+        "label": "agents",
+        "url": "https://microsoft.github.io/autogen/"
+      },
+      {
+        "source": "awesome",
+        "key": "autogen",
+        "name": "AutoGen",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://github.com/microsoft/autogen"
+      }
+    ]
+  },
+  {
+    "id": "azure-mcp",
+    "name": "Azure MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/Azure/azure-mcp",
+    "repositories": [
+      "Azure/azure-mcp"
+    ],
+    "flags": [
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "azure-mcp",
+        "name": "Azure MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/Azure/azure-mcp"
+      }
+    ]
+  },
+  {
+    "id": "berkeley-function-calling-leaderboard",
+    "name": "Berkeley Function-Calling Leaderboard",
+    "reason": "reference",
+    "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+    "repositories": [
+      "ShishirPatil/gorilla"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "berkeley-function-calling-leaderboard",
+        "name": "Berkeley Function-Calling Leaderboard",
+        "label": "eval",
+        "url": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+      }
+    ]
+  },
+  {
+    "id": "bge-embedding",
+    "name": "BGE (BAAI General Embedding)",
+    "reason": "model",
+    "url": "http://www.bge-model.com/",
+    "repositories": [
+      "FlagOpen/FlagEmbedding"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "bge-embedding",
+        "name": "BGE (BAAI General Embedding)",
+        "label": "rag",
+        "url": "http://www.bge-model.com/"
+      }
+    ]
+  },
+  {
+    "id": "brave-search-mcp",
+    "name": "Brave Search MCP",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "brave-search-mcp",
+        "name": "Brave Search MCP",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search"
+      }
+    ]
+  },
+  {
+    "id": "cai-cybersecurity-ai",
+    "name": "CAI",
+    "reason": "repository_review",
+    "url": "https://aliasrobotics.github.io/cai",
+    "repositories": [
+      "aliasrobotics/cai"
+    ],
+    "flags": [
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cai-cybersecurity-ai",
+        "name": "CAI",
+        "label": "agents",
+        "url": "https://aliasrobotics.github.io/cai"
+      }
+    ]
+  },
+  {
+    "id": "chatall",
+    "name": "ChatALL",
+    "reason": "repository_review",
+    "url": "https://github.com/ai-shifu/ChatALL",
+    "repositories": [
+      "ai-shifu/ChatALL",
+      "ai-shifu/chatall"
+    ],
+    "flags": [
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatall",
+        "name": "ChatALL",
+        "label": "agents",
+        "url": "https://github.com/ai-shifu/ChatALL"
+      }
+    ]
+  },
+  {
+    "id": "chatglm",
+    "name": "ChatGLM (Zhipu Qingyan)",
+    "reason": "model",
+    "url": "https://chatglm.cn/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatglm",
+        "name": "ChatGLM (Zhipu Qingyan)",
+        "label": "agents",
+        "url": "https://chatglm.cn/"
+      }
+    ]
+  },
+  {
+    "id": "clockwise",
+    "name": "Clockwise",
+    "reason": "archive",
+    "url": "https://www.clockwise.com/",
+    "evidence": "https://www.getclockwise.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "clockwise",
+        "name": "Clockwise",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://www.clockwise.com/"
+      }
+    ]
+  },
+  {
+    "id": "codet5",
+    "name": "CodeT5",
+    "reason": "model",
+    "url": "https://github.com/salesforce/CodeT5",
+    "repositories": [
+      "salesforce/CodeT5"
+    ],
+    "flags": [
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "codet5",
+        "name": "CodeT5",
+        "label": "code-generation-and-development",
+        "sub": "ai-coding-assistants",
+        "url": "https://github.com/salesforce/CodeT5"
+      }
+    ]
+  },
+  {
+    "id": "codewhale",
+    "name": "Codewhale",
+    "reason": "unresolved",
+    "url": "https://codewhale.net/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "codewhale",
+        "name": "Codewhale",
+        "label": "agents",
+        "url": "https://codewhale.net/en"
+      }
+    ]
+  },
+  {
+    "id": "cogvideox",
+    "name": "CogVideoX",
+    "reason": "model",
+    "url": "https://github.com/zai-org/CogVideo",
+    "repositories": [
+      "zai-org/CogVideo"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cogvideox",
+        "name": "CogVideoX",
+        "label": "video",
+        "url": "https://github.com/zai-org/CogVideo"
+      }
+    ]
+  },
+  {
+    "id": "creatorskills",
+    "name": "CreatorSkills",
+    "reason": "component",
+    "url": "https://creatorskills.co",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "creatorskills",
+        "name": "CreatorSkills",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://creatorskills.co"
+      }
+    ]
+  },
+  {
+    "id": "custompod",
+    "name": "CustomPod",
+    "reason": "archive",
+    "url": "https://custompod.io/",
+    "evidence": "https://custompod.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "custompod",
+        "name": "CustomPod",
+        "label": "audio",
+        "url": "https://custompod.io/"
+      }
+    ]
+  },
+  {
+    "id": "dall-e",
+    "name": "DALL-E",
+    "reason": "model",
+    "url": "https://openai.com/dall-e-3",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "dall-e",
+        "name": "DALL-E",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://openai.com/dall-e-3"
+      }
+    ]
+  },
+  {
+    "id": "dall-e-3",
+    "name": "DALL·E 3",
+    "reason": "model",
+    "url": "https://openai.com/dall-e-3",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "dall-e-3",
+        "name": "DALL·E 3",
+        "label": "image-generation",
+        "url": "https://openai.com/dall-e-3",
+        "lifecycle": "discontinued"
+      }
+    ]
+  },
+  {
+    "id": "dia",
+    "name": "Dia",
+    "reason": "model",
+    "url": "https://github.com/nari-labs/dia",
+    "repositories": [
+      "nari-labs/dia"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "dia",
+        "name": "Dia",
+        "label": "audio",
+        "url": "https://github.com/nari-labs/dia"
+      }
+    ]
+  },
+  {
+    "id": "edx-ai-programs",
+    "name": "edX AI Programs",
+    "reason": "reference",
+    "url": "https://www.edx.org/learn/artificial-intelligence",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "edx-ai-programs",
+        "name": "edX AI Programs",
+        "label": "getting-started",
+        "sub": "learning-resources",
+        "url": "https://www.edx.org/learn/artificial-intelligence"
+      }
+    ]
+  },
+  {
+    "id": "everart-mcp",
+    "name": "EverArt MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "everart-mcp",
+        "name": "EverArt MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart"
+      }
+    ]
+  },
+  {
+    "id": "falcon",
+    "name": "Falcon",
+    "reason": "model",
+    "url": "https://falconllm.tii.ae/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "falcon",
+        "name": "Falcon",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://falconllm.tii.ae/"
+      }
+    ]
+  },
+  {
+    "id": "fast-ai",
+    "name": "Fast.ai",
+    "reason": "reference",
+    "url": "https://www.fast.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "fast-ai",
+        "name": "Fast.ai",
+        "label": "getting-started",
+        "sub": "learning-resources",
+        "url": "https://www.fast.ai/"
+      }
+    ]
+  },
+  {
+    "id": "flowise",
+    "name": "Flowise",
+    "reason": "repository_review",
+    "url": "https://flowiseai.com/",
+    "repositories": [
+      "FlowiseAI/Flowise"
+    ],
+    "flags": [
+      "request_failed",
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "flowise",
+        "name": "Flowise",
+        "label": "agents",
+        "url": "https://flowiseai.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "flowise",
+        "name": "Flowise",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://github.com/FlowiseAI/Flowise"
+      }
+    ]
+  },
+  {
+    "id": "flux",
+    "name": "Flux",
+    "reason": "model",
+    "url": "https://blackforestlabs.ai",
+    "repositories": [
+      "black-forest-labs/flux"
+    ],
+    "flags": [
+      "host_changed",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "flux",
+        "name": "Flux",
+        "label": "image",
+        "vendor": "Black Forest Labs"
+      },
+      {
+        "source": "bible",
+        "key": "flux",
+        "name": "Flux",
+        "label": "image-generation",
+        "url": "https://blackforestlabs.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "flux",
+        "name": "FLUX",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://blackforestlabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "garden-skills",
+    "name": "Garden Skills",
+    "reason": "component",
+    "url": "https://github.com/ConardLi/garden-skills",
+    "repositories": [
+      "ConardLi/garden-skills",
+      "conardli/garden-skills"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "garden-skills",
+        "name": "Garden Skills",
+        "label": "agents",
+        "url": "https://github.com/ConardLi/garden-skills"
+      }
+    ]
+  },
+  {
+    "id": "gemma",
+    "name": "Gemma",
+    "reason": "model",
+    "url": "https://ai.google.dev/gemma",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "gemma",
+        "name": "Gemma",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://ai.google.dev/gemma"
+      }
+    ]
+  },
+  {
+    "id": "genai-agents",
+    "name": "GenAI Agents (NirDiamant)",
+    "reason": "reference",
+    "url": "https://github.com/NirDiamant/GenAI_Agents",
+    "repositories": [
+      "NirDiamant/GenAI_Agents"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "genai-agents",
+        "name": "GenAI Agents (NirDiamant)",
+        "label": "agents",
+        "url": "https://github.com/NirDiamant/GenAI_Agents"
+      }
+    ]
+  },
+  {
+    "id": "glm",
+    "name": "GLM",
+    "reason": "model",
+    "url": "https://github.com/THUDM/GLM-4",
+    "repositories": [
+      "THUDM/GLM-4"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "glm",
+        "name": "GLM",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://github.com/THUDM/GLM-4"
+      }
+    ]
+  },
+  {
+    "id": "google-ai-overview",
+    "name": "Google AI Overview",
+    "reason": "component",
+    "url": "https://ai.google/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-ai-overview",
+        "name": "Google AI Overview",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://ai.google/"
+      }
+    ]
+  },
+  {
+    "id": "google-ai-principles",
+    "name": "Google AI Principles",
+    "reason": "reference",
+    "url": "https://ai.google/principles/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-ai-principles",
+        "name": "Google AI Principles",
+        "label": "ai-safety-and-ethics",
+        "sub": "ai-ethics-and-governance",
+        "url": "https://ai.google/principles/"
+      }
+    ]
+  },
+  {
+    "id": "google-drive-mcp",
+    "name": "Google Drive MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "google-drive-mcp",
+        "name": "Google Drive MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive"
+      }
+    ]
+  },
+  {
+    "id": "google-imagen",
+    "name": "Google Imagen",
+    "reason": "model",
+    "url": "https://deepmind.google/technologies/imagen/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-imagen",
+        "name": "Google Imagen",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://deepmind.google/technologies/imagen/"
+      }
+    ]
+  },
+  {
+    "id": "gorilla-llm",
+    "name": "Gorilla",
+    "reason": "model",
+    "url": "https://gorilla.cs.berkeley.edu/",
+    "repositories": [
+      "ShishirPatil/gorilla"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gorilla-llm",
+        "name": "Gorilla",
+        "label": "agents",
+        "url": "https://gorilla.cs.berkeley.edu/"
+      }
+    ]
+  },
+  {
+    "id": "gpt-4o",
+    "name": "GPT-4o",
+    "reason": "model",
+    "url": "https://chatgpt.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpt-4o",
+        "name": "GPT-4o",
+        "label": "writing",
+        "url": "https://chatgpt.com"
+      }
+    ]
+  },
+  {
+    "id": "gpt-engineer",
+    "name": "gpt-engineer",
+    "reason": "repository_review",
+    "url": "https://github.com/AntonOsika/gpt-engineer",
+    "repositories": [
+      "AntonOsika/gpt-engineer"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpt-engineer",
+        "name": "gpt-engineer",
+        "label": "agents",
+        "url": "https://github.com/AntonOsika/gpt-engineer"
+      }
+    ]
+  },
+  {
+    "id": "guizang-ppt-skill",
+    "name": "Guizang PPT Skill",
+    "reason": "component",
+    "url": "https://github.com/op7418/guizang-ppt-skill",
+    "repositories": [
+      "op7418/guizang-ppt-skill"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "guizang-ppt-skill",
+        "name": "Guizang PPT Skill",
+        "label": "agents",
+        "url": "https://github.com/op7418/guizang-ppt-skill"
+      }
+    ]
+  },
+  {
+    "id": "harmonai",
+    "name": "Harmonai",
+    "reason": "organization",
+    "url": "https://harmonai.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "harmonai",
+        "name": "Harmonai",
+        "label": "audio",
+        "url": "https://harmonai.org/"
+      }
+    ]
+  },
+  {
+    "id": "hidream",
+    "name": "HiDream",
+    "reason": "model",
+    "url": "https://vivago.ai/hidream",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hidream",
+        "name": "HiDream",
+        "label": "image-generation",
+        "url": "https://vivago.ai/hidream"
+      }
+    ]
+  },
+  {
+    "id": "humanloop",
+    "name": "Humanloop",
+    "reason": "unresolved",
+    "url": "https://humanloop.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "humanloop",
+        "name": "Humanloop",
+        "label": "eval",
+        "url": "https://humanloop.com"
+      }
+    ]
+  },
+  {
+    "id": "hunyuan-video",
+    "name": "Hunyuan Video",
+    "reason": "model",
+    "url": "https://aivideo.hunyuan.tencent.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hunyuan-video",
+        "name": "Hunyuan Video",
+        "label": "video",
+        "url": "https://aivideo.hunyuan.tencent.com/"
+      }
+    ]
+  },
+  {
+    "id": "infibench",
+    "name": "InfiBench",
+    "reason": "reference",
+    "url": "https://infi-coder.github.io/infibench",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "infibench",
+        "name": "InfiBench",
+        "label": "eval",
+        "url": "https://infi-coder.github.io/infibench"
+      }
+    ]
+  },
+  {
+    "id": "janus-series",
+    "name": "Janus-Series",
+    "reason": "model",
+    "url": "https://github.com/deepseek-ai/Janus",
+    "repositories": [
+      "deepseek-ai/Janus",
+      "deepseek-ai/janus"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "janus-series",
+        "name": "Janus-Series",
+        "label": "image-generation",
+        "url": "https://github.com/deepseek-ai/Janus"
+      }
+    ]
+  },
+  {
+    "id": "jina-serve",
+    "name": "Jina Serve",
+    "reason": "repository_review",
+    "url": "https://jina.ai/serve",
+    "repositories": [
+      "jina-ai/jina"
+    ],
+    "flags": [
+      "request_failed",
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "jina-serve",
+        "name": "Jina Serve",
+        "label": "agents",
+        "url": "https://jina.ai/serve"
+      }
+    ]
+  },
+  {
+    "id": "kyutai-moshi",
+    "name": "Kyutai Moshi",
+    "reason": "model",
+    "url": "https://kyutai.org",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kyutai-moshi",
+        "name": "Kyutai Moshi",
+        "label": "audio",
+        "url": "https://kyutai.org"
+      }
+    ]
+  },
+  {
+    "id": "ldbd",
+    "name": "LDBD Prediction Leaderboard",
+    "reason": "reference",
+    "url": "https://ldbd.app",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ldbd",
+        "name": "LDBD Prediction Leaderboard",
+        "label": "agents",
+        "url": "https://ldbd.app"
+      }
+    ]
+  },
+  {
+    "id": "limitless",
+    "name": "Limitless",
+    "reason": "unresolved",
+    "url": "https://limitless.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "limitless",
+        "name": "Limitless",
+        "label": "agents",
+        "url": "https://limitless.ai/"
+      }
+    ]
+  },
+  {
+    "id": "livebench",
+    "name": "LiveBench",
+    "reason": "reference",
+    "url": "https://livebench.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "livebench",
+        "name": "LiveBench",
+        "label": "eval",
+        "url": "https://livebench.ai/"
+      }
+    ]
+  },
+  {
+    "id": "llama",
+    "name": "Llama",
+    "reason": "model",
+    "url": "https://www.llama.com/",
+    "flags": [
+      "request_failed",
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "llama",
+        "name": "Llama",
+        "label": "fine-tuning",
+        "url": "https://www.llama.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "llama",
+        "name": "LLaMA",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://ai.meta.com/llama/"
+      }
+    ]
+  },
+  {
+    "id": "llama-3",
+    "name": "Llama 3",
+    "reason": "model",
+    "url": "https://llama.meta.com/llama3",
+    "flags": [
+      "request_failed",
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "llama-3",
+        "name": "Llama 3",
+        "label": "writing",
+        "url": "https://llama.meta.com/llama3"
+      }
+    ]
+  },
+  {
+    "id": "ltx-video",
+    "name": "LTX Video",
+    "reason": "model",
+    "url": "https://www.lightricks.com/ltxv",
+    "flags": [
+      "request_failed",
+      "host_changed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ltx-video",
+        "name": "LTX Video",
+        "label": "video",
+        "url": "https://www.lightricks.com/ltxv"
+      }
+    ]
+  },
+  {
+    "id": "luma-ray",
+    "name": "Luma Ray",
+    "reason": "model",
+    "url": "https://lumalabs.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "luma-ray",
+        "name": "Luma Ray",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://lumalabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "magic-dev",
+    "name": "Magic.dev",
+    "reason": "unresolved",
+    "url": "https://magic.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "magic-dev",
+        "name": "Magic.dev",
+        "label": "coding",
+        "url": "https://magic.dev/"
+      }
+    ]
+  },
+  {
+    "id": "matheval",
+    "name": "MathEval",
+    "reason": "reference",
+    "url": "https://matheval.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "matheval",
+        "name": "MathEval",
+        "label": "eval",
+        "url": "https://matheval.ai/"
+      }
+    ]
+  },
+  {
+    "id": "mcp-everything-server",
+    "name": "MCP Everything Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-everything-server",
+        "name": "MCP Everything Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything"
+      }
+    ]
+  },
+  {
+    "id": "mcp-fetch-server",
+    "name": "MCP Fetch Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-fetch-server",
+        "name": "MCP Fetch Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
+      }
+    ]
+  },
+  {
+    "id": "mcp-filesystem-server",
+    "name": "MCP Filesystem Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-filesystem-server",
+        "name": "MCP Filesystem Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+      }
+    ]
+  },
+  {
+    "id": "mcp-git-server",
+    "name": "MCP Git Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-git-server",
+        "name": "MCP Git Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
+      }
+    ]
+  },
+  {
+    "id": "mcp-memory-server",
+    "name": "MCP Memory Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-memory-server",
+        "name": "MCP Memory Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+      }
+    ]
+  },
+  {
+    "id": "mcp-registry",
+    "name": "MCP Registry",
+    "reason": "reference",
+    "url": "https://registry.modelcontextprotocol.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-registry",
+        "name": "MCP Registry",
+        "label": "agents",
+        "url": "https://registry.modelcontextprotocol.io/"
+      }
+    ]
+  },
+  {
+    "id": "mcp-sequential-thinking-server",
+    "name": "Sequential Thinking MCP Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-sequential-thinking-server",
+        "name": "Sequential Thinking MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+      }
+    ]
+  },
+  {
+    "id": "mcp-time-server",
+    "name": "MCP Time Server",
+    "reason": "component",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+    "repositories": [
+      "modelcontextprotocol/servers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mcp-time-server",
+        "name": "MCP Time Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time"
+      }
+    ]
+  },
+  {
+    "id": "meta_ads",
+    "name": "Meta Advantage+",
+    "reason": "component",
+    "url": "https://www.facebook.com/business/ads/meta-advantage-plus",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "meta_ads",
+        "name": "Meta Advantage+",
+        "label": "agents",
+        "vendor": "Meta"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-responsible-ai",
+    "name": "Microsoft Responsible AI",
+    "reason": "reference",
+    "url": "https://www.microsoft.com/en-us/ai/responsible-ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "microsoft-responsible-ai",
+        "name": "Microsoft Responsible AI",
+        "label": "ai-safety-and-ethics",
+        "sub": "ai-ethics-and-governance",
+        "url": "https://www.microsoft.com/en-us/ai/responsible-ai"
+      }
+    ]
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "reason": "organization",
+    "url": "https://minimax.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "minimax",
+        "name": "MiniMax",
+        "label": "agents",
+        "url": "https://minimax.io/"
+      }
+    ]
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "reason": "organization",
+    "url": "https://mistral.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mistral-ai",
+        "name": "Mistral AI",
+        "label": "writing",
+        "url": "https://mistral.ai/en/models"
+      },
+      {
+        "source": "awesome",
+        "key": "mistral",
+        "name": "Mistral",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://mistral.ai/"
+      }
+    ]
+  },
+  {
+    "id": "mixeval",
+    "name": "MixEval",
+    "reason": "reference",
+    "url": "https://mixeval.github.io/",
+    "repositories": [
+      "Psycoy/MixEval"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mixeval",
+        "name": "MixEval",
+        "label": "eval",
+        "url": "https://mixeval.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "ml-paper-implementations",
+    "name": "ML Paper Implementations",
+    "reason": "reference",
+    "url": "https://github.com/lucidrains",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ml-paper-implementations",
+        "name": "ML Paper Implementations",
+        "label": "getting-started",
+        "sub": "learning-resources",
+        "url": "https://github.com/lucidrains"
+      }
+    ]
+  },
+  {
+    "id": "model-context-protocol",
+    "name": "Model Context Protocol",
+    "reason": "reference",
+    "url": "https://modelcontextprotocol.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "model-context-protocol",
+        "name": "Model Context Protocol",
+        "label": "agents",
+        "url": "https://modelcontextprotocol.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "model-context-protocol",
+        "name": "Model Context Protocol",
+        "label": "ai-agents",
+        "sub": "agent-protocols-and-tools",
+        "url": "https://modelcontextprotocol.io/"
+      }
+    ]
+  },
+  {
+    "id": "modyfi",
+    "name": "Modyfi",
+    "reason": "archive",
+    "url": "https://modyfi.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "modyfi",
+        "name": "Modyfi",
+        "label": "image-generation",
+        "url": "https://modyfi.com/",
+        "lifecycle": "discontinued"
+      }
+    ]
+  },
+  {
+    "id": "nano-banana-gemini-image",
+    "name": "Nano Banana (Gemini Image)",
+    "reason": "model",
+    "url": "https://deepmind.google/models/gemini-image",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nano-banana-gemini-image",
+        "name": "Nano Banana (Gemini Image)",
+        "label": "image-generation",
+        "url": "https://deepmind.google/models/gemini-image"
+      }
+    ]
+  },
+  {
+    "id": "olympicarena",
+    "name": "OlympicArena",
+    "reason": "reference",
+    "url": "https://gair-nlp.github.io/OlympicArena",
+    "repositories": [
+      "GAIR-NLP/OlympicArena"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "olympicarena",
+        "name": "OlympicArena",
+        "label": "eval",
+        "url": "https://gair-nlp.github.io/OlympicArena"
+      }
+    ]
+  },
+  {
+    "id": "onnx",
+    "name": "ONNX",
+    "reason": "reference",
+    "url": "https://onnx.ai/",
+    "repositories": [
+      "onnx/onnx"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "onnx",
+        "name": "ONNX",
+        "label": "fine-tuning",
+        "url": "https://onnx.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "onnx",
+        "name": "ONNX",
+        "label": "miscellaneous",
+        "sub": "specialized-ai-applications",
+        "url": "https://onnx.ai/"
+      }
+    ]
+  },
+  {
+    "id": "openai-swarm",
+    "name": "OpenAI Swarm",
+    "reason": "reference",
+    "url": "https://github.com/openai/swarm",
+    "repositories": [
+      "openai/swarm"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openai-swarm",
+        "name": "OpenAI Swarm",
+        "label": "agents",
+        "url": "https://github.com/openai/swarm"
+      },
+      {
+        "source": "awesome",
+        "key": "openai-swarm",
+        "name": "OpenAI Swarm",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://github.com/openai/swarm"
+      }
+    ]
+  },
+  {
+    "id": "openfang",
+    "name": "OpenFang",
+    "reason": "repository_review",
+    "url": "https://www.openfang.sh/",
+    "repositories": [
+      "RightNow-AI/openfang"
+    ],
+    "flags": [
+      "unlisted",
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openfang",
+        "name": "OpenFang",
+        "label": "agents",
+        "url": "https://www.openfang.sh/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "papers-with-code",
+    "name": "Papers with Code",
+    "reason": "reference",
+    "url": "https://paperswithcode.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "papers-with-code",
+        "name": "Papers with Code",
+        "label": "research-and-education",
+        "sub": "research-platforms",
+        "url": "https://paperswithcode.com/"
+      }
+    ]
+  },
+  {
+    "id": "pgai",
+    "name": "pgai",
+    "reason": "repository_review",
+    "url": "https://github.com/timescale/pgai",
+    "repositories": [
+      "timescale/pgai"
+    ],
+    "flags": [
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pgai",
+        "name": "pgai",
+        "label": "rag",
+        "url": "https://github.com/timescale/pgai"
+      }
+    ]
+  },
+  {
+    "id": "playht",
+    "name": "PlayHT",
+    "reason": "unresolved",
+    "url": "https://play.ht/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "playht",
+        "name": "PlayHT",
+        "label": "voice",
+        "vendor": "PlayHT"
+      }
+    ]
+  },
+  {
+    "id": "poolside-ai",
+    "name": "Poolside",
+    "reason": "unresolved",
+    "url": "https://poolside.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "poolside-ai",
+        "name": "Poolside",
+        "label": "coding",
+        "url": "https://poolside.ai/"
+      }
+    ]
+  },
+  {
+    "id": "prompt-foundry",
+    "name": "Prompt Foundry",
+    "reason": "archive",
+    "url": "https://promptfoundry.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "prompt-foundry",
+        "name": "Prompt Foundry",
+        "label": "eval",
+        "url": "https://promptfoundry.ai/",
+        "lifecycle": "discontinued"
+      }
+    ]
+  },
+  {
+    "id": "puppeteer-mcp",
+    "name": "Puppeteer MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "puppeteer-mcp",
+        "name": "Puppeteer MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer"
+      }
+    ]
+  },
+  {
+    "id": "pyramidal-flow",
+    "name": "Pyramidal Flow",
+    "reason": "model",
+    "url": "https://pyramid-flow.github.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pyramidal-flow",
+        "name": "Pyramidal Flow",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://pyramid-flow.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "qwen-family",
+    "name": "Qwen",
+    "reason": "model",
+    "url": "https://qwenlm.github.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "qwen",
+        "name": "Qwen",
+        "label": "writing",
+        "url": "https://qwenlm.github.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "qwen",
+        "name": "Qwen",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://qwenlm.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "rags-llamaindex",
+    "name": "RAGs by LlamaIndex",
+    "reason": "repository_review",
+    "url": "https://github.com/run-llama/rags",
+    "repositories": [
+      "run-llama/rags"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rags-llamaindex",
+        "name": "RAGs by LlamaIndex",
+        "label": "rag",
+        "url": "https://github.com/run-llama/rags"
+      }
+    ]
+  },
+  {
+    "id": "readme-skills",
+    "name": "README Skills",
+    "reason": "component",
+    "url": "https://github.com/Shiaoming123/readme-skills",
+    "repositories": [
+      "Shiaoming123/readme-skills"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "readme-skills",
+        "name": "README Skills",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://github.com/Shiaoming123/readme-skills"
+      }
+    ]
+  },
+  {
+    "id": "reasonix",
+    "name": "Reasonix",
+    "reason": "repository_review",
+    "url": "https://reasonix.io/",
+    "repositories": [
+      "esengine/DeepSeek-Reasonix"
+    ],
+    "flags": [
+      "request_failed",
+      "repository_archived"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "reasonix",
+        "name": "Reasonix",
+        "label": "coding",
+        "url": "https://reasonix.io/"
+      }
+    ]
+  },
+  {
+    "id": "redis-mcp",
+    "name": "Redis MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/redis",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "redis-mcp",
+        "name": "Redis MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/redis"
+      }
+    ]
+  },
+  {
+    "id": "roblox-cube",
+    "name": "Roblox Cube",
+    "reason": "model",
+    "url": "https://www.roblox.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "roblox-cube",
+        "name": "Roblox Cube",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://www.roblox.com/"
+      }
+    ]
+  },
+  {
+    "id": "seal-leaderboard",
+    "name": "SEAL Leaderboard",
+    "reason": "reference",
+    "url": "https://scale.com/leaderboard",
+    "flags": [
+      "request_failed",
+      "host_changed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "seal-leaderboard",
+        "name": "SEAL Leaderboard",
+        "label": "eval",
+        "url": "https://scale.com/leaderboard"
+      }
+    ]
+  },
+  {
+    "id": "seedance-2",
+    "name": "Seedance 2.0",
+    "reason": "model",
+    "url": "https://seed.bytedance.com/en/seedance2_0",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "seedance-2",
+        "name": "Seedance 2.0",
+        "label": "video",
+        "url": "https://seed.bytedance.com/en/seedance2_0"
+      }
+    ]
+  },
+  {
+    "id": "seedream",
+    "name": "Seedream",
+    "reason": "model",
+    "url": "https://www.volcengine.com/product/seedream",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "seedream",
+        "name": "Seedream",
+        "label": "image-generation",
+        "url": "https://www.volcengine.com/product/seedream"
+      }
+    ]
+  },
+  {
+    "id": "seedream-5-5",
+    "name": "Seedream 5.5",
+    "reason": "model",
+    "url": "https://seedream5-5.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "seedream-5-5",
+        "name": "Seedream 5.5",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://seedream5-5.net/"
+      }
+    ]
+  },
+  {
+    "id": "slack-mcp",
+    "name": "Slack MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "slack-mcp",
+        "name": "Slack MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack"
+      }
+    ]
+  },
+  {
+    "id": "so-vits-svc",
+    "name": "so-vits-svc",
+    "reason": "repository_review",
+    "url": "https://github.com/svc-develop-team/so-vits-svc",
+    "repositories": [
+      "svc-develop-team/so-vits-svc"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "so-vits-svc",
+        "name": "so-vits-svc",
+        "label": "audio",
+        "url": "https://github.com/svc-develop-team/so-vits-svc"
+      }
+    ]
+  },
+  {
+    "id": "socratic-by-google",
+    "name": "Socratic by Google",
+    "reason": "unresolved",
+    "url": "https://socratic.org/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "socratic-by-google",
+        "name": "Socratic by Google",
+        "label": "research-and-education",
+        "sub": "educational-ai-tools",
+        "url": "https://socratic.org/"
+      }
+    ]
+  },
+  {
+    "id": "sora",
+    "name": "Sora",
+    "reason": "archive",
+    "url": "https://openai.com/sora",
+    "evidence": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "sora",
+        "name": "Sora",
+        "label": "video",
+        "vendor": "OpenAI"
+      },
+      {
+        "source": "bible",
+        "key": "sora",
+        "name": "Sora",
+        "label": "video",
+        "url": "https://openai.com/sora"
+      },
+      {
+        "source": "awesome",
+        "key": "sora",
+        "name": "Sora",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://openai.com/sora"
+      }
+    ]
+  },
+  {
+    "id": "sqlite-mcp",
+    "name": "SQLite MCP Server",
+    "reason": "repository_review",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
+    "repositories": [
+      "modelcontextprotocol/servers-archived"
+    ],
+    "flags": [
+      "repository_archived",
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sqlite-mcp",
+        "name": "SQLite MCP Server",
+        "label": "mcp-servers",
+        "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite"
+      }
+    ]
+  },
+  {
+    "id": "stability-ai",
+    "name": "Stability AI",
+    "reason": "organization",
+    "url": "https://stability.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "stability-ai",
+        "name": "Stability AI",
+        "label": "image-generation",
+        "url": "https://stability.ai/"
+      }
+    ]
+  },
+  {
+    "id": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "reason": "model",
+    "url": "https://stability.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "stable-diffusion",
+        "name": "Stable Diffusion",
+        "label": "image-generation",
+        "url": "https://stability.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "stable-diffusion",
+        "name": "Stable Diffusion",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://stability.ai/stablediffusion"
+      }
+    ]
+  },
+  {
+    "id": "stable-diffusion-webui-colab",
+    "name": "stable-diffusion-webui-colab",
+    "reason": "reference",
+    "url": "https://github.com/camenduru/stable-diffusion-webui-colab",
+    "repositories": [
+      "camenduru/stable-diffusion-webui-colab"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "stable-diffusion-webui-colab",
+        "name": "stable-diffusion-webui-colab",
+        "label": "image-generation",
+        "url": "https://github.com/camenduru/stable-diffusion-webui-colab"
+      }
+    ]
+  },
+  {
+    "id": "superpowers",
+    "name": "Superpowers",
+    "reason": "component",
+    "url": "https://github.com/obra/superpowers",
+    "repositories": [
+      "obra/superpowers"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "superpowers",
+        "name": "Superpowers",
+        "label": "agents",
+        "url": "https://github.com/obra/superpowers"
+      }
+    ]
+  },
+  {
+    "id": "taste-skill",
+    "name": "Taste Skill",
+    "reason": "component",
+    "url": "https://tasteskill.dev/",
+    "repositories": [
+      "Leonxlnx/taste-skill"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "taste-skill",
+        "name": "Taste Skill",
+        "label": "coding",
+        "url": "https://tasteskill.dev/"
+      }
+    ]
+  },
+  {
+    "id": "towards-data-science",
+    "name": "Towards Data Science",
+    "reason": "reference",
+    "url": "https://towardsdatascience.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "towards-data-science",
+        "name": "Towards Data Science",
+        "label": "getting-started",
+        "sub": "learning-resources",
+        "url": "https://towardsdatascience.com/"
+      }
+    ]
+  },
+  {
+    "id": "veo",
+    "name": "Veo",
+    "reason": "model",
+    "url": "https://deepmind.google/technologies/veo",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "veo",
+        "name": "Veo",
+        "label": "video",
+        "vendor": "Google DeepMind"
+      },
+      {
+        "source": "bible",
+        "key": "google-veo",
+        "name": "Google Veo",
+        "label": "video",
+        "url": "https://deepmind.google/technologies/veo"
+      },
+      {
+        "source": "awesome",
+        "key": "google-veo",
+        "name": "Google Veo",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://deepmind.google/technologies/veo/"
+      }
+    ]
+  },
+  {
+    "id": "vercel-chatbot",
+    "name": "Chatbot by Vercel",
+    "reason": "component",
+    "url": "https://chatbot.ai-sdk.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vercel-chatbot",
+        "name": "Chatbot by Vercel",
+        "label": "coding",
+        "url": "https://chatbot.ai-sdk.dev/"
+      }
+    ]
+  },
+  {
+    "id": "visualwebarena",
+    "name": "VisualWebArena",
+    "reason": "reference",
+    "url": "https://jykoh.com/vwa",
+    "repositories": [
+      "web-arena-x/visualwebarena"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "visualwebarena",
+        "name": "VisualWebArena",
+        "label": "eval",
+        "url": "https://jykoh.com/vwa"
+      }
+    ]
+  },
+  {
+    "id": "wan-3-5",
+    "name": "Wan 3.5",
+    "reason": "model",
+    "url": "https://wan35.app/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "wan-3-5",
+        "name": "Wan 3.5",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://wan35.app/"
+      }
+    ]
+  },
+  {
+    "id": "wan-ai",
+    "name": "Wan AI",
+    "reason": "model",
+    "url": "https://wan.video/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "wan-ai",
+        "name": "Wan AI",
+        "label": "video",
+        "url": "https://wan.video/"
+      }
+    ]
+  },
+  {
+    "id": "whisper",
+    "name": "Whisper",
+    "reason": "model",
+    "url": "https://openai.com/research/whisper",
+    "repositories": [
+      "openai/whisper"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "whisper",
+        "name": "Whisper",
+        "label": "audio",
+        "url": "https://openai.com/research/whisper"
+      },
+      {
+        "source": "awesome",
+        "key": "whisper",
+        "name": "Whisper",
+        "label": "audio-and-music",
+        "sub": "voice-and-speech",
+        "url": "https://openai.com/research/whisper"
+      }
+    ]
+  },
+  {
+    "id": "yi-01-ai",
+    "name": "Yi (01.AI)",
+    "reason": "model",
+    "url": "https://www.lingyiwanwu.com/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "yi-01-ai",
+        "name": "Yi (01.AI)",
+        "label": "agents",
+        "url": "https://www.lingyiwanwu.com/en"
+      }
+    ]
+  },
+  {
+    "id": "yolo",
+    "name": "Ultralytics YOLO",
+    "reason": "model",
+    "url": "https://github.com/ultralytics/ultralytics",
+    "repositories": [
+      "ultralytics/ultralytics"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "yolo",
+        "name": "Ultralytics YOLO",
+        "label": "computer-vision",
+        "sub": "specialized-vision-tools",
+        "url": "https://github.com/ultralytics/ultralytics"
+      }
+    ]
+  },
+  {
+    "id": "yolo-2",
+    "name": "Darknet YOLO",
+    "reason": "model",
+    "url": "https://pjreddie.com/darknet/yolo/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "yolo-2",
+        "name": "Darknet YOLO",
+        "label": "computer-vision",
+        "sub": "specialized-vision-tools",
+        "url": "https://pjreddie.com/darknet/yolo/"
+      }
+    ]
+  }
+]

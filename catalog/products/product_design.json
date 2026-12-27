@@ -1,0 +1,309 @@
+[
+  {
+    "id": "anima",
+    "name": "Anima",
+    "type": null,
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.animaapp.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "anima",
+        "name": "Anima",
+        "label": "code-generation-and-development",
+        "sub": "development-tools",
+        "url": "https://www.animaapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "bubble",
+    "name": "Bubble",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://bubble.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "bubble",
+        "name": "Bubble",
+        "label": "product_design",
+        "vendor": "Bubble"
+      },
+      {
+        "source": "awesome",
+        "key": "bubble",
+        "name": "Bubble",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://bubble.io/"
+      }
+    ]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "type": "platform",
+    "category": "product_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.figma.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "figma",
+        "name": "Figma AI",
+        "label": "product_design",
+        "vendor": "Figma"
+      },
+      {
+        "source": "bible",
+        "key": "figma-ai",
+        "name": "Figma AI",
+        "label": "image-generation",
+        "url": "https://www.figma.com/ai"
+      },
+      {
+        "source": "awesome",
+        "key": "figma-ai",
+        "name": "Figma AI",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.figma.com/"
+      }
+    ]
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "type": null,
+    "category": "product_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.framer.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "framer",
+        "name": "Framer AI",
+        "label": "product_design",
+        "vendor": "Framer"
+      },
+      {
+        "source": "awesome",
+        "key": "framer",
+        "name": "Framer",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "magic-patterns",
+    "name": "Magic Patterns",
+    "type": null,
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://magicpatterns.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "magic-patterns",
+        "name": "Magic Patterns",
+        "label": "coding",
+        "url": "https://magicpatterns.com/"
+      }
+    ]
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "type": null,
+    "category": "product_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://miro.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "miro",
+        "name": "Miro AI",
+        "label": "product_design",
+        "vendor": "Miro"
+      }
+    ]
+  },
+  {
+    "id": "mockup-photos",
+    "name": "Mockup Photos",
+    "type": null,
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://mockup.photos/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "mockup-photos",
+        "name": "Mockup Photos",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://mockup.photos/"
+      }
+    ]
+  },
+  {
+    "id": "next-ai-draw-io",
+    "name": "Next AI Draw.io",
+    "type": null,
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://next-ai-drawio.jiang.jp/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "next-ai-draw-io",
+        "name": "Next AI Draw.io",
+        "label": "image-generation",
+        "url": "https://next-ai-drawio.jiang.jp/"
+      }
+    ]
+  },
+  {
+    "id": "onlook",
+    "name": "Onlook",
+    "type": null,
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://onlook.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "onlook",
+        "name": "Onlook",
+        "label": "coding",
+        "url": "https://onlook.com/"
+      }
+    ]
+  },
+  {
+    "id": "pen",
+    "name": "Pen.dev",
+    "type": null,
+    "category": "product_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://pen.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "pen",
+        "name": "Pen.dev",
+        "label": "product_design",
+        "vendor": "Pen.dev"
+      }
+    ]
+  },
+  {
+    "id": "penpot",
+    "name": "Penpot",
+    "type": "tool",
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://penpot.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "penpot",
+        "name": "Penpot",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://penpot.app/"
+      }
+    ]
+  },
+  {
+    "id": "uizard",
+    "name": "Uizard",
+    "type": null,
+    "category": "product_design",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://uizard.io/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "uizard",
+        "name": "Uizard AI",
+        "label": "product_design",
+        "vendor": "Miro"
+      },
+      {
+        "source": "bible",
+        "key": "uizard",
+        "name": "Uizard",
+        "label": "image-generation",
+        "url": "https://uizard.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "uizard",
+        "name": "Uizard",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://uizard.io/"
+      }
+    ]
+  },
+  {
+    "id": "whimsical-ai",
+    "name": "Whimsical AI",
+    "type": null,
+    "category": "product_design",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://whimsical.com/ai",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "whimsical-ai",
+        "name": "Whimsical AI",
+        "label": "writing",
+        "url": "https://whimsical.com/ai"
+      }
+    ]
+  }
+]

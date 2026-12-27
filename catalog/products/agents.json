@@ -1,0 +1,5485 @@
+[
+  {
+    "id": "11x",
+    "name": "11x",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.11x.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "11x",
+        "name": "11x",
+        "label": "agents",
+        "url": "https://www.11x.ai/"
+      }
+    ]
+  },
+  {
+    "id": "activepieces",
+    "name": "Activepieces",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.activepieces.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "activepieces",
+        "name": "Activepieces",
+        "label": "agents",
+        "url": "https://www.activepieces.com/"
+      }
+    ]
+  },
+  {
+    "id": "adalo",
+    "name": "Adalo",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.adalo.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "adalo",
+        "name": "Adalo",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://www.adalo.com/"
+      }
+    ]
+  },
+  {
+    "id": "adzooma",
+    "name": "Adzooma",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://adzooma.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "adzooma",
+        "name": "Adzooma",
+        "label": "agents",
+        "url": "https://adzooma.com/"
+      }
+    ]
+  },
+  {
+    "id": "agent-memory",
+    "name": "AgentMemory",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://agent-memory.dev/",
+    "repositories": [
+      "rohitg00/agentmemory"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agent-memory",
+        "name": "AgentMemory",
+        "label": "agents",
+        "url": "https://agent-memory.dev/"
+      }
+    ]
+  },
+  {
+    "id": "agent-reach",
+    "name": "Agent-Reach",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "repositories": [
+      "Panniantong/Agent-Reach",
+      "panniantong/agent-reach"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agent-reach",
+        "name": "Agent-Reach",
+        "label": "agents",
+        "url": "https://github.com/Panniantong/Agent-Reach"
+      }
+    ]
+  },
+  {
+    "id": "agentdock",
+    "name": "AgentDock",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://agentdock.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agentdock",
+        "name": "AgentDock",
+        "label": "agents",
+        "url": "https://agentdock.ai/"
+      }
+    ]
+  },
+  {
+    "id": "agentgpt",
+    "name": "AgentGPT",
+    "type": null,
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://agentgpt.reworkd.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agentgpt",
+        "name": "AgentGPT",
+        "label": "agents",
+        "url": "https://agentgpt.reworkd.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "agentgpt",
+        "name": "AgentGPT",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://agentgpt.reworkd.ai/"
+      }
+    ]
+  },
+  {
+    "id": "agenticseek",
+    "name": "AgenticSeek",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://agenticseek.tech/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agenticseek",
+        "name": "AgenticSeek",
+        "label": "agents",
+        "url": "https://agenticseek.tech/"
+      }
+    ]
+  },
+  {
+    "id": "agentmail",
+    "name": "AgentMail",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://agentmail.to/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agentmail",
+        "name": "AgentMail",
+        "label": "agents",
+        "url": "https://agentmail.to/"
+      }
+    ]
+  },
+  {
+    "id": "agentmux",
+    "name": "Agentmux",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://agentmux.saxcave.cc/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "agentmux",
+        "name": "Agentmux",
+        "label": "agents",
+        "url": "https://agentmux.saxcave.cc/"
+      }
+    ]
+  },
+  {
+    "id": "agentscope",
+    "name": "AgentScope",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/modelscope/agentscope",
+    "repositories": [
+      "modelscope/agentscope"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "agentscope",
+        "name": "AgentScope",
+        "label": "ai-agents",
+        "sub": "agent-frameworks",
+        "url": "https://github.com/modelscope/agentscope"
+      }
+    ]
+  },
+  {
+    "id": "ai-data-science-team",
+    "name": "AI Data Science Team",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/business-science/ai-data-science-team",
+    "repositories": [
+      "business-science/ai-data-science-team"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-data-science-team",
+        "name": "AI Data Science Team",
+        "label": "agents",
+        "url": "https://github.com/business-science/ai-data-science-team"
+      }
+    ]
+  },
+  {
+    "id": "ai-flow",
+    "name": "AI-Flow",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ai-flow.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-flow",
+        "name": "AI-Flow",
+        "label": "agents",
+        "url": "https://ai-flow.net/"
+      }
+    ]
+  },
+  {
+    "id": "ai-invest-os",
+    "name": "AI Investment Operating System",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ordinarymantrying.com/tools/ai-invest-os.html",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-invest-os",
+        "name": "AI Investment Operating System",
+        "label": "agents",
+        "url": "https://ordinarymantrying.com/tools/ai-invest-os.html"
+      }
+    ]
+  },
+  {
+    "id": "aidbase",
+    "name": "Aidbase",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aidbase.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aidbase",
+        "name": "Aidbase",
+        "label": "agents",
+        "url": "https://aidbase.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ailin",
+    "name": "Ailin",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ailin.one",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ailin",
+        "name": "Ailin",
+        "label": "agents",
+        "url": "https://ailin.one"
+      }
+    ]
+  },
+  {
+    "id": "aionui",
+    "name": "AionUi",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.aionui.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aionui",
+        "name": "AionUi",
+        "label": "agents",
+        "url": "https://www.aionui.com/"
+      }
+    ]
+  },
+  {
+    "id": "aircad",
+    "name": "Aircad",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aircad.com/",
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aircad",
+        "name": "Aircad",
+        "label": "agents",
+        "url": "https://aircad.com/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "aiware",
+    "name": "Veritone aiWARE",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://veritone.com/aiware/aiware-os",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aiware",
+        "name": "Veritone aiWARE",
+        "label": "agents",
+        "url": "https://veritone.com/aiware/aiware-os"
+      }
+    ]
+  },
+  {
+    "id": "amie",
+    "name": "Amie",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://amie.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "amie",
+        "name": "Amie",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://amie.so/"
+      }
+    ]
+  },
+  {
+    "id": "anakin",
+    "name": "Anakin",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://anakin.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "anakin",
+        "name": "Anakin",
+        "label": "agents",
+        "url": "https://anakin.ai"
+      }
+    ]
+  },
+  {
+    "id": "apollo-io",
+    "name": "Apollo.io",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.apollo.io/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "apollo-io",
+        "name": "Apollo.io",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.apollo.io/"
+      }
+    ]
+  },
+  {
+    "id": "approving",
+    "name": "Approving",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.approving-ai.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "approving",
+        "name": "Approving",
+        "label": "agents",
+        "url": "https://www.approving-ai.com"
+      }
+    ]
+  },
+  {
+    "id": "archon-diy",
+    "name": "Archon",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://archon.diy/",
+    "repositories": [
+      "coleam00/Archon"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "archon-diy",
+        "name": "Archon",
+        "label": "agents",
+        "url": "https://archon.diy/"
+      }
+    ]
+  },
+  {
+    "id": "artisan",
+    "name": "Artisan",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.artisan.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "artisan",
+        "name": "Artisan",
+        "label": "agents",
+        "url": "https://www.artisan.co/"
+      }
+    ]
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://asana.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "asana",
+        "name": "Asana",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://asana.com"
+      }
+    ]
+  },
+  {
+    "id": "astrbot",
+    "name": "AstrBot",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://astrbot.app/",
+    "repositories": [
+      "AstrBotDevs/AstrBot"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "astrbot",
+        "name": "AstrBot",
+        "label": "agents",
+        "url": "https://astrbot.app/"
+      }
+    ]
+  },
+  {
+    "id": "asyntai",
+    "name": "Asyntai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://asyntai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "asyntai",
+        "name": "Asyntai",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://asyntai.com/"
+      }
+    ]
+  },
+  {
+    "id": "athos-commerce",
+    "name": "Athos Commerce",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.klevu.com/",
+    "flags": [
+      "review_page",
+      "renamed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "klevu",
+        "name": "Klevu",
+        "label": "business-and-marketing",
+        "sub": "e-commerce-and-retail",
+        "url": "https://www.klevu.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "searchspring",
+        "name": "Searchspring",
+        "label": "business-and-marketing",
+        "sub": "e-commerce-and-retail",
+        "url": "https://searchspring.com/"
+      }
+    ]
+  },
+  {
+    "id": "ats-checker",
+    "name": "ATS Checker",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://atschecker.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ats-checker",
+        "name": "ATS Checker",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://atschecker.app/"
+      }
+    ]
+  },
+  {
+    "id": "atua",
+    "name": "Atua",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://atua.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "atua",
+        "name": "Atua",
+        "label": "agents",
+        "url": "https://atua.app/"
+      }
+    ]
+  },
+  {
+    "id": "autogpt",
+    "name": "AutoGPT",
+    "type": null,
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://agpt.co",
+    "repositories": [
+      "Significant-Gravitas/AutoGPT"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "autogpt",
+        "name": "AutoGPT",
+        "label": "agents",
+        "url": "https://agpt.co"
+      },
+      {
+        "source": "awesome",
+        "key": "autogpt",
+        "name": "AutoGPT",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://github.com/Significant-Gravitas/AutoGPT"
+      }
+    ]
+  },
+  {
+    "id": "automater-ai",
+    "name": "AUTOMATER.ai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://automater.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "automater-ai",
+        "name": "AUTOMATER.ai",
+        "label": "productivity",
+        "url": "https://automater.ai/"
+      }
+    ]
+  },
+  {
+    "id": "axtary",
+    "name": "Axtary",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://axtary.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "axtary",
+        "name": "Axtary",
+        "label": "agents",
+        "url": "https://axtary.com"
+      }
+    ]
+  },
+  {
+    "id": "base44",
+    "name": "Base44",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://base44.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "base44",
+        "name": "Base44",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://base44.com/"
+      }
+    ]
+  },
+  {
+    "id": "bisheng",
+    "name": "Bisheng",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://bisheng.ai/",
+    "repositories": [
+      "dataelement/bisheng"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "bisheng",
+        "name": "Bisheng",
+        "label": "agents",
+        "url": "https://bisheng.ai/"
+      }
+    ]
+  },
+  {
+    "id": "boomerang",
+    "name": "Boomerang",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.boomeranggmail.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "boomerang",
+        "name": "Boomerang",
+        "label": "productivity",
+        "sub": "email-and-communication",
+        "url": "https://www.boomeranggmail.com/"
+      }
+    ]
+  },
+  {
+    "id": "botpress",
+    "name": "Botpress",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://botpress.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "botpress",
+        "name": "Botpress",
+        "label": "agents",
+        "url": "https://botpress.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "botpress",
+        "name": "Botpress",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://botpress.com/"
+      }
+    ]
+  },
+  {
+    "id": "brainsoup",
+    "name": "BrainSoup",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://nurgo-software.com/products/brainsoup",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "brainsoup",
+        "name": "BrainSoup",
+        "label": "agents",
+        "url": "https://nurgo-software.com/products/brainsoup"
+      }
+    ]
+  },
+  {
+    "id": "browser-use",
+    "name": "Browser Use",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://browser-use.com/",
+    "repositories": [
+      "browser-use/browser-use"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "browser-use",
+        "name": "Browser Use",
+        "label": "agents",
+        "url": "https://browser-use.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "browser-use",
+        "name": "Browser Use",
+        "label": "ai-agents",
+        "sub": "browser-automation",
+        "url": "https://github.com/browser-use/browser-use"
+      }
+    ]
+  },
+  {
+    "id": "browser-use-web-ui",
+    "name": "Browser Use Web UI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/browser-use/web-ui",
+    "repositories": [
+      "browser-use/web-ui"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "browser-use-web-ui",
+        "name": "Browser Use Web UI",
+        "label": "agents",
+        "url": "https://github.com/browser-use/web-ui"
+      }
+    ]
+  },
+  {
+    "id": "bulkpublish",
+    "name": "BulkPublish",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.bulkpublish.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "bulkpublish",
+        "name": "BulkPublish",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.bulkpublish.com/"
+      }
+    ]
+  },
+  {
+    "id": "cald-ai",
+    "name": "Cald.AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cald.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cald-ai",
+        "name": "Cald.AI",
+        "label": "agents",
+        "url": "https://cald.ai/"
+      }
+    ]
+  },
+  {
+    "id": "calmo",
+    "name": "Calmo",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://getcalmo.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "calmo",
+        "name": "Calmo",
+        "label": "agents",
+        "url": "https://getcalmo.com/"
+      }
+    ]
+  },
+  {
+    "id": "camel-ai",
+    "name": "CAMEL-AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://camel-ai.org/",
+    "repositories": [
+      "camel-ai/camel"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "camel-ai",
+        "name": "CAMEL-AI",
+        "label": "agents",
+        "url": "https://camel-ai.org/"
+      }
+    ]
+  },
+  {
+    "id": "camofox-browser",
+    "name": "camofox-browser",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/jo-inc/camofox-browser",
+    "repositories": [
+      "jo-inc/camofox-browser"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "camofox-browser",
+        "name": "camofox-browser",
+        "label": "agents",
+        "url": "https://github.com/jo-inc/camofox-browser"
+      }
+    ]
+  },
+  {
+    "id": "career-ops",
+    "name": "career-ops",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://career-ops.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "career-ops",
+        "name": "career-ops",
+        "label": "agents",
+        "url": "https://career-ops.org/"
+      }
+    ]
+  },
+  {
+    "id": "careerboom",
+    "name": "CareerBoom",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://careerboom.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "careerboom",
+        "name": "CareerBoom",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://careerboom.ai/"
+      }
+    ]
+  },
+  {
+    "id": "caspian-ai",
+    "name": "Caspian AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://trycaspianai.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "caspian-ai",
+        "name": "Caspian AI",
+        "label": "agents",
+        "url": "https://trycaspianai.com"
+      }
+    ]
+  },
+  {
+    "id": "caveman",
+    "name": "Caveman",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://caveman.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "caveman",
+        "name": "Caveman",
+        "label": "agents",
+        "url": "https://caveman.so/"
+      }
+    ]
+  },
+  {
+    "id": "chatbase",
+    "name": "Chatbase",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chatbase.co/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "chatbase",
+        "name": "Chatbase",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://chatbase.co/"
+      }
+    ]
+  },
+  {
+    "id": "chatfuel",
+    "name": "Chatfuel",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chatfuel.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatfuel",
+        "name": "Chatfuel",
+        "label": "agents",
+        "url": "https://chatfuel.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "chatfuel",
+        "name": "Chatfuel",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://chatfuel.com/"
+      }
+    ]
+  },
+  {
+    "id": "chatlab",
+    "name": "ChatLab",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chatlab.fun/",
+    "repositories": [
+      "ChatLab/ChatLab"
+    ],
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatlab",
+        "name": "ChatLab",
+        "label": "agents",
+        "url": "https://chatlab.fun/"
+      }
+    ]
+  },
+  {
+    "id": "cindy",
+    "name": "Cindy",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cindy.app",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cindy",
+        "name": "Cindy",
+        "label": "agents",
+        "url": "https://cindy.app"
+      }
+    ]
+  },
+  {
+    "id": "clari",
+    "name": "Clari",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.clari.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "clari",
+        "name": "Clari",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.clari.com/"
+      }
+    ]
+  },
+  {
+    "id": "clevagent",
+    "name": "ClevAgent",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://clevagent.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "clevagent",
+        "name": "ClevAgent",
+        "label": "agents",
+        "url": "https://clevagent.io/"
+      }
+    ]
+  },
+  {
+    "id": "clockify",
+    "name": "Clockify",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://clockify.me",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "clockify",
+        "name": "Clockify",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://clockify.me"
+      }
+    ]
+  },
+  {
+    "id": "cloud-world-model",
+    "name": "Cloud World Model",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.cloudworldmodel.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cloud-world-model",
+        "name": "Cloud World Model",
+        "label": "agents",
+        "url": "https://www.cloudworldmodel.ai/"
+      }
+    ]
+  },
+  {
+    "id": "cogram",
+    "name": "Cogram",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cogram.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cogram",
+        "name": "Cogram",
+        "label": "agents",
+        "url": "https://cogram.com/"
+      }
+    ]
+  },
+  {
+    "id": "competiflow",
+    "name": "Competiflow",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://competiflow.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "competiflow",
+        "name": "Competiflow",
+        "label": "agents",
+        "url": "https://competiflow.com/"
+      }
+    ]
+  },
+  {
+    "id": "computefirst",
+    "name": "ComputeFirst",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://computefirst.net/docs",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "computefirst",
+        "name": "ComputeFirst",
+        "label": "ai-agents",
+        "sub": "agent-protocols-and-tools",
+        "url": "https://computefirst.net/docs"
+      }
+    ]
+  },
+  {
+    "id": "convai",
+    "name": "Convai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://convai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "convai",
+        "name": "Convai",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://convai.com/"
+      }
+    ]
+  },
+  {
+    "id": "cowagent",
+    "name": "CowAgent",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cowagent.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cowagent",
+        "name": "CowAgent",
+        "label": "agents",
+        "url": "https://cowagent.ai/"
+      }
+    ]
+  },
+  {
+    "id": "coze",
+    "name": "Coze",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.coze.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "coze",
+        "name": "Coze",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://www.coze.com/"
+      }
+    ]
+  },
+  {
+    "id": "coze-studio",
+    "name": "Coze Studio",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/coze-dev/coze-studio",
+    "repositories": [
+      "coze-dev/coze-studio"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "coze-studio",
+        "name": "Coze Studio",
+        "label": "agents",
+        "url": "https://github.com/coze-dev/coze-studio"
+      }
+    ]
+  },
+  {
+    "id": "crewai",
+    "name": "CrewAI",
+    "type": "developer_tool",
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.crewai.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "crewai",
+        "name": "CrewAI",
+        "label": "agents",
+        "url": "https://www.crewai.com"
+      },
+      {
+        "source": "awesome",
+        "key": "crewai",
+        "name": "CrewAI",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://crewai.com/"
+      }
+    ]
+  },
+  {
+    "id": "cua-spaces",
+    "name": "Cua Spaces",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cua.ai/",
+    "repositories": [
+      "trycua/cua"
+    ],
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cua-spaces",
+        "name": "Cua Spaces",
+        "label": "agents",
+        "url": "https://cua.ai/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "dante-ai",
+    "name": "Dante AI",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://dante-ai.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "dante-ai",
+        "name": "Dante AI",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://dante-ai.com/"
+      }
+    ]
+  },
+  {
+    "id": "datacircle",
+    "name": "Datacircle",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://datacircle.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "datacircle",
+        "name": "Datacircle",
+        "label": "ai-agents",
+        "sub": "agent-protocols-and-tools",
+        "url": "https://datacircle.dev/"
+      }
+    ]
+  },
+  {
+    "id": "decagon",
+    "name": "Decagon",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://decagon.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "decagon",
+        "name": "Decagon",
+        "label": "agents",
+        "url": "https://decagon.ai/"
+      }
+    ]
+  },
+  {
+    "id": "deerflow",
+    "name": "DeerFlow",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://deerflow.tech/",
+    "repositories": [
+      "bytedance/deer-flow"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "deerflow",
+        "name": "DeerFlow",
+        "label": "agents",
+        "url": "https://deerflow.tech/"
+      }
+    ]
+  },
+  {
+    "id": "dia-browser",
+    "name": "Dia Browser",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.diabrowser.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "dia-browser",
+        "name": "Dia Browser",
+        "label": "agents",
+        "url": "https://www.diabrowser.com/"
+      }
+    ]
+  },
+  {
+    "id": "dialogflow",
+    "name": "Dialogflow",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cloud.google.com/dialogflow",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "dialogflow",
+        "name": "Dialogflow",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://cloud.google.com/dialogflow"
+      }
+    ]
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://dify.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "dify",
+        "name": "Dify",
+        "label": "agents",
+        "url": "https://dify.ai/"
+      }
+    ]
+  },
+  {
+    "id": "drevon",
+    "name": "Drevon",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.drevon.dev",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "drevon",
+        "name": "Drevon",
+        "label": "ai-agents",
+        "url": "https://www.drevon.dev"
+      }
+    ]
+  },
+  {
+    "id": "drift",
+    "name": "Drift",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.drift.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "drift",
+        "name": "Drift",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.drift.com/"
+      }
+    ]
+  },
+  {
+    "id": "dust",
+    "name": "Dust",
+    "type": null,
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://dust.tt/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "dust",
+        "name": "Dust",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://dust.tt/"
+      }
+    ]
+  },
+  {
+    "id": "dynamic-yield",
+    "name": "Dynamic Yield",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.dynamicyield.com/",
+    "flags": [
+      "request_failed",
+      "host_changed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "dynamic-yield",
+        "name": "Dynamic Yield",
+        "label": "business-and-marketing",
+        "sub": "e-commerce-and-retail",
+        "url": "https://www.dynamicyield.com/"
+      }
+    ]
+  },
+  {
+    "id": "elizaos",
+    "name": "ElizaOS",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://elizaos.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "elizaos",
+        "name": "ElizaOS",
+        "label": "agents",
+        "url": "https://elizaos.ai/"
+      }
+    ]
+  },
+  {
+    "id": "enhanciar",
+    "name": "Enhanciar",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://enhanciar.in/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "enhanciar",
+        "name": "Enhanciar",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://enhanciar.in/"
+      }
+    ]
+  },
+  {
+    "id": "evomap",
+    "name": "EvoMap",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://evomap.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "evomap",
+        "name": "EvoMap",
+        "label": "agents",
+        "url": "https://evomap.ai/"
+      }
+    ]
+  },
+  {
+    "id": "extrabrain",
+    "name": "ExtraBrain",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://extrabrain.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "extrabrain",
+        "name": "ExtraBrain",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://extrabrain.app/"
+      }
+    ]
+  },
+  {
+    "id": "fellou",
+    "name": "Fellou",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://fellou.ai/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "fellou",
+        "name": "Fellou",
+        "label": "agents",
+        "url": "https://fellou.ai/"
+      }
+    ]
+  },
+  {
+    "id": "figurelabs",
+    "name": "FigureLabs",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://figurelabs.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "figurelabs",
+        "name": "FigureLabs",
+        "label": "agents",
+        "url": "https://figurelabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "firmos",
+    "name": "FirmOS",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://firmos.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "firmos",
+        "name": "FirmOS",
+        "label": "agents",
+        "url": "https://firmos.ai/"
+      }
+    ]
+  },
+  {
+    "id": "flutterflow",
+    "name": "FlutterFlow",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://flutterflow.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "flutterflow",
+        "name": "FlutterFlow",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://flutterflow.io/"
+      }
+    ]
+  },
+  {
+    "id": "focus-will",
+    "name": "Focus@Will",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.focusatwill.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "focus-will",
+        "name": "Focus@Will",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://www.focusatwill.com/"
+      }
+    ]
+  },
+  {
+    "id": "folo",
+    "name": "Folo",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://folo.is/",
+    "repositories": [
+      "RSSNext/Folo"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "folo",
+        "name": "Folo",
+        "label": "agents",
+        "url": "https://folo.is/"
+      }
+    ]
+  },
+  {
+    "id": "foomchat",
+    "name": "Foomchat",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://foomchat.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "foomchat",
+        "name": "Foomchat",
+        "label": "agents",
+        "url": "https://foomchat.com"
+      }
+    ]
+  },
+  {
+    "id": "glide",
+    "name": "Glide",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.glideapps.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "glide",
+        "name": "Glide",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://www.glideapps.com/"
+      }
+    ]
+  },
+  {
+    "id": "google-appsheet",
+    "name": "Google AppSheet",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.appsheet.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-appsheet",
+        "name": "Google AppSheet",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://www.appsheet.com/"
+      }
+    ]
+  },
+  {
+    "id": "google-workspace-studio",
+    "name": "Google Workspace Studio",
+    "type": null,
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://workspace.google.com/studio",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-workspace-studio",
+        "name": "Google Workspace Studio",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://workspace.google.com/studio"
+      }
+    ]
+  },
+  {
+    "id": "gotohuman",
+    "name": "gotoHuman",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gotohuman.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gotohuman",
+        "name": "gotoHuman",
+        "label": "agents",
+        "url": "https://gotohuman.com/"
+      }
+    ]
+  },
+  {
+    "id": "gpthelp-ai",
+    "name": "GPTHelp.ai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gpthelp.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpthelp-ai",
+        "name": "GPTHelp.ai",
+        "label": "agents",
+        "url": "https://gpthelp.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hamster",
+    "name": "Hamster",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tryhamster.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hamster",
+        "name": "Hamster",
+        "label": "agents",
+        "url": "https://tryhamster.com/"
+      }
+    ]
+  },
+  {
+    "id": "headroom",
+    "name": "Headroom",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://headroomlabs-ai.github.io/headroom",
+    "repositories": [
+      "chopratejas/headroom"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "headroom",
+        "name": "Headroom",
+        "label": "agents",
+        "url": "https://headroomlabs-ai.github.io/headroom"
+      }
+    ]
+  },
+  {
+    "id": "hermes-agent",
+    "name": "Hermes Agent",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hermes-agent.nousresearch.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hermes-agent",
+        "name": "Hermes Agent",
+        "label": "agents",
+        "url": "https://hermes-agent.nousresearch.com/"
+      }
+    ]
+  },
+  {
+    "id": "hermes-one",
+    "name": "Hermes One",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hermesone.org/",
+    "repositories": [
+      "NousResearch/hermes-agent"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hermes-one",
+        "name": "Hermes One",
+        "label": "agents",
+        "url": "https://hermesone.org/"
+      }
+    ]
+  },
+  {
+    "id": "hexabot",
+    "name": "Hexabot",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hexabot.ai/",
+    "repositories": [
+      "hexabot-ai/hexabot"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hexabot",
+        "name": "Hexabot",
+        "label": "agents",
+        "url": "https://hexabot.ai/"
+      }
+    ]
+  },
+  {
+    "id": "holaboss",
+    "name": "holaboss",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.holaboss.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "holaboss",
+        "name": "holaboss",
+        "label": "agents",
+        "url": "https://www.holaboss.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hubspot-ai",
+    "name": "HubSpot AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.hubspot.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "hubspot-ai",
+        "name": "HubSpot AI",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.hubspot.com/"
+      }
+    ]
+  },
+  {
+    "id": "hydra",
+    "name": "Hydra",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hydra.uvansa.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hydra",
+        "name": "Hydra",
+        "label": "agents",
+        "url": "https://hydra.uvansa.com/"
+      }
+    ]
+  },
+  {
+    "id": "ideamade",
+    "name": "IdeaMade",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ideamade.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ideamade",
+        "name": "IdeaMade",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://ideamade.ai/"
+      }
+    ]
+  },
+  {
+    "id": "iii-dev",
+    "name": "iii",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://iii.dev/",
+    "repositories": [
+      "iii-hq/iii"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "iii-dev",
+        "name": "iii",
+        "label": "agents",
+        "url": "https://iii.dev/"
+      }
+    ]
+  },
+  {
+    "id": "inline-help",
+    "name": "Inline Help",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://inlinehelp.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "inline-help",
+        "name": "Inline Help",
+        "label": "agents",
+        "url": "https://inlinehelp.com/"
+      }
+    ]
+  },
+  {
+    "id": "innercanvas",
+    "name": "InnerCanvas",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://innercanvas.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "innercanvas",
+        "name": "InnerCanvas",
+        "label": "productivity",
+        "url": "https://innercanvas.app/"
+      }
+    ]
+  },
+  {
+    "id": "intercom-fin",
+    "name": "Intercom Fin",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.intercom.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "intercom-fin",
+        "name": "Intercom Fin",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://www.intercom.com/"
+      }
+    ]
+  },
+  {
+    "id": "interviews-chat",
+    "name": "Interviews Chat",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://interviews.chat/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "interviews-chat",
+        "name": "Interviews Chat",
+        "label": "agents",
+        "url": "https://interviews.chat/"
+      }
+    ]
+  },
+  {
+    "id": "inworld-ai",
+    "name": "Inworld AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.inworld.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "inworld-ai",
+        "name": "Inworld AI",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://www.inworld.ai/"
+      }
+    ]
+  },
+  {
+    "id": "izlo",
+    "name": "Izlo",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://getizlo.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "izlo",
+        "name": "Izlo",
+        "label": "agents",
+        "url": "https://getizlo.com/"
+      }
+    ]
+  },
+  {
+    "id": "jobemerge",
+    "name": "JobEmerge",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.jobemerge.work/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "jobemerge",
+        "name": "JobEmerge",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://www.jobemerge.work/"
+      }
+    ]
+  },
+  {
+    "id": "jobmirror",
+    "name": "JobMirror",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://jobmirror.app",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "jobmirror",
+        "name": "JobMirror",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://jobmirror.app"
+      }
+    ]
+  },
+  {
+    "id": "jobscan",
+    "name": "Jobscan",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.jobscan.co/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "jobscan",
+        "name": "Jobscan",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://www.jobscan.co/"
+      }
+    ]
+  },
+  {
+    "id": "kickresume",
+    "name": "Kickresume",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.kickresume.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "kickresume",
+        "name": "Kickresume",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://www.kickresume.com/"
+      }
+    ]
+  },
+  {
+    "id": "klaviyo",
+    "name": "Klaviyo",
+    "type": null,
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.klaviyo.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "klaviyo",
+        "name": "Klaviyo AI",
+        "label": "agents",
+        "vendor": "Klaviyo"
+      }
+    ]
+  },
+  {
+    "id": "knime",
+    "name": "KNIME",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://knime.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "knime",
+        "name": "KNIME",
+        "label": "agents",
+        "url": "https://knime.com/"
+      }
+    ]
+  },
+  {
+    "id": "kritt",
+    "name": "Kritt",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kritt.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kritt",
+        "name": "Kritt",
+        "label": "agents",
+        "url": "https://kritt.ai/"
+      }
+    ]
+  },
+  {
+    "id": "kuse",
+    "name": "Kuse",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kuse.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "kuse",
+        "name": "Kuse",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://kuse.ai/"
+      }
+    ]
+  },
+  {
+    "id": "langbot",
+    "name": "LangBot",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://langbot.app/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "langbot",
+        "name": "LangBot",
+        "label": "agents",
+        "url": "https://langbot.app/en"
+      }
+    ]
+  },
+  {
+    "id": "langflow",
+    "name": "Langflow",
+    "type": "developer_tool",
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.langflow.org/",
+    "repositories": [
+      "langflow-ai/langflow",
+      "logspace-ai/langflow"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "langflow",
+        "name": "Langflow",
+        "label": "agents",
+        "url": "https://www.langflow.org/"
+      },
+      {
+        "source": "awesome",
+        "key": "langflow",
+        "name": "LangFlow",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://github.com/logspace-ai/langflow"
+      }
+    ]
+  },
+  {
+    "id": "lantern-works-gpu-prices",
+    "name": "Lantern Works GPU Prices",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://thelanternworks.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "lantern-works-gpu-prices",
+        "name": "Lantern Works GPU Prices",
+        "label": "ai-agents",
+        "sub": "agent-protocols-and-tools",
+        "url": "https://thelanternworks.com/"
+      }
+    ]
+  },
+  {
+    "id": "lazysiren",
+    "name": "LazySiren",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lazysiren.com/landing",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "lazysiren",
+        "name": "LazySiren",
+        "label": "ai-agents",
+        "sub": "autonomous-agents",
+        "url": "https://lazysiren.com/landing"
+      }
+    ]
+  },
+  {
+    "id": "lead-scorer",
+    "name": "Lead Scorer",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lead-scorer.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lead-scorer",
+        "name": "Lead Scorer",
+        "label": "agents",
+        "url": "https://lead-scorer.com/"
+      }
+    ]
+  },
+  {
+    "id": "leon",
+    "name": "Leon",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://getleon.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "leon",
+        "name": "Leon",
+        "label": "agents",
+        "url": "https://getleon.ai/"
+      }
+    ]
+  },
+  {
+    "id": "lifeos",
+    "name": "LifeOS",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/danielmiessler/LifeOS",
+    "repositories": [
+      "danielmiessler/LifeOS",
+      "danielmiessler/lifeos"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lifeos",
+        "name": "LifeOS",
+        "label": "agents",
+        "url": "https://github.com/danielmiessler/LifeOS"
+      }
+    ]
+  },
+  {
+    "id": "lindy",
+    "name": "Lindy",
+    "type": "platform",
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.lindy.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "lindy",
+        "name": "Lindy",
+        "label": "agents",
+        "vendor": "Lindy"
+      },
+      {
+        "source": "bible",
+        "key": "lindy",
+        "name": "Lindy",
+        "label": "agents",
+        "url": "https://www.lindy.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "lindy-ai",
+        "name": "Lindy.ai",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://lindy.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "lindy-build",
+        "name": "Lindy Build",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://lindy.ai/build"
+      }
+    ]
+  },
+  {
+    "id": "lobehub",
+    "name": "LobeHub",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lobehub.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lobehub",
+        "name": "LobeHub",
+        "label": "agents",
+        "url": "https://lobehub.com/"
+      }
+    ]
+  },
+  {
+    "id": "lobsterai",
+    "name": "LobsterAI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lobsterai.youdao.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lobsterai",
+        "name": "LobsterAI",
+        "label": "agents",
+        "url": "https://lobsterai.youdao.com/"
+      }
+    ]
+  },
+  {
+    "id": "localdive",
+    "name": "localdive",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://localdive.info/",
+    "repositories": [
+      "EschatiaLabs/localdive"
+    ],
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "localdive",
+        "name": "localdive",
+        "label": "agents",
+        "url": "https://localdive.info/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "lognorm",
+    "name": "LogNorm",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lognorm.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "lognorm",
+        "name": "LogNorm",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://lognorm.com/"
+      }
+    ]
+  },
+  {
+    "id": "ludo-ai",
+    "name": "Ludo.ai",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ludo.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ludo-ai",
+        "name": "Ludo.ai",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://ludo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "luthor",
+    "name": "Luthor",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://luthor.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "luthor",
+        "name": "Luthor",
+        "label": "agents",
+        "url": "https://luthor.ai/"
+      }
+    ]
+  },
+  {
+    "id": "lynxkite",
+    "name": "LynxKite",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lynxkite.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lynxkite",
+        "name": "LynxKite",
+        "label": "agents",
+        "url": "https://lynxkite.com/"
+      }
+    ]
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "type": "platform",
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.make.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "make",
+        "name": "Make AI",
+        "label": "agents",
+        "vendor": "Make"
+      },
+      {
+        "source": "awesome",
+        "key": "make-integromat",
+        "name": "Make (Integromat)",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://www.make.com/"
+      }
+    ]
+  },
+  {
+    "id": "manifest",
+    "name": "Manifest",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://manifest.build/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "manifest",
+        "name": "Manifest",
+        "label": "agents",
+        "url": "https://manifest.build/"
+      }
+    ]
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "type": null,
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://manus.im",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "manus",
+        "name": "Manus",
+        "label": "agents",
+        "vendor": "Manus"
+      },
+      {
+        "source": "bible",
+        "key": "manus",
+        "name": "Manus",
+        "label": "agents",
+        "url": "https://manus.im"
+      },
+      {
+        "source": "awesome",
+        "key": "manus",
+        "name": "Manus",
+        "label": "ai-agents",
+        "sub": "autonomous-agents",
+        "url": "https://manus.im/"
+      }
+    ]
+  },
+  {
+    "id": "manychat",
+    "name": "ManyChat",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://manychat.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "manychat",
+        "name": "ManyChat",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://manychat.com/"
+      }
+    ]
+  },
+  {
+    "id": "marblism",
+    "name": "Marblism",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://marblism.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "marblism",
+        "name": "Marblism",
+        "label": "agents",
+        "url": "https://marblism.com/"
+      }
+    ]
+  },
+  {
+    "id": "meetini",
+    "name": "Meetini",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://meetini.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "meetini",
+        "name": "Meetini",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://meetini.net/"
+      }
+    ]
+  },
+  {
+    "id": "mem0",
+    "name": "Mem0",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mem0.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mem0",
+        "name": "Mem0",
+        "label": "agents",
+        "url": "https://mem0.ai/"
+      }
+    ]
+  },
+  {
+    "id": "memos",
+    "name": "MemOS",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://memos.openmem.net/",
+    "repositories": [
+      "MemTensor/MemOS"
+    ],
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "memos",
+        "name": "MemOS",
+        "label": "agents",
+        "url": "https://memos.openmem.net/"
+      }
+    ]
+  },
+  {
+    "id": "mempalace",
+    "name": "MemPalace",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mempalaceofficial.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mempalace",
+        "name": "MemPalace",
+        "label": "agents",
+        "url": "https://mempalaceofficial.com/"
+      }
+    ]
+  },
+  {
+    "id": "meta-business-ai",
+    "name": "Meta Business AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.meta.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "meta-business-ai",
+        "name": "Meta Business AI",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.meta.com/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-power-platform",
+    "name": "Microsoft Power Platform",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://powerplatform.microsoft.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "microsoft-power-platform",
+        "name": "Microsoft Power Platform",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://powerplatform.microsoft.com/"
+      }
+    ]
+  },
+  {
+    "id": "mindpal",
+    "name": "MindPal",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mindpal.space/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mindpal",
+        "name": "MindPal",
+        "label": "agents",
+        "url": "https://mindpal.space/"
+      }
+    ]
+  },
+  {
+    "id": "mindshub-cowork",
+    "name": "MindsHub Cowork",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mindshub.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mindshub-cowork",
+        "name": "MindsHub Cowork",
+        "label": "agents",
+        "url": "https://mindshub.ai/"
+      }
+    ]
+  },
+  {
+    "id": "mindstudio",
+    "name": "MindStudio",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mindstudio.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mindstudio",
+        "name": "MindStudio",
+        "label": "agents",
+        "url": "https://mindstudio.ai/"
+      }
+    ]
+  },
+  {
+    "id": "minecontext",
+    "name": "MineContext",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/volcengine/MineContext",
+    "repositories": [
+      "volcengine/MineContext"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "minecontext",
+        "name": "MineContext",
+        "label": "agents",
+        "url": "https://github.com/volcengine/MineContext"
+      }
+    ]
+  },
+  {
+    "id": "minusx",
+    "name": "MinusX",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://minusx.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "minusx",
+        "name": "MinusX",
+        "label": "agents",
+        "url": "https://minusx.ai/"
+      }
+    ]
+  },
+  {
+    "id": "moltbook",
+    "name": "Moltbook",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://moltbook.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "moltbook",
+        "name": "Moltbook",
+        "label": "agents",
+        "url": "https://moltbook.com/"
+      }
+    ]
+  },
+  {
+    "id": "monday-com",
+    "name": "Monday.com",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://monday.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "monday-com",
+        "name": "Monday.com",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://monday.com/"
+      }
+    ]
+  },
+  {
+    "id": "morgen",
+    "name": "Morgen",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://morgen.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "morgen",
+        "name": "Morgen",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://morgen.so/"
+      }
+    ]
+  },
+  {
+    "id": "morpher-ai",
+    "name": "Morpher AI",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://morpher.com/ai",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "morpher-ai",
+        "name": "Morpher AI",
+        "label": "agents",
+        "url": "https://morpher.com/ai"
+      }
+    ]
+  },
+  {
+    "id": "motion",
+    "name": "Motion",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.usemotion.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "motion",
+        "name": "Motion",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://www.usemotion.com/"
+      }
+    ]
+  },
+  {
+    "id": "moveworks",
+    "name": "Moveworks",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.moveworks.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "moveworks",
+        "name": "Moveworks",
+        "label": "agents",
+        "url": "https://www.moveworks.com/"
+      }
+    ]
+  },
+  {
+    "id": "mutiny",
+    "name": "Mutiny",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mutinyhq.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mutiny",
+        "name": "Mutiny",
+        "label": "agents",
+        "url": "https://mutinyhq.com/"
+      }
+    ]
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "type": "platform",
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://n8n.io/",
+    "repositories": [
+      "n8n-io/n8n"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "n8n",
+        "name": "n8n AI",
+        "label": "agents",
+        "vendor": "n8n"
+      },
+      {
+        "source": "bible",
+        "key": "n8n",
+        "name": "n8n",
+        "label": "agents",
+        "url": "https://n8n.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "n8n",
+        "name": "n8n",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://n8n.io/"
+      }
+    ]
+  },
+  {
+    "id": "nekton-ai",
+    "name": "Nekton AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://nekton.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nekton-ai",
+        "name": "Nekton AI",
+        "label": "agents",
+        "url": "https://nekton.ai/"
+      }
+    ]
+  },
+  {
+    "id": "neu-ro",
+    "name": "Neu.ro",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://neu.ro/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "neu-ro",
+        "name": "Neu.ro",
+        "label": "agents",
+        "url": "https://neu.ro/"
+      }
+    ]
+  },
+  {
+    "id": "neverapply",
+    "name": "NeverApply",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://neverapply.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "neverapply",
+        "name": "NeverApply",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://neverapply.co/"
+      }
+    ]
+  },
+  {
+    "id": "neverbell",
+    "name": "Neverbell",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://neverbell.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "neverbell",
+        "name": "Neverbell",
+        "label": "agents",
+        "url": "https://neverbell.com"
+      }
+    ]
+  },
+  {
+    "id": "newly",
+    "name": "Newly",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://newly.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "newly",
+        "name": "Newly",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://newly.app/"
+      }
+    ]
+  },
+  {
+    "id": "nexent",
+    "name": "Nexent",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://nexent.tech/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nexent",
+        "name": "Nexent",
+        "label": "agents",
+        "url": "https://nexent.tech/"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-ace",
+    "name": "NVIDIA ACE",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.nvidia.com/en-us/ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "nvidia-ace",
+        "name": "NVIDIA ACE",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://www.nvidia.com/en-us/ai/"
+      }
+    ]
+  },
+  {
+    "id": "oh-my-openagent",
+    "name": "Oh My OpenAgent",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://omo.dev/",
+    "repositories": [
+      "code-yeongyu/oh-my-openagent"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "oh-my-openagent",
+        "name": "Oh My OpenAgent",
+        "label": "agents",
+        "url": "https://omo.dev/"
+      }
+    ]
+  },
+  {
+    "id": "omentir",
+    "name": "Omentir",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://omentir.com",
+    "flags": [
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "omentir",
+        "name": "Omentir",
+        "label": "agents",
+        "url": "https://omentir.com"
+      }
+    ]
+  },
+  {
+    "id": "onemira-c1",
+    "name": "OneMira C1",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://onemira.com/products/c1",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "onemira-c1",
+        "name": "OneMira C1",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://onemira.com/products/c1"
+      }
+    ]
+  },
+  {
+    "id": "onewayinterview",
+    "name": "OneWayInterview",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://onewayinterview.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "onewayinterview",
+        "name": "OneWayInterview",
+        "label": "agents",
+        "url": "https://onewayinterview.com/"
+      }
+    ]
+  },
+  {
+    "id": "open-llm-vtuber",
+    "name": "Open-LLM-VTuber",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "http://docs.llmvtuber.com/",
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "open-llm-vtuber",
+        "name": "Open-LLM-VTuber",
+        "label": "agents",
+        "url": "http://docs.llmvtuber.com/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "openagent",
+    "name": "OpenAgent",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.openagentai.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openagent",
+        "name": "OpenAgent",
+        "label": "agents",
+        "url": "https://www.openagentai.org/"
+      }
+    ]
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://openclaw.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openclaw",
+        "name": "OpenClaw",
+        "label": "agents",
+        "url": "https://openclaw.ai/"
+      }
+    ]
+  },
+  {
+    "id": "openwork",
+    "name": "Openwork",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://openwork.bot/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openwork",
+        "name": "Openwork",
+        "label": "agents",
+        "url": "https://openwork.bot/"
+      }
+    ]
+  },
+  {
+    "id": "opera-neon",
+    "name": "Opera Neon",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.operaneon.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "opera-neon",
+        "name": "Opera Neon",
+        "label": "agents",
+        "url": "https://www.operaneon.com/"
+      }
+    ]
+  },
+  {
+    "id": "otterfill",
+    "name": "OtterFill",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://otterfill.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "otterfill",
+        "name": "OtterFill",
+        "label": "productivity",
+        "url": "https://otterfill.com/"
+      }
+    ]
+  },
+  {
+    "id": "outcrawl",
+    "name": "Outcrawl",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://outcrawl.ai/",
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "outcrawl",
+        "name": "Outcrawl",
+        "label": "agents",
+        "url": "https://outcrawl.ai/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "outreach",
+    "name": "Outreach",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.outreach.io/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "outreach",
+        "name": "Outreach",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.outreach.io/"
+      }
+    ]
+  },
+  {
+    "id": "outsystems-agent-workbench",
+    "name": "OutSystems Agent Workbench",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.outsystems.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "outsystems-agent-workbench",
+        "name": "OutSystems Agent Workbench",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://www.outsystems.com/"
+      }
+    ]
+  },
+  {
+    "id": "page-agent",
+    "name": "PageAgent",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://alibaba.github.io/page-agent",
+    "repositories": [
+      "alibaba/page-agent"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "page-agent",
+        "name": "PageAgent",
+        "label": "agents",
+        "url": "https://alibaba.github.io/page-agent"
+      }
+    ]
+  },
+  {
+    "id": "pagerly",
+    "name": "Pagerly",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pagerly.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pagerly",
+        "name": "Pagerly",
+        "label": "agents",
+        "url": "https://pagerly.io/"
+      }
+    ]
+  },
+  {
+    "id": "palantir-aip",
+    "name": "Palantir AIP",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.palantir.com/platforms/aip/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "palantir-aip",
+        "name": "Palantir AIP",
+        "label": "agents",
+        "url": "https://www.palantir.com/platforms/aip/"
+      }
+    ]
+  },
+  {
+    "id": "pardot",
+    "name": "Pardot",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.pardot.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pardot",
+        "name": "Pardot",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.pardot.com/"
+      }
+    ]
+  },
+  {
+    "id": "parlant",
+    "name": "Parlant",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.parlant.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "parlant",
+        "name": "Parlant",
+        "label": "agents",
+        "url": "https://www.parlant.io/"
+      }
+    ]
+  },
+  {
+    "id": "personal-ai",
+    "name": "Personal AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://personal.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "personal-ai",
+        "name": "Personal AI",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://personal.ai/"
+      }
+    ]
+  },
+  {
+    "id": "photta",
+    "name": "Photta",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.photta.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "photta",
+        "name": "Photta",
+        "label": "business-and-marketing",
+        "sub": "e-commerce-and-retail",
+        "url": "https://www.photta.app/"
+      }
+    ]
+  },
+  {
+    "id": "pipp",
+    "name": "Pipp",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pipp.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pipp",
+        "name": "Pipp",
+        "label": "productivity",
+        "sub": "email-and-communication",
+        "url": "https://pipp.so/"
+      }
+    ]
+  },
+  {
+    "id": "plano",
+    "name": "Plano",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://planoai.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "plano",
+        "name": "Plano",
+        "label": "agents",
+        "url": "https://planoai.dev/"
+      }
+    ]
+  },
+  {
+    "id": "publish7",
+    "name": "Publish7",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://publish7.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "publish7",
+        "name": "Publish7",
+        "label": "agents",
+        "url": "https://publish7.com/"
+      }
+    ]
+  },
+  {
+    "id": "puzzlet-ai",
+    "name": "Puzzlet AI",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://puzzlet.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "puzzlet-ai",
+        "name": "Puzzlet AI",
+        "label": "agents",
+        "url": "https://puzzlet.ai/"
+      }
+    ]
+  },
+  {
+    "id": "pyspur",
+    "name": "PySpur",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pyspur.dev/",
+    "repositories": [
+      "PySpur-Dev/pyspur"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pyspur",
+        "name": "PySpur",
+        "label": "agents",
+        "url": "https://pyspur.dev/"
+      }
+    ]
+  },
+  {
+    "id": "quix",
+    "name": "Quix",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://quix.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "quix",
+        "name": "Quix",
+        "label": "agents",
+        "url": "https://quix.io/"
+      }
+    ]
+  },
+  {
+    "id": "rasa",
+    "name": "Rasa",
+    "type": "developer_tool",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rasa.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "rasa",
+        "name": "Rasa",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://rasa.com/"
+      }
+    ]
+  },
+  {
+    "id": "rebillion-ai",
+    "name": "ReBillion.ai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rebillion.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rebillion-ai",
+        "name": "ReBillion.ai",
+        "label": "agents",
+        "url": "https://rebillion.ai/"
+      }
+    ]
+  },
+  {
+    "id": "reclaim-ai",
+    "name": "Reclaim.ai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://reclaim.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "reclaim-ai",
+        "name": "Reclaim.ai",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://reclaim.ai/"
+      }
+    ]
+  },
+  {
+    "id": "relevance-ai",
+    "name": "Relevance AI",
+    "type": null,
+    "category": "agents",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://relevanceai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "relevance-ai",
+        "name": "Relevance AI",
+        "label": "agents",
+        "url": "https://relevanceai.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "relevance-ai",
+        "name": "Relevance AI",
+        "label": "miscellaneous",
+        "sub": "ai-agents-and-automation",
+        "url": "https://relevanceai.com/"
+      }
+    ]
+  },
+  {
+    "id": "rescuetime",
+    "name": "RescueTime",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.rescuetime.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "rescuetime",
+        "name": "RescueTime",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://www.rescuetime.com/"
+      }
+    ]
+  },
+  {
+    "id": "respawnstack",
+    "name": "RespawnStack",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://respawnstack.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "respawnstack",
+        "name": "RespawnStack",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://respawnstack.com"
+      }
+    ]
+  },
+  {
+    "id": "resume-worded",
+    "name": "Resume Worded",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://resumeworded.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "resume-worded",
+        "name": "Resume Worded",
+        "label": "business-and-marketing",
+        "sub": "career-and-job-search",
+        "url": "https://resumeworded.com/"
+      }
+    ]
+  },
+  {
+    "id": "revenue-scout",
+    "name": "Revenue Scout",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://revenuescout.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "revenue-scout",
+        "name": "Revenue Scout",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://revenuescout.ai/"
+      }
+    ]
+  },
+  {
+    "id": "richer-visions",
+    "name": "Richer Visions",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://richervisions.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "richer-visions",
+        "name": "Richer Visions",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://richervisions.com/"
+      }
+    ]
+  },
+  {
+    "id": "riffo",
+    "name": "Riffo",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://riffo.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "riffo",
+        "name": "Riffo",
+        "label": "agents",
+        "url": "https://riffo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "rivet",
+    "name": "Rivet",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rivet.ironcladapp.com/",
+    "repositories": [
+      "Ironclad/rivet"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rivet",
+        "name": "Rivet",
+        "label": "agents",
+        "url": "https://rivet.ironcladapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "rosie",
+    "name": "Rosie",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://heyrosie.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rosie",
+        "name": "Rosie",
+        "label": "agents",
+        "url": "https://heyrosie.com/"
+      }
+    ]
+  },
+  {
+    "id": "rowspeak",
+    "name": "RowSpeak",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rowspeak.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rowspeak",
+        "name": "RowSpeak",
+        "label": "agents",
+        "url": "https://rowspeak.ai/"
+      }
+    ]
+  },
+  {
+    "id": "salesagent-chat",
+    "name": "SalesAgent Chat",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://salesagent.chat/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "salesagent-chat",
+        "name": "SalesAgent Chat",
+        "label": "agents",
+        "url": "https://salesagent.chat/"
+      }
+    ]
+  },
+  {
+    "id": "sanebox",
+    "name": "SaneBox",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.sanebox.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "sanebox",
+        "name": "SaneBox",
+        "label": "productivity",
+        "sub": "email-and-communication",
+        "url": "https://www.sanebox.com"
+      }
+    ]
+  },
+  {
+    "id": "sas-viya",
+    "name": "SAS Viya",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sas.com/en_us/software/viya.html",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sas-viya",
+        "name": "SAS Viya",
+        "label": "agents",
+        "url": "https://sas.com/en_us/software/viya.html"
+      }
+    ]
+  },
+  {
+    "id": "sauna-ai",
+    "name": "Sauna",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sauna.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sauna-ai",
+        "name": "Sauna",
+        "label": "agents",
+        "url": "https://sauna.ai/"
+      }
+    ]
+  },
+  {
+    "id": "scalattice",
+    "name": "Scalattice",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://scalattice.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "scalattice",
+        "name": "Scalattice",
+        "label": "agents",
+        "url": "https://scalattice.com/"
+      }
+    ]
+  },
+  {
+    "id": "scalekit",
+    "name": "Scalekit",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.scalekit.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "scalekit",
+        "name": "Scalekit",
+        "label": "ai-agents",
+        "sub": "agent-protocols-and-tools",
+        "url": "https://www.scalekit.com/"
+      }
+    ]
+  },
+  {
+    "id": "scrapegraphai",
+    "name": "ScrapeGraphAI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://scrapegraphai.com/",
+    "repositories": [
+      "ScrapeGraphAI/Scrapegraph-ai"
+    ],
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "scrapegraphai",
+        "name": "ScrapeGraphAI",
+        "label": "agents",
+        "url": "https://scrapegraphai.com/"
+      }
+    ]
+  },
+  {
+    "id": "seamless-ai",
+    "name": "Seamless.ai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://seamless.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "seamless-ai",
+        "name": "Seamless.ai",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://seamless.ai/"
+      }
+    ]
+  },
+  {
+    "id": "sematic",
+    "name": "Sematic",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sematic.dev/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sematic",
+        "name": "Sematic",
+        "label": "agents",
+        "url": "https://sematic.dev/"
+      }
+    ]
+  },
+  {
+    "id": "sharper",
+    "name": "Sharper",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sharper-ai.co",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sharper",
+        "name": "Sharper",
+        "label": "agents",
+        "url": "https://sharper-ai.co"
+      }
+    ]
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "type": "platform",
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.shopify.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "shopify",
+        "name": "Shopify",
+        "label": "agents",
+        "vendor": "Shopify"
+      }
+    ]
+  },
+  {
+    "id": "shortwave",
+    "name": "Shortwave",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.shortwave.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "shortwave",
+        "name": "Shortwave",
+        "label": "productivity",
+        "sub": "email-and-communication",
+        "url": "https://www.shortwave.com/"
+      }
+    ]
+  },
+  {
+    "id": "sierra",
+    "name": "Sierra",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sierra.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sierra",
+        "name": "Sierra",
+        "label": "agents",
+        "url": "https://sierra.ai/"
+      }
+    ]
+  },
+  {
+    "id": "sim-studio",
+    "name": "Sim",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sim.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sim-studio",
+        "name": "Sim",
+        "label": "agents",
+        "url": "https://sim.ai/"
+      }
+    ]
+  },
+  {
+    "id": "skyvern",
+    "name": "Skyvern",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.skyvern.com/",
+    "repositories": [
+      "Skyvern-AI/skyvern"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "skyvern",
+        "name": "Skyvern",
+        "label": "agents",
+        "url": "https://www.skyvern.com/"
+      }
+    ]
+  },
+  {
+    "id": "slashspace",
+    "name": "Slashspace",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.slashspace.ai/",
+    "flags": [
+      "renamed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rabbitholes-ai",
+        "name": "RabbitHoles AI",
+        "label": "agents",
+        "url": "https://www.slashspace.ai/",
+        "lifecycle": "renamed"
+      },
+      {
+        "source": "awesome",
+        "key": "slashspace",
+        "name": "Slashspace",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://www.slashspace.ai/"
+      }
+    ]
+  },
+  {
+    "id": "smolagents",
+    "name": "Smolagents",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/huggingface/smolagents",
+    "repositories": [
+      "huggingface/smolagents"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "smolagents",
+        "name": "Smolagents",
+        "label": "ai-agents",
+        "sub": "agent-frameworks",
+        "url": "https://github.com/huggingface/smolagents"
+      }
+    ]
+  },
+  {
+    "id": "socialecho",
+    "name": "SocialEcho",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.socialecho.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "socialecho",
+        "name": "SocialEcho",
+        "label": "agents",
+        "url": "https://www.socialecho.net/"
+      },
+      {
+        "source": "awesome",
+        "key": "socialecho",
+        "name": "SocialEcho",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.socialecho.cn/"
+      }
+    ]
+  },
+  {
+    "id": "softr",
+    "name": "Softr",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.softr.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "softr",
+        "name": "Softr",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://www.softr.io/"
+      }
+    ]
+  },
+  {
+    "id": "solopup-memory",
+    "name": "SoloPup Memory",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/OakcoderX/solopup-memory",
+    "repositories": [
+      "OakcoderX/solopup-memory"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "solopup-memory",
+        "name": "SoloPup Memory",
+        "label": "ai-agents",
+        "sub": "agent-memory-and-state",
+        "url": "https://github.com/OakcoderX/solopup-memory"
+      }
+    ]
+  },
+  {
+    "id": "spike",
+    "name": "Spike",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.spikenow.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "spike",
+        "name": "Spike",
+        "label": "productivity",
+        "sub": "email-and-communication",
+        "url": "https://www.spikenow.com/"
+      }
+    ]
+  },
+  {
+    "id": "sprocket",
+    "name": "Sprocket",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/spikonado/sprocket",
+    "repositories": [
+      "spikonado/sprocket"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sprocket",
+        "name": "Sprocket",
+        "label": "agents",
+        "url": "https://github.com/spikonado/sprocket"
+      }
+    ]
+  },
+  {
+    "id": "stele",
+    "name": "Stele",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://stele-ai.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "stele",
+        "name": "Stele",
+        "label": "agents",
+        "url": "https://stele-ai.dev/"
+      }
+    ]
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "type": "platform",
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://stripe.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "stripe",
+        "name": "Stripe",
+        "label": "agents",
+        "vendor": "Stripe"
+      }
+    ]
+  },
+  {
+    "id": "suna",
+    "name": "Suna",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.suna.so/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "suna",
+        "name": "Suna",
+        "label": "agents",
+        "url": "https://www.suna.so/"
+      }
+    ]
+  },
+  {
+    "id": "sunsama",
+    "name": "Sunsama",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sunsama.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "sunsama",
+        "name": "Sunsama",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://sunsama.com/"
+      }
+    ]
+  },
+  {
+    "id": "superhuman",
+    "name": "Superhuman",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://superhuman.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "superhuman",
+        "name": "Superhuman",
+        "label": "productivity",
+        "sub": "email-and-communication",
+        "url": "https://superhuman.com/"
+      }
+    ]
+  },
+  {
+    "id": "superpower-chatgpt",
+    "name": "Superpower ChatGPT",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/superpower-chatgpt/amhmeenmapldpjdedekalnfifgnpfnkc",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "superpower-chatgpt",
+        "name": "Superpower ChatGPT",
+        "label": "agents",
+        "url": "https://chromewebstore.google.com/detail/superpower-chatgpt/amhmeenmapldpjdedekalnfifgnpfnkc"
+      }
+    ]
+  },
+  {
+    "id": "superserve",
+    "name": "Superserve",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.superserve.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "superserve",
+        "name": "Superserve",
+        "label": "agents",
+        "url": "https://www.superserve.ai/"
+      }
+    ]
+  },
+  {
+    "id": "suriya",
+    "name": "Suriya",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://suriya.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "suriya",
+        "name": "Suriya",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://suriya.ai"
+      }
+    ]
+  },
+  {
+    "id": "sybill",
+    "name": "Sybill",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sybill.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sybill",
+        "name": "Sybill",
+        "label": "agents",
+        "url": "https://sybill.ai/"
+      }
+    ]
+  },
+  {
+    "id": "systemprompt",
+    "name": "SystemPrompt",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://systemprompt.io/",
+    "repositories": [
+      "systempromptio/systemprompt-template"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "systemprompt",
+        "name": "SystemPrompt",
+        "label": "agents",
+        "url": "https://systemprompt.io/"
+      }
+    ]
+  },
+  {
+    "id": "talently-ai",
+    "name": "Talently.ai",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://interview.talently.ai/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "talently-ai",
+        "name": "Talently.ai",
+        "label": "agents",
+        "url": "https://interview.talently.ai/"
+      }
+    ]
+  },
+  {
+    "id": "teamorouter",
+    "name": "TeamoRouter",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://teamorouter.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "teamorouter",
+        "name": "TeamoRouter",
+        "label": "agents",
+        "url": "https://teamorouter.com/"
+      }
+    ]
+  },
+  {
+    "id": "teletraff",
+    "name": "TeleTraff",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://teletraff.com/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "teletraff",
+        "name": "TeleTraff",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://teletraff.com/en"
+      }
+    ]
+  },
+  {
+    "id": "tencentdb-agent-memory",
+    "name": "TencentDB Agent Memory",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+    "repositories": [
+      "TencentCloud/TencentDB-Agent-Memory"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tencentdb-agent-memory",
+        "name": "TencentDB Agent Memory",
+        "label": "agents",
+        "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory"
+      }
+    ]
+  },
+  {
+    "id": "the-email-game",
+    "name": "The Email Game",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://theemailgame.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "the-email-game",
+        "name": "The Email Game",
+        "label": "agents",
+        "url": "https://theemailgame.com/"
+      }
+    ]
+  },
+  {
+    "id": "tidio",
+    "name": "Tidio",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tidio.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "tidio",
+        "name": "Tidio",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://tidio.com/"
+      }
+    ]
+  },
+  {
+    "id": "tiledesk",
+    "name": "Tiledesk",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tiledesk.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tiledesk",
+        "name": "Tiledesk",
+        "label": "agents",
+        "url": "https://tiledesk.com/"
+      }
+    ]
+  },
+  {
+    "id": "timely",
+    "name": "Timely",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://timelyapp.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "timely",
+        "name": "Timely",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://timelyapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://todoist.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "todoist",
+        "name": "Todoist",
+        "label": "productivity",
+        "sub": "task-and-project-management",
+        "url": "https://todoist.com/"
+      }
+    ]
+  },
+  {
+    "id": "treescale",
+    "name": "TreeScale",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://treescale.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "treescale",
+        "name": "TreeScale",
+        "label": "agents",
+        "url": "https://treescale.com/"
+      }
+    ]
+  },
+  {
+    "id": "trevor-ai",
+    "name": "Trevor AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://trevor.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "trevor-ai",
+        "name": "Trevor AI",
+        "label": "productivity",
+        "sub": "time-management-and-scheduling",
+        "url": "https://trevor.app/"
+      }
+    ]
+  },
+  {
+    "id": "twig-sera",
+    "name": "Sera by Twig",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://twig.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "twig-sera",
+        "name": "Sera by Twig",
+        "label": "agents",
+        "url": "https://twig.so/"
+      }
+    ]
+  },
+  {
+    "id": "unstract",
+    "name": "Unstract",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://unstract.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "unstract",
+        "name": "Unstract",
+        "label": "agents",
+        "url": "https://unstract.com/"
+      }
+    ]
+  },
+  {
+    "id": "vaneform",
+    "name": "Vaneform",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://vaneform.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "vaneform",
+        "name": "Vaneform",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://vaneform.com/"
+      }
+    ]
+  },
+  {
+    "id": "vellum",
+    "name": "Vellum",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://vellum.ai/",
+    "repositories": [
+      "vellum-ai/vellum-assistant"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vellum",
+        "name": "Vellum",
+        "label": "agents",
+        "url": "https://vellum.ai/"
+      }
+    ]
+  },
+  {
+    "id": "veritone-automate-studio",
+    "name": "Veritone Automate Studio",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://veritone.com/applications/automate-studio",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "veritone-automate-studio",
+        "name": "Veritone Automate Studio",
+        "label": "agents",
+        "url": "https://veritone.com/applications/automate-studio"
+      }
+    ]
+  },
+  {
+    "id": "vigla",
+    "name": "Vigla",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kilbex.github.io/Vigla/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vigla",
+        "name": "Vigla",
+        "label": "agents",
+        "url": "https://kilbex.github.io/Vigla/"
+      }
+    ]
+  },
+  {
+    "id": "voiceflow",
+    "name": "Voiceflow",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.voiceflow.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "voiceflow",
+        "name": "Voiceflow",
+        "label": "no-code-low-code-ai",
+        "sub": "chatbot-builders",
+        "url": "https://www.voiceflow.com/"
+      }
+    ]
+  },
+  {
+    "id": "voltagent",
+    "name": "VoltAgent",
+    "type": "platform",
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://voltagent.dev/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "voltagent",
+        "name": "VoltAgent",
+        "label": "agents",
+        "url": "https://voltagent.dev/"
+      }
+    ]
+  },
+  {
+    "id": "webchatgpt",
+    "name": "WebChatGPT",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "webchatgpt",
+        "name": "WebChatGPT",
+        "label": "agents",
+        "url": "https://chromewebstore.google.com/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn"
+      }
+    ]
+  },
+  {
+    "id": "wordware",
+    "name": "Wordware",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://wordware.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "wordware",
+        "name": "Wordware",
+        "label": "agents",
+        "url": "https://wordware.ai/"
+      }
+    ]
+  },
+  {
+    "id": "x402vps",
+    "name": "X402vps",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://x402vps.com",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "x402vps",
+        "name": "X402vps",
+        "label": "agents",
+        "url": "https://x402vps.com"
+      }
+    ]
+  },
+  {
+    "id": "yafl",
+    "name": "YAFL",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://yafl.dev",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "yafl",
+        "name": "YAFL",
+        "label": "agents",
+        "url": "https://yafl.dev"
+      }
+    ]
+  },
+  {
+    "id": "yotpo",
+    "name": "Yotpo",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.yotpo.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "yotpo",
+        "name": "Yotpo",
+        "label": "business-and-marketing",
+        "sub": "e-commerce-and-retail",
+        "url": "https://www.yotpo.com/"
+      }
+    ]
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "type": "platform",
+    "category": "agents",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://zapier.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "zapier",
+        "name": "Zapier AI",
+        "label": "agents",
+        "vendor": "Zapier"
+      },
+      {
+        "source": "awesome",
+        "key": "zapier",
+        "name": "Zapier",
+        "label": "no-code-low-code-ai",
+        "sub": "ai-app-builders",
+        "url": "https://zapier.com/"
+      }
+    ]
+  },
+  {
+    "id": "zeroclaw",
+    "name": "ZeroClaw",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.zeroclawlabs.ai/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "zeroclaw",
+        "name": "ZeroClaw",
+        "label": "agents",
+        "url": "https://www.zeroclawlabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "zuvu-ai",
+    "name": "Zuvu AI",
+    "type": null,
+    "category": "agents",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/zuvu-ai-the-ultimate-ai-a/feeonheemodpkdckaljcjogdncpiiban",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "zuvu-ai",
+        "name": "Zuvu AI",
+        "label": "agents",
+        "url": "https://chromewebstore.google.com/detail/zuvu-ai-the-ultimate-ai-a/feeonheemodpkdckaljcjogdncpiiban"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "ai-crying-effect",
+    "name": "AI Crying Effect",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aicryingeffect.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ai-crying-effect",
+        "name": "AI Crying Effect",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://aicryingeffect.app/"
+      }
+    ]
+  },
+  {
+    "id": "aiproductads",
+    "name": "AIProductAds",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aiproductads.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aiproductads",
+        "name": "AIProductAds",
+        "label": "video",
+        "url": "https://aiproductads.app/"
+      }
+    ]
+  },
+  {
+    "id": "aisaver",
+    "name": "AISaver",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aisaver.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aisaver",
+        "name": "AISaver",
+        "label": "video",
+        "url": "https://aisaver.io/"
+      }
+    ]
+  },
+  {
+    "id": "alphadrama",
+    "name": "AlphaDrama",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.getalphadrama.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "alphadrama",
+        "name": "AlphaDrama",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.getalphadrama.com/"
+      }
+    ]
+  },
+  {
+    "id": "argil",
+    "name": "Argil",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.argil.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "argil",
+        "name": "Argil",
+        "label": "video",
+        "url": "https://www.argil.ai/"
+      }
+    ]
+  },
+  {
+    "id": "autodesk-flow-studio",
+    "name": "Autodesk Flow Studio",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.autodesk.com/products/flow-studio/overview",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "autodesk-flow-studio",
+        "name": "Autodesk Flow Studio",
+        "label": "video",
+        "url": "https://www.autodesk.com/products/flow-studio/overview"
+      }
+    ]
+  },
+  {
+    "id": "based-labs",
+    "name": "Based Labs",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://basedlabs.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "based-labs",
+        "name": "Based Labs",
+        "label": "video",
+        "url": "https://basedlabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "batchedits",
+    "name": "BatchEdits",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://batchedits.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "batchedits",
+        "name": "BatchEdits",
+        "label": "video",
+        "url": "https://batchedits.com"
+      }
+    ]
+  },
+  {
+    "id": "capcut-ai",
+    "name": "CapCut AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.capcut.com/tools",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "capcut-ai",
+        "name": "CapCut AI",
+        "label": "video",
+        "url": "https://www.capcut.com/tools"
+      }
+    ]
+  },
+  {
+    "id": "clipreap",
+    "name": "ClipReap",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://freeaiclipper.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "clipreap",
+        "name": "ClipReap",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://freeaiclipper.com/"
+      }
+    ]
+  },
+  {
+    "id": "clipwing",
+    "name": "Clipwing",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://clipwing.pro/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "clipwing",
+        "name": "Clipwing",
+        "label": "video",
+        "url": "https://clipwing.pro/"
+      }
+    ]
+  },
+  {
+    "id": "clout",
+    "name": "Clout",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.tryclout.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "clout",
+        "name": "Clout",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.tryclout.ai/"
+      }
+    ]
+  },
+  {
+    "id": "colossyan",
+    "name": "Colossyan",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://colossyan.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "colossyan",
+        "name": "Colossyan",
+        "label": "video",
+        "url": "https://colossyan.com/"
+      }
+    ]
+  },
+  {
+    "id": "cutora-ai",
+    "name": "Cutora AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://usecutora.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "cutora-ai",
+        "name": "Cutora AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://usecutora.com/"
+      }
+    ]
+  },
+  {
+    "id": "cv-cm-v",
+    "name": "cv.cm/v",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cv.cm/en/v/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "cv-cm-v",
+        "name": "cv.cm/v",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://cv.cm/en/v/"
+      }
+    ]
+  },
+  {
+    "id": "d-id",
+    "name": "D-ID",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://d-id.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "d-id",
+        "name": "D-ID",
+        "label": "video",
+        "url": "https://d-id.com/"
+      }
+    ]
+  },
+  {
+    "id": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "davinci-resolve",
+        "name": "DaVinci Resolve",
+        "label": "video",
+        "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "source": "awesome",
+        "key": "davinci-resolve",
+        "name": "DaVinci Resolve",
+        "label": "video-and-media",
+        "sub": "video-enhancement-and-effects",
+        "url": "https://www.blackmagicdesign.com/products/davinciresolve/"
+      }
+    ]
+  },
+  {
+    "id": "deep-live-cam",
+    "name": "Deep Live Cam",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://deeplivecam.net/",
+    "repositories": [
+      "hacksider/Deep-Live-Cam"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "deep-live-cam",
+        "name": "Deep Live Cam",
+        "label": "video",
+        "url": "https://deeplivecam.net/"
+      }
+    ]
+  },
+  {
+    "id": "domoai",
+    "name": "DomoAI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://domoai.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "domoai",
+        "name": "DomoAI",
+        "label": "video",
+        "url": "https://domoai.app/"
+      }
+    ]
+  },
+  {
+    "id": "effect-video",
+    "name": "Effect Video",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://effect.video/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "effect-video",
+        "name": "Effect Video",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://effect.video/"
+      }
+    ]
+  },
+  {
+    "id": "facefusion",
+    "name": "FaceFusion",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://facefusion.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "facefusion",
+        "name": "FaceFusion",
+        "label": "video",
+        "url": "https://facefusion.io/"
+      }
+    ]
+  },
+  {
+    "id": "fliki",
+    "name": "Fliki",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://fliki.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "fliki",
+        "name": "Fliki",
+        "label": "video",
+        "url": "https://fliki.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "fliki",
+        "name": "Fliki",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://fliki.ai/"
+      }
+    ]
+  },
+  {
+    "id": "frigate",
+    "name": "Frigate",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://frigate.video/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "frigate",
+        "name": "Frigate",
+        "label": "video",
+        "url": "https://frigate.video/"
+      }
+    ]
+  },
+  {
+    "id": "genmo",
+    "name": "Genmo",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.genmo.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "genmo",
+        "name": "Genmo",
+        "label": "video",
+        "url": "https://www.genmo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "google-flow",
+    "name": "Google Flow",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://labs.google/fx/tools/flow",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "google-flow",
+        "name": "Google Flow",
+        "label": "video",
+        "url": "https://labs.google/fx/tools/flow"
+      }
+    ]
+  },
+  {
+    "id": "hailuo",
+    "name": "Hailuo",
+    "type": null,
+    "category": "video",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://hailuoai.video/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "hailuo",
+        "name": "Hailuo",
+        "label": "video",
+        "vendor": "MiniMax"
+      },
+      {
+        "source": "bible",
+        "key": "hailuo-ai",
+        "name": "Hailuo AI",
+        "label": "video",
+        "url": "https://hailuoai.video/"
+      },
+      {
+        "source": "awesome",
+        "key": "minimax-hailuo",
+        "name": "MiniMax Hailuo",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://hailuo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "haiper-ai",
+    "name": "Haiper AI",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://haiper.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "haiper-ai",
+        "name": "Haiper AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://haiper.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hedra",
+    "name": "Hedra",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.hedra.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hedra",
+        "name": "Hedra",
+        "label": "video",
+        "url": "https://www.hedra.com/"
+      }
+    ]
+  },
+  {
+    "id": "heygen",
+    "name": "HeyGen",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.heygen.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "heygen",
+        "name": "HeyGen",
+        "label": "video",
+        "url": "https://www.heygen.com"
+      },
+      {
+        "source": "awesome",
+        "key": "heygen",
+        "name": "HeyGen",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.heygen.com/"
+      }
+    ]
+  },
+  {
+    "id": "higgsfield",
+    "name": "Higgsfield",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://higgsfield.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "higgsfield",
+        "name": "Higgsfield",
+        "label": "video",
+        "url": "https://higgsfield.ai/"
+      }
+    ]
+  },
+  {
+    "id": "honeyvid",
+    "name": "HoneyVid",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://honeyvid.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "honeyvid",
+        "name": "HoneyVid",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://honeyvid.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hour-one",
+    "name": "Hour One",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hourone.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hour-one",
+        "name": "Hour One",
+        "label": "video",
+        "url": "https://hourone.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hyperframes",
+    "name": "HyperFrames",
+    "type": "developer_tool",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hyperframes.heygen.com/",
+    "repositories": [
+      "heygen-com/hyperframes"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hyperframes",
+        "name": "HyperFrames",
+        "label": "video",
+        "url": "https://hyperframes.heygen.com/"
+      }
+    ]
+  },
+  {
+    "id": "hyperframes-studio",
+    "name": "HyperFrames Studio",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hyperframes.studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "hyperframes-studio",
+        "name": "HyperFrames Studio",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://hyperframes.studio/"
+      }
+    ]
+  },
+  {
+    "id": "ideoy",
+    "name": "Ideoy",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ideoy.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "ideoy",
+        "name": "Ideoy",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://ideoy.ai/"
+      }
+    ]
+  },
+  {
+    "id": "introvideo",
+    "name": "IntroVideo",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://introvideo.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "introvideo",
+        "name": "IntroVideo",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://introvideo.io/"
+      }
+    ]
+  },
+  {
+    "id": "invideo-ai",
+    "name": "InVideo AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://invideo.io/ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "invideo-ai",
+        "name": "InVideo AI",
+        "label": "video",
+        "url": "https://invideo.io/ai"
+      },
+      {
+        "source": "awesome",
+        "key": "invideo-ai",
+        "name": "InVideo AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://invideo.io/"
+      }
+    ]
+  },
+  {
+    "id": "kaiber",
+    "name": "Kaiber",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kaiber.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kaiber",
+        "name": "Kaiber",
+        "label": "video",
+        "url": "https://kaiber.ai/"
+      }
+    ]
+  },
+  {
+    "id": "karaoke-captions",
+    "name": "Karaoke Captions",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://karaokecaptions.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "karaoke-captions",
+        "name": "Karaoke Captions",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://karaokecaptions.com/"
+      }
+    ]
+  },
+  {
+    "id": "keyla-ai",
+    "name": "Keyla.AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://keyla.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "keyla-ai",
+        "name": "Keyla.AI",
+        "label": "video",
+        "url": "https://keyla.ai/"
+      }
+    ]
+  },
+  {
+    "id": "kling",
+    "name": "Kling",
+    "type": null,
+    "category": "video",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://klingai.com",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "kling",
+        "name": "Kling",
+        "label": "video",
+        "vendor": "Kuaishou"
+      },
+      {
+        "source": "bible",
+        "key": "kling",
+        "name": "Kling",
+        "label": "video",
+        "url": "https://klingai.com"
+      },
+      {
+        "source": "bible",
+        "key": "kling-ai",
+        "name": "Kling AI",
+        "label": "video",
+        "url": "https://app.klingai.com/global"
+      },
+      {
+        "source": "awesome",
+        "key": "kling-ai",
+        "name": "Kling AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://kling.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ltx-studio",
+    "name": "LTX Studio",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ltx.studio/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ltx-studio",
+        "name": "LTX Studio",
+        "label": "video",
+        "url": "https://ltx.studio/"
+      }
+    ]
+  },
+  {
+    "id": "luma",
+    "name": "Luma Dream Machine",
+    "type": null,
+    "category": "video",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://lumalabs.ai/dream-machine",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "luma",
+        "name": "Luma Dream Machine",
+        "label": "video",
+        "vendor": "Luma AI"
+      },
+      {
+        "source": "bible",
+        "key": "luma-dream-machine",
+        "name": "Luma Dream Machine",
+        "label": "video",
+        "url": "https://lumalabs.ai/dream-machine"
+      }
+    ]
+  },
+  {
+    "id": "lumen5",
+    "name": "Lumen5",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lumen5.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "lumen5",
+        "name": "Lumen5",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://lumen5.com/"
+      }
+    ]
+  },
+  {
+    "id": "magic-hour",
+    "name": "Magic Hour",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://magichour.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "magic-hour",
+        "name": "Magic Hour",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://magichour.ai/"
+      }
+    ]
+  },
+  {
+    "id": "maxvideoai",
+    "name": "MaxVideoAI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://maxvideoai.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "maxvideoai",
+        "name": "MaxVideoAI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://maxvideoai.com"
+      }
+    ]
+  },
+  {
+    "id": "melies",
+    "name": "Melies",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://melies.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "melies",
+        "name": "Melies",
+        "label": "video",
+        "url": "https://melies.co/"
+      }
+    ]
+  },
+  {
+    "id": "moneyprinterturbo",
+    "name": "MoneyPrinterTurbo",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "repositories": [
+      "harry0703/MoneyPrinterTurbo"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "moneyprinterturbo",
+        "name": "MoneyPrinterTurbo",
+        "label": "video",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+      }
+    ]
+  },
+  {
+    "id": "music-video-ai",
+    "name": "Music Video AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://musicvideoai.pro/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "music-video-ai",
+        "name": "Music Video AI",
+        "label": "video",
+        "url": "https://musicvideoai.pro/"
+      }
+    ]
+  },
+  {
+    "id": "openmontage",
+    "name": "OpenMontage",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.openmontage.video/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openmontage",
+        "name": "OpenMontage",
+        "label": "video",
+        "url": "https://www.openmontage.video/"
+      }
+    ]
+  },
+  {
+    "id": "opus-clip",
+    "name": "Opus Clip",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.opus.pro/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "opus-clip",
+        "name": "Opus Clip",
+        "label": "video",
+        "url": "https://www.opus.pro/"
+      }
+    ]
+  },
+  {
+    "id": "orkas-videostudio",
+    "name": "OrkasVideoStudio",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+    "repositories": [
+      "Orkas-AI/Orkas-VideoStudio"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "orkas-videostudio",
+        "name": "OrkasVideoStudio",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://github.com/Orkas-AI/Orkas-VideoStudio"
+      }
+    ]
+  },
+  {
+    "id": "pawmambo",
+    "name": "PawMambo",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pawmambo.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pawmambo",
+        "name": "PawMambo",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://pawmambo.com/"
+      }
+    ]
+  },
+  {
+    "id": "pictory",
+    "name": "Pictory",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pictory.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pictory",
+        "name": "Pictory",
+        "label": "video",
+        "url": "https://pictory.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "pictory",
+        "name": "Pictory",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://pictory.ai/"
+      }
+    ]
+  },
+  {
+    "id": "pika",
+    "name": "Pika",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pika.art",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pika",
+        "name": "Pika",
+        "label": "video",
+        "url": "https://pika.art"
+      },
+      {
+        "source": "awesome",
+        "key": "pika",
+        "name": "Pika",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://pika.art/"
+      }
+    ]
+  },
+  {
+    "id": "pixwit",
+    "name": "Pixwit",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pixwit.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pixwit",
+        "name": "Pixwit",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://pixwit.ai/"
+      }
+    ]
+  },
+  {
+    "id": "recast-studio",
+    "name": "Recast Studio",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://recast.studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "recast-studio",
+        "name": "Recast Studio",
+        "label": "video",
+        "url": "https://recast.studio/"
+      }
+    ]
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "type": null,
+    "category": "video",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://runwayml.com",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "runway",
+        "name": "Runway",
+        "label": "video",
+        "vendor": "Runway"
+      },
+      {
+        "source": "bible",
+        "key": "runway",
+        "name": "Runway",
+        "label": "video",
+        "url": "https://runwayml.com"
+      },
+      {
+        "source": "awesome",
+        "key": "runway",
+        "name": "Runway",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://runwayml.com/"
+      }
+    ]
+  },
+  {
+    "id": "seedance-now",
+    "name": "Seedance Now",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://seedancenow.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "seedance-now",
+        "name": "Seedance Now",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://seedancenow.com/"
+      }
+    ]
+  },
+  {
+    "id": "shortshort",
+    "name": "shortshort",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.shortshort.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "shortshort",
+        "name": "shortshort",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.shortshort.io/"
+      }
+    ]
+  },
+  {
+    "id": "shortvideogen",
+    "name": "ShortVideoGen",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://shortgen.video/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "shortvideogen",
+        "name": "ShortVideoGen",
+        "label": "video",
+        "url": "https://shortgen.video/"
+      }
+    ]
+  },
+  {
+    "id": "shotstack-workflows",
+    "name": "Shotstack Workflows",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://shotstack.io/product/workflows",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "shotstack-workflows",
+        "name": "Shotstack Workflows",
+        "label": "video",
+        "url": "https://shotstack.io/product/workflows"
+      }
+    ]
+  },
+  {
+    "id": "sisif",
+    "name": "SISIF",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sisif.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sisif",
+        "name": "SISIF",
+        "label": "video",
+        "url": "https://sisif.ai/"
+      }
+    ]
+  },
+  {
+    "id": "steve-ai",
+    "name": "Steve AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.steve.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "steve-ai",
+        "name": "Steve AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.steve.ai/"
+      }
+    ]
+  },
+  {
+    "id": "synthesia",
+    "name": "Synthesia",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.synthesia.io",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "synthesia",
+        "name": "Synthesia",
+        "label": "video",
+        "url": "https://www.synthesia.io"
+      },
+      {
+        "source": "awesome",
+        "key": "synthesia",
+        "name": "Synthesia",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.synthesia.io/"
+      }
+    ]
+  },
+  {
+    "id": "tavus",
+    "name": "Tavus",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.tavus.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "tavus",
+        "name": "Tavus",
+        "label": "video",
+        "url": "https://www.tavus.io/"
+      }
+    ]
+  },
+  {
+    "id": "topaz-video-ai",
+    "name": "Topaz Video AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.topazlabs.com/topaz-video-ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "topaz-video-ai",
+        "name": "Topaz Video AI",
+        "label": "video",
+        "url": "https://www.topazlabs.com/topaz-video-ai"
+      }
+    ]
+  },
+  {
+    "id": "unsora",
+    "name": "Unsora",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://tryunsora.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "unsora",
+        "name": "Unsora",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://tryunsora.com/"
+      }
+    ]
+  },
+  {
+    "id": "veevid-ai",
+    "name": "Veevid AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://veevid.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "veevid-ai",
+        "name": "Veevid AI",
+        "label": "video",
+        "url": "https://veevid.ai/"
+      }
+    ]
+  },
+  {
+    "id": "video-upscaler",
+    "name": "Video Upscaler",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://videoupscaler.video/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "video-upscaler",
+        "name": "Video Upscaler",
+        "label": "video",
+        "url": "https://videoupscaler.video/"
+      }
+    ]
+  },
+  {
+    "id": "videoany-ai",
+    "name": "VideoAny AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://videoany.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "videoany-ai",
+        "name": "VideoAny AI",
+        "label": "video",
+        "url": "https://videoany.ai/"
+      }
+    ]
+  },
+  {
+    "id": "videocaptioner",
+    "name": "VideoCaptioner",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.videocaptioner.cn/",
+    "flags": [
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "videocaptioner",
+        "name": "VideoCaptioner",
+        "label": "video",
+        "url": "https://www.videocaptioner.cn/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "videotext",
+    "name": "VideoText",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://videotext.io",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "videotext",
+        "name": "VideoText",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://videotext.io"
+      }
+    ]
+  },
+  {
+    "id": "vidmoat",
+    "name": "Vidmoat",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.vidmoat.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vidmoat",
+        "name": "Vidmoat",
+        "label": "video",
+        "url": "https://www.vidmoat.com/"
+      }
+    ]
+  },
+  {
+    "id": "vidney",
+    "name": "Vidney",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://vidney.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "vidney",
+        "name": "Vidney",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://vidney.ai/"
+      }
+    ]
+  },
+  {
+    "id": "vidu",
+    "name": "Vidu",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.vidu.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "vidu",
+        "name": "Vidu",
+        "label": "video",
+        "url": "https://www.vidu.com/"
+      }
+    ]
+  },
+  {
+    "id": "visemix",
+    "name": "Visemix",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lipsync.vip/",
+    "flags": [
+      "request_failed",
+      "review_page",
+      "unlisted"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "visemix",
+        "name": "Visemix",
+        "label": "video",
+        "url": "https://lipsync.vip/",
+        "indexable": false
+      }
+    ]
+  },
+  {
+    "id": "visla",
+    "name": "Visla",
+    "type": "platform",
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.visla.us/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "visla",
+        "name": "Visla",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://www.visla.us/"
+      }
+    ]
+  },
+  {
+    "id": "visual-maker-ai",
+    "name": "Visual Maker AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://visualmakerai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "visual-maker-ai",
+        "name": "Visual Maker AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://visualmakerai.com/"
+      }
+    ]
+  },
+  {
+    "id": "voxsail",
+    "name": "VoxSail",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://voxsail.com/en/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "voxsail",
+        "name": "VoxSail",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://voxsail.com/en/"
+      }
+    ]
+  },
+  {
+    "id": "wedding-ai",
+    "name": "Wedding AI",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://weddingai.studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "wedding-ai",
+        "name": "Wedding AI",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://weddingai.studio/"
+      }
+    ]
+  },
+  {
+    "id": "yumcut",
+    "name": "YumCut",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://yumcut.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "yumcut",
+        "name": "YumCut",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://yumcut.com/"
+      }
+    ]
+  },
+  {
+    "id": "zooop",
+    "name": "ZOOOP",
+    "type": null,
+    "category": "video",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://zooop.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "zooop",
+        "name": "ZOOOP",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://zooop.ai"
+      }
+    ]
+  }
+]

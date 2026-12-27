@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-27",
+  "base": {
+    "url": "https://github.com/orsonwood/ai-flows/tree/v0.0.0",
+    "sha256": "11ab8cde3aa79f6d291ea05d1e6860ed827f8ed5697f609e4bbfafa849f5bec5"
+  },
+  "bible": {
+    "url": "https://theaitoolbible.com/data",
+    "attribution": "The AI Tool Bible (theaitoolbible.com)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "pages": [
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=1",
+        "sha256": "a3e5377889e74da187313334fe108a2839130683ada7b96fcd84081409fdde61"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=2",
+        "sha256": "0a88d79346724eb56c4230fafae0a65fca8090d3d3b4db07e98db392dd63a67f"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=3",
+        "sha256": "855ffcf5fd41fe2b71a0f0796aa613c32c8586c4f63672cf66bc9e725fa8e08f"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=4",
+        "sha256": "f828a14cb5ca766077dc589f9682f63aeb81a74244bd7bd77015803e4b789b8c"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=5",
+        "sha256": "73e3af38e93f6b13708efd2d87898715a41db0ec8bc69b97f6c3b1b17e14c936"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=6",
+        "sha256": "18fc16b53a3f91843d6c88ce40ced6cfa14af12f2b97b618984e58104a50b3e2"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=7",
+        "sha256": "e8d0adc0fc2b31e4c99f0a8ff3d335385f5923d2b9d2566a9f799496311cdeeb"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=8",
+        "sha256": "5ce465724a7f6b5eadb2be95b18e8b420ce99255c9b43fdceed1d6615f3e4722"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=9",
+        "sha256": "a0dddf47cebbcf325f1b02484b37f762c5b2c8c9f46d270b8b2f2b7028a6c938"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=10",
+        "sha256": "b28e7b4f594ccbbdbf7c618f522788088594921b96c074d0441e76d198e430e2"
+      },
+      {
+        "url": "https://theaitoolbible.com/api/v1/tools?per_page=100&page=11",
+        "sha256": "ab8f519738335f9cbe8399154c290c03eda284193fc343b86371c97e805abda3"
+      }
+    ]
+  },
+  "awesome": {
+    "url": "https://github.com/aliammari1/awesome-ai-tools",
+    "license": "CC0-1.0",
+    "updatedAt": "2026-12-13",
+    "download": "https://docs.aliammari.dev/api/tools.json",
+    "sha256": "86926ce6cdade058734379232e1d717a0f2d9453c7993346003f5c54f44e0c52"
+  },
+  "models": {
+    "url": "https://github.com/anomalyco/models.dev",
+    "download": "https://models.dev/api.json",
+    "license": "MIT",
+    "sha256": "1efb9c4dbb890f86148393938c857ed96e1258214d7662626a77314ffb92315c"
+  }
+}

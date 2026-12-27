@@ -1,0 +1,6829 @@
+{
+  "checkedAt": "2026-12-27",
+  "results": {
+    "http://docs.llmvtuber.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "http://www.bge-model.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://1h-money-store.vercel.app/grader": {
+      "http": 200,
+      "flags": []
+    },
+    "https://9router.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://a2a-protocol.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://adk.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://adzooma.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://affogato.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agent-memory.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agenta.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agentdock.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agentgpt.reworkd.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agentic.so/publishing": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agenticseek.tech/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://agentmail.to/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agentmux.saxcave.cc/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agentset.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agentskills.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://agpt.co": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai-flow.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai-image-cleaner.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai-meter.app": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai-sdk.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai-world-bakeoff.pages.dev/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://ai.google.dev/gemma": {
+      "http": 200,
+      "finalHost": "deepmind.google",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://ai.google/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai.google/principles/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ai.meta.com/llama/": {
+      "http": 403,
+      "finalHost": "dev.meta.ai",
+      "flags": [
+        "request_failed",
+        "host_changed"
+      ]
+    },
+    "https://ai2sql.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aicaller.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aicamp.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aichat4search.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aicryingeffect.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aidbase.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aider.chat": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aider.chat/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aidungeon.io/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://aiebookpro.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aikidstory.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ailearnhub.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ailin.one": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aimangatranslator.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aimlapi.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ainterview.space/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aipdf.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aiphotoforge.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aipoemgenerator.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aiproductads.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aircad.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://airweave.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aisaver.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aisongmaker.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aispect.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aistudio.google.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aitextcleaner.pro/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aitoolindex.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aitrustlist.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aiva.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aivideo.hunyuan.tencent.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aiwatermarkremover.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aiweddingtoast.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aliasrobotics.github.io/cai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://alibaba.github.io/page-agent": {
+      "http": 200,
+      "flags": []
+    },
+    "https://amie.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ampcode.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://anakin.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://anki-decks.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://anthropic.com/claude": {
+      "http": 200,
+      "finalHost": "claude.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://anthropic.com/claude-code": {
+      "http": 200,
+      "finalHost": "claude.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://antigravity.google": {
+      "http": 200,
+      "flags": []
+    },
+    "https://anythingllm.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://anyword.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://api.market/mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://apiclaw.biz": {
+      "http": 200,
+      "flags": []
+    },
+    "https://app.elispeak.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://app.klingai.com/global": {
+      "http": 200,
+      "finalHost": "kling.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://applore.app/ai-app-icon-generator": {
+      "http": 200,
+      "flags": []
+    },
+    "https://arc.net/search": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://architecturehelper.com/": {
+      "http": 500,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://archon.diy/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://arcmira.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://arena.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://arize.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://artbreeder.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://artificialanalysis.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://arxiv.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://asana.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://astrbot.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://asyntai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://athina.ai/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://atlas.nomic.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://atoms.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://atschecker.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://atua.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://audify-ai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://audiocraft.metademolab.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://audiocutter.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://augmentcode.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://automater.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://automl.github.io/auto-sklearn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://averroes.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://aws.amazon.com/ai/generative-ai/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/bedrock": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/codeguru/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/codewhisperer/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/comprehend/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/q": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/q/developer/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/rekognition/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/sagemaker": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://aws.amazon.com/sagemaker/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://axtary.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://azure.microsoft.com/en-us/products/ai-services/text-to-speech": {
+      "http": 200,
+      "flags": []
+    },
+    "https://base44.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://basedlabs.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://batchedits.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://beam.cloud/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://beatoven.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://bentoml.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://beta.character.ai/": {
+      "http": 403,
+      "finalHost": "character.ai",
+      "flags": [
+        "request_failed",
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://bettersheets.co/google-sheets-formula-generator": {
+      "http": 200,
+      "flags": []
+    },
+    "https://bisheng.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://blackforestlabs.ai": {
+      "http": 200,
+      "finalHost": "bfl.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://blackforestlabs.ai/": {
+      "http": 200,
+      "finalHost": "bfl.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://blackheadshots.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://blurbackground.vip/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://bolt.new/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://boomy.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://boost.pictures/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://botpress.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://brainly.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://brandmark.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://brewpage.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://browser-use.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://bubble.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cald.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://callstack.ai/pr-reviewer": {
+      "http": 530,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://camel-ai.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://capacity.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://career-ops.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://careerboom.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://casdoor.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://caveman.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chai.ml/": {
+      "http": 200,
+      "finalHost": "www.chai-research.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://character.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://chassisml.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chat.deepseek.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://chat.mistral.ai/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://chat.qwen.ai/": {
+      "http": 405,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://chat.z.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chat2db.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatbar.top/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatbase.co/": {
+      "http": 200,
+      "finalHost": "www.chatbase.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://chatbot.ai-sdk.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatfuel.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatglm.cn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatgpt.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatgpt.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatgpt.com/gpts/editor": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatlab.fun/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://chatpdf.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chatwithcloud.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cherryai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/chatgpt-for-chrome-youtub/cdjifpfganmhoojfclednjdnnpooaojb": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/superpower-chatgpt/amhmeenmapldpjdedekalnfifgnpfnkc": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/tubesum/hkhihfjmjgledkdhmlohldmpnolcoabm": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/writingmateai-1-chatgpt-a/iihamopomflffiecicbgelncanmfionp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/youtube-summary-with-chatgpt/nmmicjeknamkfloonkhhcjmomieiodli": {
+      "http": 200,
+      "flags": []
+    },
+    "https://chromewebstore.google.com/detail/zuvu-ai-the-ultimate-ai-a/feeonheemodpkdckaljcjogdncpiiban": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cindy.app": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cinnamon.github.io/kotaemon": {
+      "http": 200,
+      "flags": []
+    },
+    "https://citeme.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://citepod.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://civitai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://claude.ai": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://cleanpasteai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clear.ml/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clevagent.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clickhouse.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clickup.com/": {
+      "http": null,
+      "curlError": 47,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://cline.bot/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clipdrop.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clipwing.pro/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://clockify.me": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cloud.google.com/automl/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cloud.google.com/dialogflow": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cloud.google.com/gemini/docs/codeassist": {
+      "http": 200,
+      "finalHost": "docs.cloud.google.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://cloud.google.com/natural-language/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cloud.google.com/vertex-ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cloud.google.com/vision/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cluely.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cmem.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cobaltcode.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cocoindex.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://coda.io/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://code.claude.com/docs/en/agent-sdk/overview": {
+      "http": 200,
+      "flags": []
+    },
+    "https://code.visualstudio.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://codeflash.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://codeium.com": {
+      "http": 200,
+      "finalHost": "devin.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://codeium.com/": {
+      "http": 200,
+      "finalHost": "devin.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://coderabbit.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://codetoflow.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://codewhale.net/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://codexbar.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cognition.ai/": {
+      "http": 200,
+      "finalHost": "cognition.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://cogram.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cohere.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://colab.research.google.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://colossyan.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://comet.com/site/products/opik": {
+      "http": 200,
+      "flags": []
+    },
+    "https://comet.perplexity.ai/": {
+      "http": 403,
+      "finalHost": "www.perplexity.ai",
+      "flags": [
+        "request_failed",
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://competiflow.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://compose.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://composio.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://computefirst.net/docs": {
+      "http": 200,
+      "flags": []
+    },
+    "https://consensus.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://context7.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://contextdata.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://continue.dev": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://continue.dev/": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://convai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cookbookai.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://copilot.microsoft.com": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://copilot.us/apps/chat-with-pdf": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://copysmith.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://core.quivr.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://corebasehq.com": {
+      "http": 404,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://count.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cowagent.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://craiyon.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://createimg.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://creator.nightcafe.studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://creatorskills.co": {
+      "http": 200,
+      "flags": []
+    },
+    "https://crewai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cua.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cube.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cursor.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cursor.sh/": {
+      "http": 200,
+      "finalHost": "cursor.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://custompod.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://cv.cm/en/v/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://d-id.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dagshub.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dante-ai.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://databricks.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://datacircle.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dataiku.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dataline.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://datarobot.com/": {
+      "http": 503,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://daytona.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://decagon.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepgram.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deeplake.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deeplivecam.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepmind.google/gemini/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepmind.google/models/gemini-image": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepmind.google/technologies/imagen/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepmind.google/technologies/veo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepmind.google/technologies/veo/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepnote.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deepseek.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deerflow.tech/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://deno.com/deploy": {
+      "http": 200,
+      "flags": []
+    },
+    "https://descriptra.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://designer.microsoft.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://developer.apple.com/documentation/coreml": {
+      "http": 200,
+      "flags": []
+    },
+    "https://devin.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://devin.ai/desktop": {
+      "http": 200,
+      "flags": []
+    },
+    "https://diallink.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://diffui.ai": {
+      "http": 200,
+      "finalHost": "linen.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://dify.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://digibouquetai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://diktator.uz/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://disconfirmai.com/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://docling-project.github.io/docling": {
+      "http": 200,
+      "flags": []
+    },
+    "https://docs.chainlit.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://docs.claude.com/en/api/agent-sdk/overview": {
+      "http": 200,
+      "finalHost": "code.claude.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://docs.crakseo.com/mcp-servers/search-console": {
+      "http": 200,
+      "flags": []
+    },
+    "https://docs.edisonscientific.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://docs.geniusrise.ai/": {
+      "http": null,
+      "curlError": 60,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://docs.ray.io/en/latest/tune.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://docs.tabnine.com/main": {
+      "http": 200,
+      "flags": []
+    },
+    "https://domino.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://domoai.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dreamstudio.ai/": {
+      "http": 200,
+      "finalHost": "brandstudio.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://dropslop.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://durofy.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dust.tt/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://dvc.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://e2b.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://earlylore.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://easychat-ai.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://easymusic.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://easytolearn.io/": {
+      "http": 200,
+      "finalHost": "langmagic.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://ecc.tools/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ecrettmusic.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://edgeimpulse.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://editableimage.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://editgpt.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://edwardxlai.github.io/easyread/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://effect.video/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ekhos.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://elephas.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://elevenlabs.io": {
+      "http": 200,
+      "finalHost": "geo-restriction.elevenlabs.io",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://elevenlabs.io/": {
+      "http": 200,
+      "finalHost": "geo-restriction.elevenlabs.io",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://elevenlabs.io/conversational-ai": {
+      "http": 200,
+      "finalHost": "geo-restriction.elevenlabs.io",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://elicit.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://elicit.org/": {
+      "http": 200,
+      "finalHost": "elicit.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://elizaos.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://emailtriager.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://emergentmind.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://enhance.dating/en/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://enhanciar.in/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://epistasislab.github.io/tpot/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://epsilla.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://estuary.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://evermind.ai/everos": {
+      "http": 200,
+      "flags": []
+    },
+    "https://evomap.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://exa.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://explainpaper.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://expo.dev/eas": {
+      "http": 200,
+      "flags": []
+    },
+    "https://extrabrain.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://facefusion.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fal.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://falconllm.tii.ae/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://falcoscan.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fathom.video/": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://feast.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://federicots.github.io/quantprobe/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fedml.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fellou.ai/": {
+      "http": 200,
+      "finalHost": "eazo.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://fiddler.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://figurelabs.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://finchat.io/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://firecrawl.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fireflies.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://firefly.adobe.com/": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://fireworks.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://firmos.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fish.audio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fliki.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://flowgpt.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://flowiseai.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://flutterflow.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://flyte.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://folo.is/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://foomchat.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://forefront.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://freeaiclipper.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://freemusiccreator.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://frigate.video/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://funcove.dev/watchhighlights/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://fynk.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gair-nlp.github.io/OlympicArena": {
+      "http": 200,
+      "flags": []
+    },
+    "https://galichat.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://gamma.app/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://gemini.google.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gemini.google.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://geminicli.com/": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://genei.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://generated.photos/human-generator": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gensbot.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://genspark.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://geoimagetagger.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://getcalmo.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://getizlo.com/": {
+      "http": 503,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://getleon.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://getmaxim.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://getmocha.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://getnudgeai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://getrupert.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://getwren.ai/oss": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ggtranslator.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gistai.tech/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/0x4m4/hexstrike-ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/0xPlaygrounds/rig": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/adhikasp/mcp-reddit": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ahujasid/blender-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ai-shifu/ChatALL": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/AlexsJones/llmfit": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/alibaba/MNN": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/All-Hands-AI/OpenHands": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/anaisbetts/mcp-youtube": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/AntonOsika/gpt-engineer": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ATH-MaaS/ComfyUI-Copilot": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/AUTOMATIC1111/stable-diffusion-webui": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/awslabs/mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Azure/azure-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/babysor/MockingBird": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/bentoml/BentoML": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/browser-use/browser-use": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/browser-use/web-ui": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/business-science/ai-data-science-team": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/camenduru/stable-diffusion-webui-colab": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/charmbracelet/crush": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/chatchat-space/Langchain-Chatchat": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/chroma-core/chroma-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/cloudflare/mcp-server-cloudflare": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/comfyanonymous/ComfyUI": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ConardLi/garden-skills": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/coze-dev/coze-studio": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/crystaldba/postgres-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/danielmiessler/fabric": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/danielmiessler/LifeOS": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/deepseek-ai/Janus": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/domdomegg/airtable-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Ducksss/codex-profiles": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/dzhng/deep-research": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/erithwik/mcp-hn": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/exa-labs/exa-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/facebookresearch/detectron2": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/features/copilot": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/FlowiseAI/Flowise": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Flux159/mcp-server-kubernetes": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/frankbria/ralph-claude-code": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/future-agi/future-agi": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/GeeeekExplorer/nano-vllm": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/getsentry/sentry-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/github/github-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/GLips/Figma-Context-MCP": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/grafana/mcp-grafana": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/GreyDGL/PentestGPT": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/harry0703/MoneyPrinterTurbo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/huggingface/smolagents": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ItzCrazyKns/Vane": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/jan-bogaerts/md2": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/jerhadf/linear-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/jlowin/fastmcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/jo-inc/camofox-browser": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/kagisearch/kagimcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/lastmile-ai/mcp-agent": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Leonard-IT/fix-this-page": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/logspace-ai/langflow": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/lsdefine/GenericAgent": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/lucidrains": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/lyogavin/airllm": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/makenotion/notion-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/makorise/codex-local-hub": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/marcotcr/lime": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/mckaywrigley/chatbot-ui": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/mendableai/firecrawl-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/microsoft/autogen": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/microsoft/playwright-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/python-sdk": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/redis": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/everything": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/git": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/memory": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/time": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelcontextprotocol/typescript-sdk": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/modelscope/agentscope": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/molly554/whiteboard-ai-tutor": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Narcooo/inkos": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/nari-labs/dia": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/nickclyde/duckduckgo-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/NirDiamant/GenAI_Agents": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/OakcoderX/solopup-memory": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/obra/superpowers": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/op7418/guizang-ppt-skill": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/openai/evals": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/openai/swarm": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/orime-org/breatic": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Orkas-AI/Orkas-VideoStudio": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Panniantong/Agent-Reach": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ppl-ai/modelcontextprotocol": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Pythagora-io/gpt-pilot": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/qdrant/mcp-server-qdrant": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Quinnod345/ponder": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/rlaope/oh-my-hermes": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/run-llama/rags": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/salesforce/CodeT5": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/SciPhi-AI/R2R": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Shiaoming123/readme-skills": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/Significant-Gravitas/AutoGPT": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/sigoden/aichat": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/sirmews/apple-notes-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/slundberg/shap": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/spikonado/sprocket": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/StevenStavrakis/obsidian-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/stripe/agent-toolkit": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/svc-develop-team/so-vits-svc": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/TencentCloud/TencentDB-Agent-Memory": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/tevonsb/homeassistant-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/TheR1D/shell_gpt": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/THUDM/GLM-4": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/timescale/pgai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/ultralytics/ultralytics": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/varunneal/spotify-mcp": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/volcengine/MineContext": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/vostride/agent-qa": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/xbtlin/ai-berkshire": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/yylo-dev/yylo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.com/zai-org/CogVideo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://github.github.io/spec-kit": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gitingest.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gitroast-kappa.vercel.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://go-micro.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gocodeo.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://gomodel.enterpilot.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gomoonbeam.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://google.github.io/adk-docs/": {
+      "http": 200,
+      "finalHost": "adk.dev",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://goose-docs.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gorilla.cs.berkeley.edu/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gorilla.cs.berkeley.edu/leaderboard.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gotohuman.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gpthelp.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gptlocalhost.com/demo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gptr.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://gradgpt.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://grafana.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://grain.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://graphifylabs.ai/": {
+      "http": 200,
+      "finalHost": "graphify.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://greatexpectations.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://grok.x.ai/": {
+      "http": 403,
+      "finalHost": "x.ai",
+      "flags": [
+        "request_failed",
+        "host_changed"
+      ]
+    },
+    "https://groq.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://guild.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://h2o.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://h2o.ai/platform/h2o-automl": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hailuo.ai/": {
+      "http": 200,
+      "finalHost": "agent.minimax.cn",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://hailuoai.video/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://haiper.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://harmonai.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://harvey.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://haystack.deepset.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://headroomlabs-ai.github.io/headroom": {
+      "http": 200,
+      "flags": []
+    },
+    "https://helix-db.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hellohistory.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://help.cleanlab.ai/tlm": {
+      "http": 200,
+      "flags": []
+    },
+    "https://help.getzep.com/graphiti": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hemingwayapp.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://hermes-agent.nousresearch.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://hermesone.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hex.tech/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://hexabot.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://heyrosie.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://higgsfield.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://honeyvid.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://horch.app": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hourone.ai/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://huggingface.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://huggingface.co/autotrain": {
+      "http": 200,
+      "flags": []
+    },
+    "https://huggingface.co/transformers/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hugohe3.github.io/ppt-master": {
+      "http": 200,
+      "flags": []
+    },
+    "https://humanloop.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://humata.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://huntr.co/product/ai-resume-builder": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hydra.uvansa.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hyper3d.ai/rodin": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hyperbrowser.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hypercritica.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hyperframes.heygen.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hyperframes.studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hyperwriteai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://hypotenuse.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://icoloring.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ideamade.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ideogram.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ideogram.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ideoy.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ieltswritingpractice.app/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://iguazio.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://iii.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://imagedescriber.dev/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://imagera.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://infi-coder.github.io/infibench": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ingenimax.ai/": {
+      "http": null,
+      "curlError": 60,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://inlinehelp.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://innercanvas.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://inspect.aisi.org.uk/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://intellibar.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://interview.talently.ai/": {
+      "http": 200,
+      "finalHost": "talently.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://interviews.chat/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://interviewsolver.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://introvideo.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://invideo.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://invideo.io/ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://isgenai.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://ispeech.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jaeseok614.github.io/llm-gpu-checker-ko/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jan.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jangtrinh.github.io/design-os-studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jeecg.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jenni.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jetwriter.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jina.ai/serve": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://jobmirror.app": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jupyter.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://jykoh.com/vwa": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kagi.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kaiber.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kairntech.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://karaokecaptions.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://katonic.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kazimir.ai/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://keenable.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://keploy.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://keyla.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://khoj.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kilbex.github.io/Vigla/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kiln.tech/": {
+      "http": 200,
+      "finalHost": "kiln.app",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://kilocode.ai/": {
+      "http": 200,
+      "finalHost": "kilo.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://kimi.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kissable.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kling.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://klingai.com": {
+      "http": 200,
+      "finalHost": "kling.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://knime.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://koala.sh/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://komo.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://konghq.com/products/kong-ai-gateway": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kosmik.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://krea.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://krisp.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kritt.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kubeflow.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kunavo.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kuse.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://kyutai.org": {
+      "http": 200,
+      "flags": []
+    },
+    "https://labs.google/fx/tools/flow": {
+      "http": 200,
+      "finalHost": "flow.google.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://labs.google/jules": {
+      "http": 200,
+      "finalHost": "jules.google",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://lake8.dev/lagotto-meter/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lambdalabs.com/": {
+      "http": 200,
+      "finalHost": "lambda.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://lancedb.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://landing.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://langbot.app/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://langchain-ai.github.io/langgraph/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://langchain.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://langfa.st/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://langfuse.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://languagemodelbuilder.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://langwatch.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://latitude.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://launchautomation.ai/redesign": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lavender.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lazysiren.com/landing": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ldbd.app": {
+      "http": 402,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://lead-scorer.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://learn.microsoft.com/en-us/semantic-kernel": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lensa.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://leonardo.ai": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://leonardo.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://lex.page/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lexica.art/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://libreaihub.vercel.app": {
+      "http": 200,
+      "finalHost": "libreaihub.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://librechat.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lightning.ai/pytorch-lightning": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://limitless.ai/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://lindy.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lindy.ai/build": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lipsync.vip/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://livebench.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://llama.meta.com/llama3": {
+      "http": 403,
+      "finalHost": "dev.meta.ai",
+      "flags": [
+        "request_failed",
+        "host_changed"
+      ]
+    },
+    "https://llamafactory.readthedocs.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://llm-stats.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://llm.datasette.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://llmeval.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://llmgateway.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://llmware-ai.github.io/llmware/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lmql.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lmstudio.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lobehub.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lobsterai.youdao.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://localai.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://localdive.info/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://logicballs.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lognorm.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://looka.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://lookerstudio.google.com/": {
+      "http": 200,
+      "finalHost": "datastudio.google.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://looksmax.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://loudly.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lovable.ai/": {
+      "http": 403,
+      "finalHost": "lovable.dev",
+      "flags": [
+        "request_failed",
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://lovable.dev/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://lovo.ai/": {
+      "http": 402,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://ltx.studio/": {
+      "http": 200,
+      "finalHost": "ltx.io",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://ludo.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ludwig.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lumalabs.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lumalabs.ai/dream-machine": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lumen5.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://luthor.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://lynxkite.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://macgpt.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://maestro.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://magic.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://magichour.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://magicpatterns.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://magicpotion.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://magicstudio.com/magiceraser": {
+      "http": 200,
+      "flags": []
+    },
+    "https://magnific.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://mahout.apache.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://makeimg.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://manifest.build/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://manus.im": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://manus.im/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://manychat.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://marblism.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://marketingplatform.google.com/about/analytics/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://marketmuse.com/": {
+      "http": 200,
+      "finalHost": "www.siteimprove.com",
+      "flags": [
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://marketplace.visualstudio.com/items?itemName=Vestige.vestige-vscode-extension": {
+      "http": 200,
+      "flags": []
+    },
+    "https://martllm.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mastra.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://matheval.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mathgptpro.com/": {
+      "http": 200,
+      "finalHost": "www.mathos.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://maxkb.cn/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://maxvideoai.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mcp-toolbox.dev/documentation/introduction": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mediapipe.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://meetcosmos.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://meetily.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://meetini.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://meetjamie.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://melies.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mem.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mem0.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://memorilabs.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://memos.openmem.net/": {
+      "http": 200,
+      "finalHost": "memos.memtensor.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://mempalaceofficial.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://meta.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://metabase.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://microsoft.github.io/agent-lightning/stable/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://microsoft.github.io/autogen/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mindpal.space/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mindshub.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mindstudio.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mini-swe-agent.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://minimax.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mintlify.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://minusx.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://miro.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://mistral.ai/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://mistral.ai/en/models": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://mixeval.github.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mkornreich.me/projects/sokoban/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mlflow.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mmagic.readthedocs.io/en/latest": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mockup.photos/": {
+      "http": 200,
+      "finalHost": "canvy.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://modal.com": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://modal.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://mode.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://modelcontextprotocol.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://modelrush.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://modelvram.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://modyfi.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://modzy.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://moltbook.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://monday.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://moonshot.cn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://morgen.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://morpher.com/ai": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://msty.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mubert.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://multi-upload-tool.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://murf.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://murf.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://musicaura.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://musicvideoai.pro/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mutinyhq.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mxnet.apache.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://mynexusai.com/": {
+      "http": 402,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://n8n.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://nanonets.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://napkin.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://nekton.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://netron.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://neu.ro/": {
+      "http": 503,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://neverapply.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://neverbell.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://newly.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://nexent.tech/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://next-ai-drawio.jiang.jp/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://nightcafe.studio/": {
+      "http": 200,
+      "finalHost": "creator.nightcafe.studio",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://notebooker.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://notebooklm.google.com/": {
+      "http": 200,
+      "finalHost": "notebook.google",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://notebooklm.google/": {
+      "http": 200,
+      "finalHost": "notebook.google",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://notegen.top/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://novelai.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://nujan.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://nurgo-software.com/products/brainsoup": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://objekto.io/en": {
+      "http": 429,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://observablehq.com/": {
+      "http": 429,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://octomind.run": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ollama.ai/": {
+      "http": 200,
+      "finalHost": "ollama.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://ollama.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://omentir.com": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://omlx.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://omo.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://omp.sh/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://onemira.com/products/c1": {
+      "http": 200,
+      "flags": []
+    },
+    "https://onewayinterview.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://onlook.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://onnx.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://onyx.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://open-design.ai/html-anything": {
+      "http": 200,
+      "flags": []
+    },
+    "https://open-metadata.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://open-sandbox.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openai.com/dall-e-3": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openai.com/index/introducing-deep-research/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openai.com/research/whisper": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openai.com/sora": {
+      "http": 200,
+      "finalHost": "help.openai.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://openai.github.io/openai-agents-python/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openart.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openbb.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openclaude.gitlawb.com/": {
+      "http": 200,
+      "finalHost": "openclaude.twigpine.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://openclaw.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://opencli.info/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://opencode.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://opencv.org/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://opendataloader.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://opennlp.apache.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openpipe.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openrouter.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://openspec.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openspg.yuque.com/ndx6g9/ps5q6b/vfoi61ks3mqwygvy": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openui.fly.dev/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://openwebui.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://openwork.bot/": {
+      "http": 402,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://opsily.com/hosting/habibi": {
+      "http": 200,
+      "flags": []
+    },
+    "https://optuna.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://oraios.github.io/serena": {
+      "http": 200,
+      "flags": []
+    },
+    "https://orbi.build/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ordinarymantrying.com/tools/ai-invest-os.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://otter.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://otterfill.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://outcrawl.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ozbrain.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://paddlenlp.readthedocs.io/zh/latest/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pageindex.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pagerly.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pair-code.github.io/what-if-tool/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://palettebrain.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pandas-ai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://paperswithcode.com/": {
+      "http": 200,
+      "finalHost": "huggingface.co",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://parea.ai/": {
+      "http": 402,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://parsimony.lasu.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pathway.com/developers/templates": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pawmambo.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pen.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://penpot.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://personal.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://persuva.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pgmagic.app/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://phidata.com/": {
+      "http": 200,
+      "finalHost": "www.agno.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://phind.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://phoenix.arize.com/": {
+      "http": 200,
+      "finalHost": "arize.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://photoai.com/ai-avatars": {
+      "http": 200,
+      "flags": []
+    },
+    "https://photoguruai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://photomath.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://photoroom.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://phygital.plus/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pictory.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pieces.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pika.art": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pika.art/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pinpoint.maferland.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pipp.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pixelgust.com/blog/weather-mcp-server": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pixwit.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pjreddie.com/darknet/yolo/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://plainer.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://planoai.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://platform.openai.com/docs/guides/fine-tuning": {
+      "http": 200,
+      "finalHost": "developers.openai.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://platform.openai.com/playground": {
+      "http": 200,
+      "flags": []
+    },
+    "https://play.ht/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://playground.com/": {
+      "http": 200,
+      "finalHost": "playgroundai.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://playwright.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://plotly.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://podify.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://poe.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://ponytail.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://poolside.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://popugc.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://portkey.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://portkey.ai/features/ai-gateway": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://portraify.app": {
+      "http": 200,
+      "flags": []
+    },
+    "https://postgresml.org/": {
+      "http": null,
+      "curlError": 47,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://posthog.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://postwise.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://potpie.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://powerbi.microsoft.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://powerdrill.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://powerplatform.microsoft.com/": {
+      "http": 200,
+      "finalHost": "www.microsoft.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://predictionguard.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://presenton.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://presspulse.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pricepertoken.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://prisma-ai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://prompt.16x.engineer/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://promptbase.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://prompteams.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://promptfoo.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://promptfoundry.ai/": {
+      "http": 404,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://prompthero.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://prompthub.us/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://promptperfect.jina.ai/prompts": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://proremover.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://prowritingaid.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://publish7.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pulsecorp.co": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pulsepost.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://puzzlet.ai/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://pycaret.org/": {
+      "http": null,
+      "curlError": 60,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://pydantic.dev/docs/ai/overview/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pydantic.dev/pydantic-ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pygpt.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pypi.org/project/langextract": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pypi.org/project/turbovec/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pyramid-flow.github.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://pyspur.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://quebec.yarn.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://quickcreator.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://quillbot.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://quix.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://quizlet.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://qurate.appcradle.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://qwenlm.github.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://radimrehurek.com/gensim/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ragflow.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://railway.app/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://rank.opencompass.org.cn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rankedaitool.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rapids.ai/index.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rapidtextai.com/": {
+      "http": 200,
+      "finalHost": "app.rapidtextai.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://rasa.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rayyan.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://read.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://reasonix.io/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://rebillion.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://recast.studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://reclaim.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://recommenders-team.github.io/recommenders/intro.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://recraft.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://reducto.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://refinder.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://reflect.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://registry.modelcontextprotocol.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://relevanceai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rember.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://remusic.ai/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://replicate.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://replicate.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://replika.ai/": {
+      "http": 200,
+      "finalHost": "replika.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://replit.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://replit.com/agent": {
+      "http": 200,
+      "flags": []
+    },
+    "https://replit.com/site/ghostwriter": {
+      "http": 200,
+      "flags": []
+    },
+    "https://repomix.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://republiclabs.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://respawnstack.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://respeecher.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://resumedive.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://resumeworded.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://reve.ai/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://reve.com/": {
+      "http": 200,
+      "finalHost": "app.reve.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://revenuescout.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rewordsai.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://richervisions.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://riffo.ai/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://rivestack.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rivet.ironcladapp.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://roboflow.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://roomlab.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://roommakerai.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rowspeak.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://runcell.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://rundiffusion.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://runwayml.com": {
+      "http": 200,
+      "finalHost": "runway.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://runwayml.com/": {
+      "http": 200,
+      "finalHost": "runway.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://rytr.me/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sa-san10.github.io/nyamuru-manga-name-studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://salesagent.chat/": {
+      "http": 200,
+      "finalHost": "www.salescall.one",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://same.new/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sas.com/en_us/software/viya.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sauna.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scalattice.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scale.com/genai-platform": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scale.com/leaderboard": {
+      "http": 403,
+      "finalHost": "labs.scale.com",
+      "flags": [
+        "request_failed",
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://scanread.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scenario.com/": {
+      "http": 429,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://scholar.google.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scientificfigure.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scispace.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://scite.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://scrapegraphai.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://scrapling.readthedocs.io/en/latest": {
+      "http": 200,
+      "flags": []
+    },
+    "https://screenpipe.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://screensnap.ai/": {
+      "http": null,
+      "curlError": 60,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://scribbl.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://scry.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://seamless.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://search.brave.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://searchspring.com/": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://securityresearch.google/magika/introduction/overview": {
+      "http": 200,
+      "flags": []
+    },
+    "https://seed.bytedance.com/en/seedance2_0": {
+      "http": 200,
+      "flags": []
+    },
+    "https://seedancenow.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://seedaud.io/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://seede.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://seedream5-5.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://seldon.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sematic.dev/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://setoku.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sglang.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sharper-ai.co": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://shortgen.video/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://shotstack.io/product/workflows": {
+      "http": 200,
+      "flags": []
+    },
+    "https://shyeditor.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sierra.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sillytavern.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sim.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://simplified.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sindresorhus.com/ask-ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://singa.apache.org/en/index.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://singlebase.cloud/": {
+      "http": 200,
+      "finalHost": "singlebase.io",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://sisif.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sitegpt.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sitespeak.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://slideswizard.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://smartly.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://smmry.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://socialbu.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://socialsonic.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://socratic.org/": {
+      "http": 200,
+      "finalHost": "search.google",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://soundful.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://soundraw.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sourcegraph.com/cody": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sourcely.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://spacy.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://speechify.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://spellapp.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://spline.design/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://spritecanvas.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stability.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stability.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stability.ai/stable-audio": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stability.ai/stablediffusion": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stablehorde.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stagehand.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stanfordnlp.github.io/CoreNLP/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stele-ai.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://storm.genie.stanford.edu/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://straitly.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stripe.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://studyarena.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://stunna-app.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://suedeai.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://suitmeup.pictures/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://suno.ai/": {
+      "http": 200,
+      "finalHost": "suno.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://suno.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sunsama.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://supabase.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://superduper.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://superhuman.com/": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://supernormal.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://superset.sh/": {
+      "http": 200,
+      "finalHost": "paradev.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://superwise.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://surferseo.com/": {
+      "http": 200,
+      "finalHost": "surfer.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://suriya.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://svgstud.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://swe-agent.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://sybill.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://system-one.dev/en/api": {
+      "http": 200,
+      "flags": []
+    },
+    "https://systemprompt.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tabbyml.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://taplio.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://taranify.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://taskade.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tasteskill.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tatsu-lab.github.io/alpaca_eval": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tavily.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://teamorouter.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://telborg.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://teletraff.com/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://textblob.readthedocs.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://thebricks.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://theemailgame.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://thelanternworks.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://theseventhsense.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://thewh1teagle.github.io/vibe": {
+      "http": 200,
+      "flags": []
+    },
+    "https://threenative.com/studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tidio.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tiledesk.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://timelyapp.com/": {
+      "http": 200,
+      "finalHost": "www.timely.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://tldv.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://todoist.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://together.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tokenpath.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://towardsdatascience.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://transept.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://transgate.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://translate.google.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://treescale.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://trevor.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://trigger.dev/changelog": {
+      "http": 200,
+      "flags": []
+    },
+    "https://truefoundry.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://trusthawk.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://trycaspianai.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tryhamster.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://trypear.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tryunsora.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://tuneai.vnshk.ru": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://turbopuffer.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://twig.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://type.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://typingmind.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://udio.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://uizard.io/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://ultrarag.github.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://unblurimage.me/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://unity.com/products/ai": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://unsloth.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://unstract.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://unstructured.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://upscayl.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://usecutora.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://v0.dev/": {
+      "http": 200,
+      "finalHost": "v0.app",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://valohai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vaneform.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vanna.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vapi.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vectorart.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://veevid.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://velda.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vellum.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vercel.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://veritone.com/aiware/aiware-os": {
+      "http": 200,
+      "flags": []
+    },
+    "https://veritone.com/applications/automate-studio": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vespa.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://video2text.ttt.so/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://videoany.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://videotext.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://videoupscaler.video/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://vidney.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://visualmakerai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vivago.ai/hidream": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vllm.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://vocalseparator.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://voicebox.sh/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://voicetoinstrument.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://voltagent.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://voxai.ethanflow.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://voxelyo.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://voxsail.com/en/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wallaroo.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wan.video/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wan35.app/": {
+      "http": 200,
+      "finalHost": "happy-wan.video",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://wandb.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wandb.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wandb.ai/site/solutions/llmops": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wandb.ai/site/sweeps": {
+      "http": 200,
+      "flags": []
+    },
+    "https://weaviate.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://webllm.mlc.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://weco.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://weddingai.studio/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://weddingspeech.xyz/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://weknora.weixin.qq.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wellsaid.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://whimsical.com/ai": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://whisper-api.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://windsurf.com/": {
+      "http": 200,
+      "finalHost": "devin.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://wisprflow.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wordtune.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://wordware.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://workspace.google.com/marketplace/app/gpt_for_gmail_ai_email_assistant_gemini/899305976589": {
+      "http": 200,
+      "flags": []
+    },
+    "https://workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654": {
+      "http": 200,
+      "flags": []
+    },
+    "https://workspace.google.com/marketplace/app/gpt_for_sheets_docs_forms_slides/466607203252": {
+      "http": 200,
+      "flags": []
+    },
+    "https://workspace.google.com/studio": {
+      "http": 200,
+      "flags": []
+    },
+    "https://workspace.google.com/u/0/marketplace/app/docgpt_ai_writer_for_docs/466607203252": {
+      "http": 200,
+      "flags": []
+    },
+    "https://worldmonitor.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://writemage.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://writer.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://writesonic.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://writesonic.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://writesonic.com/chat": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.11x.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.activepieces.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.adalo.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.addogs.ai/": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.adobe.com/products/firefly.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.agent-zero.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.agentops.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.agno.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.ai-toolbox.co": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.aionui.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.aishort.top/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.aiva.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.all-hands.dev/": {
+      "http": 200,
+      "finalHost": "www.openhands.dev",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.alphaxiv.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.alteryx.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.animaapp.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.anyscale.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.anyscale.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.apollo.io/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.apple.com/apple-intelligence": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.approving-ai.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.appsheet.com/": {
+      "http": 200,
+      "finalHost": "about.appsheet.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.argil.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.artbreeder.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.arthur.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.artisan.co/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.assemblyai.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.assemblyai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.augmentcode.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.autodesk.com/products/flow-studio/overview": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.autotunellm.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.beatoven.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.beautiful.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.bing.com/images/create": {
+      "http": 404,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.blackmagicdesign.com/products/davinciresolve": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.blackmagicdesign.com/products/davinciresolve/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.bland.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.bluewillow.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.boomeranggmail.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.braintrust.dev": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.browserbase.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.builder.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.bulkpublish.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.canva.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.canva.com/ai-image-generator/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.canva.com/magic-studio/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.capcut.com/tools": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.carnegielearning.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.clari.com/": {
+      "http": 200,
+      "finalHost": "www.salesloft.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.claude.com/product/claude-code": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.clockwise.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.cloudworldmodel.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.cognee.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.cognii.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.colossalai.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.comet.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.comfy.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.connectedpapers.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.copy.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.copy.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.coreweave.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.coursera.org/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.coursera.org/browse/data-science/machine-learning": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.coze.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.crewai.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.databricks.com/product/machine-learning/vector-search": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.dataiku.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.datalab.to/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.datarobot.com/": {
+      "http": 503,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.datastax.com/products/datastax-astra": {
+      "http": 200,
+      "finalHost": "www.ibm.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.deepcode.ai/": {
+      "http": null,
+      "curlError": 60,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.deepl.com/translator": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.deepl.com/write": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.descript.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.diabrowser.com/": {
+      "http": 200,
+      "finalHost": "browserinc.notion.site",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.docker.com/products/mcp-catalog-and-toolkit/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.domo.com/": {
+      "http": 405,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.doubao.com/chat": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.drevon.dev": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.drift.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.duolingo.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.dyad.sh/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.dynamicyield.com/": {
+      "http": 403,
+      "finalHost": "www.mastercard.com",
+      "flags": [
+        "request_failed",
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://www.earndraft.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.edx.org/learn/artificial-intelligence": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.elastic.co/elasticsearch/vector-database": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.facebook.com/business/ads/meta-advantage-plus": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.faceplusplus.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.factory.ai/": {
+      "http": 200,
+      "finalHost": "factory.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.fast.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.figma.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.figma.com/ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.figma.com/community/plugin/1485687494525374295/cursor-talk-to-figma-mcp-plugin": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.findborg.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.focusatwill.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.fotor.com/ai-image-generator/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.framelink.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.framer.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.frase.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.freepik.com/ai": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.genmo.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.genspark.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.getalphadrama.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.getdebug.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.getmaxim.ai/bifrost": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.getmerlin.in/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.giskard.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.glean.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.glideapps.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.gong.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.grammarly.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.granola.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.greptile.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.h2o.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.happyscribe.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.hedra.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.helicone.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.heygen.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.heygen.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.holaboss.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.honeyhive.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.htmlslides.ai/": {
+      "http": 429,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.hubspot.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.hume.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.ibm.com/cloud/watson-natural-language-understanding": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.ibm.com/cloud/watson-openscale": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.ibm.com/watsonx": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.imagineyourbook.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.informatica.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.intercom.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.inworld.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.jacquard.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.jasper.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.jasper.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.jasper.ai/art": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.jobemerge.work/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.jobscan.co/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.kaggle.com/": {
+      "http": 404,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.khanacademy.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.kickresume.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.kittl.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.klaviyo.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.klevu.com/": {
+      "http": 200,
+      "flags": [
+        "review_page"
+      ]
+    },
+    "https://www.krea.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.kubeflow.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.lakera.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.lamini.ai": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.langchain.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.langchain.com/langgraph": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.langchain.com/langsmith": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.langflow.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.lavender.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.letta.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.lightricks.com/ltxv": {
+      "http": 403,
+      "finalHost": "www.ltx.video",
+      "flags": [
+        "request_failed",
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://www.lindy.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.linguee.com/": {
+      "http": 451,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.lingyiwanwu.com/en": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.llama.com/": {
+      "http": 403,
+      "finalHost": "dev.meta.ai",
+      "flags": [
+        "request_failed",
+        "host_changed"
+      ]
+    },
+    "https://www.llamaindex.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.llamaindex.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.logoai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.loudly.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.make.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.mangatranslate.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.meilisearch.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.meshy.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.meta.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.microsoft.com/en-us/ai/responsible-ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.microsoft.com/en-us/edge/features/bing-chat": {
+      "http": 200,
+      "finalHost": "explore.microsoft.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.microsoft.com/en-us/translator/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.midjourney.com": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.midjourney.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.modelbias.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.modelfuzz.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.momentaanalytics.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.mongodb.com/products/platform/atlas-vector-search": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.moveworks.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.netdata.cloud/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.nltk.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.nocobase.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.notion.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.notion.so": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.notion.so/product/ai": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.novelcrafter.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.npmjs.com/package/@yessglory/generative-mui-react": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.npmjs.com/package/gamemaker-mcp": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.nvidia.com/en-us/ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.openagentai.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.openfang.sh/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.openmontage.video/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.operaneon.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.opus.pro/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.outreach.io/": {
+      "http": 200,
+      "finalHost": "www.outreach.ai",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.outsystems.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.pachyderm.com/": {
+      "http": null,
+      "curlError": 35,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.palantir.com/platforms/aip/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.paperspace.com/gradient": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.pardot.com/": {
+      "http": 200,
+      "finalHost": "www.salesforce.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.parlant.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.patronus.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.perplexity.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.perplexity.ai/comet": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.photoprism.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.photta.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.pinecone.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.pingcap.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.pixgt.cn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.plusai.com/plus-ai-for-google-slides": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.powersoftware.app/en-US/product/detail/klaruvo": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.prometheanai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.promptlayer.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.propi.pro": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.qlik.com/": {
+      "http": 404,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.qodo.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.ray.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.recall.it/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.rescuetime.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.researchgate.net/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.resemble.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.resemble.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.respan.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.retellai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.rev.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.reverso.net/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.riffusion.com/": {
+      "http": 200,
+      "finalHost": "www.flowmusic.app",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.roblox.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.rtk-ai.app/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.runpod.io/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.sanebox.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.scalekit.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.scenario.gg/": {
+      "http": 429,
+      "finalHost": "www.scenario.com",
+      "flags": [
+        "request_failed",
+        "host_changed"
+      ]
+    },
+    "https://www.semanticscholar.org/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.sesame.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.shopify.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.shortshort.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.shortwave.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.sisense.com/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.skyvern.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.slashspace.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.snowflake.com/en/data-cloud/cortex": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.socialecho.cn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.socialecho.net/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.softr.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.sonarqube.org/": {
+      "http": 200,
+      "finalHost": "www.sonarsource.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.spikenow.com/": {
+      "http": 406,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.steve.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.sudowrite.com": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.sudowrite.com/": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.suna.so/": {
+      "http": 200,
+      "finalHost": "kortix.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.superserve.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.synthesia.io": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.synthesia.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.synthesis.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.tableau.com/": {
+      "http": 200,
+      "finalHost": "mkt.tableau.com",
+      "flags": [
+        "host_changed",
+        "review_page"
+      ]
+    },
+    "https://www.tabnine.com": {
+      "http": 200,
+      "finalHost": "www.tricentis.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.taskade.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.tavus.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.tensorflow.org/js": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.tessl.io/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.thoughtspot.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.threadfork.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.together.ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.together.ai/fine-tuning": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.topazlabs.com/topaz-video-ai": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.trae.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.tripo3d.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
+    },
+    "https://www.trulens.org/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.trychroma.com": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://www.tryclout.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.udio.com": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.usemotion.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.vectara.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.veritonevoice.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.videocaptioner.cn/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.vidmoat.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.vidu.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.visla.us/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.voiceflow.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.volcengine.com/product/seedream": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.voqusa.com/en/free/instagram-transcript": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.voyageai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.warp.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.whodunnitai.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.wordtune.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.yotpo.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.zeroclawlabs.ai/": {
+      "http": 200,
+      "finalHost": "www.zeroclaw.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://www.zoom.com/en/products/ai-assistant/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.zoominfo.com/products/chorus": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.zylon.ai/private-gpt": {
+      "http": 200,
+      "flags": []
+    },
+    "https://x-doc.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://x.ai/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://x402vps.com": {
+      "http": null,
+      "curlError": 28,
+      "flags": [
+        "request_failed"
+      ]
+    },
+    "https://xerrors.github.io/Yuxi": {
+      "http": 200,
+      "flags": []
+    },
+    "https://yafl.dev": {
+      "http": 200,
+      "flags": []
+    },
+    "https://ycreport.rxlab.app": {
+      "http": 200,
+      "flags": []
+    },
+    "https://yiyan.baidu.com/": {
+      "http": 200,
+      "finalHost": "chat.baidu.com",
+      "flags": [
+        "host_changed"
+      ]
+    },
+    "https://yomu.ai/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://you.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://yumcut.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://zapier.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://zed.dev/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://zenmic.com/": {
+      "http": 200,
+      "flags": []
+    },
+    "https://zilliztech.github.io/deep-searcher": {
+      "http": 200,
+      "flags": []
+    },
+    "https://zlvox.com/tools/anime-finder": {
+      "http": 200,
+      "flags": []
+    },
+    "https://zooop.ai": {
+      "http": 200,
+      "flags": []
+    }
+  }
+}

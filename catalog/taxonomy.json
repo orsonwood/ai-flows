@@ -1,0 +1,31 @@
+{
+  "categories": {
+    "text": "Текст и чат",
+    "image": "Изображения",
+    "video": "Видео",
+    "music": "Музыка",
+    "voice": "Голос и аудио",
+    "3d": "3D и ассеты",
+    "product_design": "Продуктовый дизайн",
+    "graphic_design": "Графический дизайн",
+    "documents": "Документы",
+    "search": "Исследования",
+    "code": "Код и разработка",
+    "agents": "Агенты и автоматизация"
+  },
+  "types": {
+    "aggregator": "Агрегатор",
+    "platform": "Платформа",
+    "tool": "Инструмент",
+    "infrastructure": "Инфраструктура",
+    "connector": "Коннектор",
+    "developer_tool": "Средство разработки",
+    "service": "Сервис"
+  },
+  "capabilities": {
+    "web_search": "Поиск в интернете",
+    "document_analysis": "Анализ документов",
+    "presentation": "Создание презентаций",
+    "wiki": "База знаний"
+  }
+}

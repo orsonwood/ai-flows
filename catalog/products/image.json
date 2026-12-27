@@ -1,0 +1,1663 @@
+[
+  {
+    "id": "affogato",
+    "name": "Affogato",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://affogato.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "affogato",
+        "name": "Affogato",
+        "label": "image-generation",
+        "url": "https://affogato.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ai-boost-pictures",
+    "name": "AI Boost",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://boost.pictures/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-boost-pictures",
+        "name": "AI Boost",
+        "label": "image-generation",
+        "url": "https://boost.pictures/"
+      }
+    ]
+  },
+  {
+    "id": "ai-image-cleaner",
+    "name": "AI Image Cleaner",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ai-image-cleaner.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-image-cleaner",
+        "name": "AI Image Cleaner",
+        "label": "image-generation",
+        "url": "https://ai-image-cleaner.com/"
+      }
+    ]
+  },
+  {
+    "id": "ai-manga-translator",
+    "name": "AI Manga Translator",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aimangatranslator.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-manga-translator",
+        "name": "AI Manga Translator",
+        "label": "image-generation",
+        "url": "https://aimangatranslator.com/"
+      }
+    ]
+  },
+  {
+    "id": "ai-photo-forge",
+    "name": "AI Photo Forge",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aiphotoforge.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-photo-forge",
+        "name": "AI Photo Forge",
+        "label": "image-generation",
+        "url": "https://aiphotoforge.com/"
+      }
+    ]
+  },
+  {
+    "id": "ai-watermark-remover",
+    "name": "AI Watermark Remover",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aiwatermarkremover.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-watermark-remover",
+        "name": "AI Watermark Remover",
+        "label": "image-generation",
+        "url": "https://aiwatermarkremover.io/"
+      }
+    ]
+  },
+  {
+    "id": "aispect",
+    "name": "Aispect",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aispect.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aispect",
+        "name": "Aispect",
+        "label": "image-generation",
+        "url": "https://aispect.io/"
+      }
+    ]
+  },
+  {
+    "id": "architecture-helper",
+    "name": "Architecture Helper",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://architecturehelper.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "architecture-helper",
+        "name": "Architecture Helper",
+        "label": "image-generation",
+        "url": "https://architecturehelper.com/"
+      }
+    ]
+  },
+  {
+    "id": "artbreeder",
+    "name": "Artbreeder",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://artbreeder.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "artbreeder",
+        "name": "Artbreeder",
+        "label": "image-generation",
+        "url": "https://artbreeder.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "artbreeder",
+        "name": "Artbreeder",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.artbreeder.com/"
+      }
+    ]
+  },
+  {
+    "id": "bing-image-creator",
+    "name": "Bing Image Creator",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.bing.com/images/create",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "bing-image-creator",
+        "name": "Bing Image Creator",
+        "label": "image-generation",
+        "url": "https://www.bing.com/images/create"
+      }
+    ]
+  },
+  {
+    "id": "black-headshots",
+    "name": "Black Headshots AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://blackheadshots.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "black-headshots",
+        "name": "Black Headshots AI",
+        "label": "image-generation",
+        "url": "https://blackheadshots.com/"
+      }
+    ]
+  },
+  {
+    "id": "bluewillow",
+    "name": "BlueWillow",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.bluewillow.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "bluewillow",
+        "name": "BlueWillow",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.bluewillow.ai/"
+      }
+    ]
+  },
+  {
+    "id": "blur-background-vignra",
+    "name": "Blur Background",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://blurbackground.vip/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "blur-background-vignra",
+        "name": "Blur Background",
+        "label": "image-generation",
+        "url": "https://blurbackground.vip/"
+      }
+    ]
+  },
+  {
+    "id": "civitai",
+    "name": "Civitai",
+    "type": "platform",
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://civitai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "civitai",
+        "name": "Civitai",
+        "label": "image-generation",
+        "url": "https://civitai.com/"
+      }
+    ]
+  },
+  {
+    "id": "clipdrop",
+    "name": "Clipdrop",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://clipdrop.co/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "clipdrop",
+        "name": "Clipdrop",
+        "label": "image-generation",
+        "url": "https://clipdrop.co/"
+      }
+    ]
+  },
+  {
+    "id": "comfyui",
+    "name": "ComfyUI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.comfy.org/",
+    "repositories": [
+      "comfyanonymous/ComfyUI"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "comfyui",
+        "name": "ComfyUI",
+        "label": "image-generation",
+        "url": "https://www.comfy.org/"
+      },
+      {
+        "source": "awesome",
+        "key": "comfyui",
+        "name": "ComfyUI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://github.com/comfyanonymous/ComfyUI"
+      }
+    ]
+  },
+  {
+    "id": "comfyui-copilot",
+    "name": "ComfyUI-Copilot",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot",
+    "repositories": [
+      "ATH-MaaS/ComfyUI-Copilot",
+      "ath-maas/comfyui-copilot"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "comfyui-copilot",
+        "name": "ComfyUI-Copilot",
+        "label": "image-generation",
+        "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot"
+      }
+    ]
+  },
+  {
+    "id": "craiyon",
+    "name": "Craiyon",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://craiyon.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "craiyon",
+        "name": "Craiyon",
+        "label": "image-generation",
+        "url": "https://craiyon.com/"
+      }
+    ]
+  },
+  {
+    "id": "createimg-ai",
+    "name": "Createimg.ai",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://createimg.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "createimg-ai",
+        "name": "Createimg.ai",
+        "label": "image-generation",
+        "url": "https://createimg.ai/"
+      }
+    ]
+  },
+  {
+    "id": "diffui",
+    "name": "DiffUI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://diffui.ai",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "diffui",
+        "name": "DiffUI",
+        "label": "image-generation",
+        "url": "https://diffui.ai"
+      }
+    ]
+  },
+  {
+    "id": "digibouquet-ai",
+    "name": "DigiBouquet AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://digibouquetai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "digibouquet-ai",
+        "name": "DigiBouquet AI",
+        "label": "image-generation",
+        "url": "https://digibouquetai.com/"
+      }
+    ]
+  },
+  {
+    "id": "dreamstudio",
+    "name": "DreamStudio",
+    "type": null,
+    "category": "image",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://dreamstudio.ai/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "dreamstudio",
+        "name": "DreamStudio (SD)",
+        "label": "image",
+        "vendor": "Stability AI"
+      },
+      {
+        "source": "awesome",
+        "key": "dreamstudio",
+        "name": "DreamStudio",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://dreamstudio.ai/"
+      }
+    ]
+  },
+  {
+    "id": "durofy",
+    "name": "Durofy",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://durofy.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "durofy",
+        "name": "Durofy",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://durofy.com/"
+      }
+    ]
+  },
+  {
+    "id": "fal-ai",
+    "name": "Fal.ai",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://fal.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "fal-ai",
+        "name": "Fal.ai",
+        "label": "image-generation",
+        "url": "https://fal.ai/"
+      }
+    ]
+  },
+  {
+    "id": "firefly",
+    "name": "Adobe Firefly",
+    "type": null,
+    "category": "image",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "firefly",
+        "name": "Adobe Firefly",
+        "label": "image",
+        "vendor": "Adobe"
+      },
+      {
+        "source": "bible",
+        "key": "adobe-firefly",
+        "name": "Adobe Firefly",
+        "label": "image-generation",
+        "url": "https://www.adobe.com/products/firefly.html"
+      },
+      {
+        "source": "awesome",
+        "key": "adobe-firefly",
+        "name": "Adobe Firefly",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://firefly.adobe.com/"
+      }
+    ]
+  },
+  {
+    "id": "fotor-ai",
+    "name": "Fotor AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.fotor.com/ai-image-generator/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "fotor-ai",
+        "name": "Fotor AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.fotor.com/ai-image-generator/"
+      }
+    ]
+  },
+  {
+    "id": "generated-photos-human-generator",
+    "name": "Generated Photos Human Generator",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://generated.photos/human-generator",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "generated-photos-human-generator",
+        "name": "Generated Photos Human Generator",
+        "label": "image-generation",
+        "url": "https://generated.photos/human-generator"
+      }
+    ]
+  },
+  {
+    "id": "gensbot",
+    "name": "Gensbot",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gensbot.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gensbot",
+        "name": "Gensbot",
+        "label": "image-generation",
+        "url": "https://gensbot.com/"
+      }
+    ]
+  },
+  {
+    "id": "geoimagetagger",
+    "name": "GeoImageTagger",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://geoimagetagger.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "geoimagetagger",
+        "name": "GeoImageTagger",
+        "label": "image-generation",
+        "url": "https://geoimagetagger.com"
+      }
+    ]
+  },
+  {
+    "id": "icoloring-ai",
+    "name": "iColoring AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://icoloring.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "icoloring-ai",
+        "name": "iColoring AI",
+        "label": "image-generation",
+        "url": "https://icoloring.ai/"
+      }
+    ]
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "type": null,
+    "category": "image",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://ideogram.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "ideogram",
+        "name": "Ideogram",
+        "label": "image",
+        "vendor": "Ideogram"
+      },
+      {
+        "source": "bible",
+        "key": "ideogram",
+        "name": "Ideogram",
+        "label": "image-generation",
+        "url": "https://ideogram.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "ideogram",
+        "name": "Ideogram",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://ideogram.ai/"
+      }
+    ]
+  },
+  {
+    "id": "image-describer",
+    "name": "Image Describer",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://imagedescriber.dev/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "image-describer",
+        "name": "Image Describer",
+        "label": "image-generation",
+        "url": "https://imagedescriber.dev/"
+      }
+    ]
+  },
+  {
+    "id": "imagera",
+    "name": "Imagera",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://imagera.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "imagera",
+        "name": "Imagera",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://imagera.ai/"
+      }
+    ]
+  },
+  {
+    "id": "kazimir-ai",
+    "name": "Kazimir.ai",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kazimir.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kazimir-ai",
+        "name": "Kazimir.ai",
+        "label": "image-generation",
+        "url": "https://kazimir.ai/"
+      }
+    ]
+  },
+  {
+    "id": "kid-story",
+    "name": "Kid Story",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aikidstory.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "kid-story",
+        "name": "Kid Story",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://aikidstory.app/"
+      }
+    ]
+  },
+  {
+    "id": "kosmik",
+    "name": "Kosmik",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://kosmik.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kosmik",
+        "name": "Kosmik",
+        "label": "image-generation",
+        "url": "https://kosmik.app/"
+      }
+    ]
+  },
+  {
+    "id": "lensa",
+    "name": "Lensa",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lensa.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lensa",
+        "name": "Lensa",
+        "label": "image-generation",
+        "url": "https://lensa.app/"
+      }
+    ]
+  },
+  {
+    "id": "leonardo",
+    "name": "Leonardo AI",
+    "type": null,
+    "category": "image",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://leonardo.ai",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "leonardo",
+        "name": "Leonardo AI",
+        "label": "image",
+        "vendor": "Leonardo.Ai"
+      },
+      {
+        "source": "bible",
+        "key": "leonardo-ai",
+        "name": "Leonardo.ai",
+        "label": "image-generation",
+        "url": "https://leonardo.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "leonardo-ai",
+        "name": "Leonardo AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://leonardo.ai/"
+      }
+    ]
+  },
+  {
+    "id": "lexica",
+    "name": "Lexica",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lexica.art/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lexica",
+        "name": "Lexica",
+        "label": "image-generation",
+        "url": "https://lexica.art/"
+      }
+    ]
+  },
+  {
+    "id": "looksmax-ai",
+    "name": "LooksMax AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://looksmax.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "looksmax-ai",
+        "name": "LooksMax AI",
+        "label": "image-generation",
+        "url": "https://looksmax.ai/"
+      }
+    ]
+  },
+  {
+    "id": "magic-eraser",
+    "name": "Magic Eraser",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://magicstudio.com/magiceraser",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "magic-eraser",
+        "name": "Magic Eraser",
+        "label": "image-generation",
+        "url": "https://magicstudio.com/magiceraser"
+      }
+    ]
+  },
+  {
+    "id": "magnific",
+    "name": "Magnific",
+    "type": null,
+    "category": "image",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://magnific.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "magnific",
+        "name": "Magnific",
+        "label": "image",
+        "vendor": "Magnific"
+      },
+      {
+        "source": "bible",
+        "key": "magnific",
+        "name": "Magnific",
+        "label": "image-generation",
+        "url": "https://magnific.com/"
+      }
+    ]
+  },
+  {
+    "id": "makeimg",
+    "name": "MakeImg",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://makeimg.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "makeimg",
+        "name": "MakeImg",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://makeimg.ai/"
+      }
+    ]
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "type": "service",
+    "category": "image",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://www.midjourney.com",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "midjourney",
+        "name": "Midjourney",
+        "label": "image",
+        "vendor": "Midjourney"
+      },
+      {
+        "source": "bible",
+        "key": "midjourney",
+        "name": "Midjourney",
+        "label": "image-generation",
+        "url": "https://www.midjourney.com"
+      },
+      {
+        "source": "awesome",
+        "key": "midjourney",
+        "name": "Midjourney",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.midjourney.com/"
+      }
+    ]
+  },
+  {
+    "id": "mmagic",
+    "name": "MMagic",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mmagic.readthedocs.io/en/latest",
+    "repositories": [
+      "open-mmlab/mmagic"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mmagic",
+        "name": "MMagic",
+        "label": "image-generation",
+        "url": "https://mmagic.readthedocs.io/en/latest"
+      }
+    ]
+  },
+  {
+    "id": "nightcafe",
+    "name": "NightCafe",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://creator.nightcafe.studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nightcafe",
+        "name": "NightCafe",
+        "label": "image-generation",
+        "url": "https://creator.nightcafe.studio/"
+      },
+      {
+        "source": "awesome",
+        "key": "nightcafe",
+        "name": "NightCafe",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://nightcafe.studio/"
+      }
+    ]
+  },
+  {
+    "id": "openart",
+    "name": "OpenArt",
+    "type": "platform",
+    "category": "image",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://openart.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "openart",
+        "name": "OpenArt",
+        "label": "image-generation",
+        "url": "https://openart.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "openart",
+        "name": "OpenArt",
+        "label": "video-and-media",
+        "sub": "video-creation-and-editing",
+        "url": "https://openart.ai/"
+      }
+    ]
+  },
+  {
+    "id": "photo-ai",
+    "name": "Photo AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://photoai.com/ai-avatars",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "photo-ai",
+        "name": "Photo AI",
+        "label": "image-generation",
+        "url": "https://photoai.com/ai-avatars"
+      }
+    ]
+  },
+  {
+    "id": "photoguru-ai",
+    "name": "PhotoGuru AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://photoguruai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "photoguru-ai",
+        "name": "PhotoGuru AI",
+        "label": "image-generation",
+        "url": "https://photoguruai.com/"
+      }
+    ]
+  },
+  {
+    "id": "photoprism",
+    "name": "PhotoPrism",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.photoprism.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "photoprism",
+        "name": "PhotoPrism",
+        "label": "image-generation",
+        "url": "https://www.photoprism.app/"
+      }
+    ]
+  },
+  {
+    "id": "photoroom",
+    "name": "PhotoRoom",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://photoroom.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "photoroom",
+        "name": "PhotoRoom",
+        "label": "image-generation",
+        "url": "https://photoroom.com/"
+      }
+    ]
+  },
+  {
+    "id": "phygital-plus",
+    "name": "Phygital+",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://phygital.plus/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "phygital-plus",
+        "name": "Phygital+",
+        "label": "image-generation",
+        "url": "https://phygital.plus/"
+      }
+    ]
+  },
+  {
+    "id": "pixgt",
+    "name": "PixGT",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.pixgt.cn/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "pixgt",
+        "name": "PixGT",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.pixgt.cn/"
+      }
+    ]
+  },
+  {
+    "id": "playground",
+    "name": "Playground",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://playground.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "playground",
+        "name": "Playground",
+        "label": "image-generation",
+        "url": "https://playground.com/"
+      },
+      {
+        "source": "bible",
+        "key": "playground-ai",
+        "name": "Playground AI",
+        "label": "image-generation",
+        "url": "https://playground.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "playground-ai",
+        "name": "Playground AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://playground.com/"
+      }
+    ]
+  },
+  {
+    "id": "popugc",
+    "name": "PopUGC",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://popugc.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "popugc",
+        "name": "PopUGC",
+        "label": "image-generation",
+        "url": "https://popugc.com/"
+      }
+    ]
+  },
+  {
+    "id": "portraify",
+    "name": "Portraify",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://portraify.app",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "portraify",
+        "name": "Portraify",
+        "label": "image-generation",
+        "url": "https://portraify.app"
+      }
+    ]
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://prisma-ai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "prisma",
+        "name": "Prisma",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://prisma-ai.com/"
+      }
+    ]
+  },
+  {
+    "id": "prompthero",
+    "name": "PromptHero",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://prompthero.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "prompthero",
+        "name": "PromptHero",
+        "label": "image-generation",
+        "url": "https://prompthero.com/"
+      }
+    ]
+  },
+  {
+    "id": "proremover",
+    "name": "ProRemover",
+    "type": null,
+    "category": "image",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://proremover.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "proremover",
+        "name": "ProRemover",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://proremover.io/"
+      }
+    ]
+  },
+  {
+    "id": "republiclabs-ai",
+    "name": "RepublicLabs.AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://republiclabs.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "republiclabs-ai",
+        "name": "RepublicLabs.AI",
+        "label": "image-generation",
+        "url": "https://republiclabs.ai/"
+      }
+    ]
+  },
+  {
+    "id": "reve",
+    "name": "Reve",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://reve.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "reve",
+        "name": "Reve",
+        "label": "image-generation",
+        "url": "https://reve.com/"
+      },
+      {
+        "source": "bible",
+        "key": "reve-image",
+        "name": "Reve Image",
+        "label": "image-generation",
+        "url": "https://reve.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "reve",
+        "name": "Reve",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://reve.ai/"
+      }
+    ]
+  },
+  {
+    "id": "rewords-ai",
+    "name": "ReWords AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rewordsai.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rewords-ai",
+        "name": "ReWords AI",
+        "label": "image-generation",
+        "url": "https://rewordsai.app/"
+      }
+    ]
+  },
+  {
+    "id": "roomlab-app",
+    "name": "RoomLab.app",
+    "type": null,
+    "category": "image",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://roomlab.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "roomlab-app",
+        "name": "RoomLab.app",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://roomlab.app/"
+      }
+    ]
+  },
+  {
+    "id": "roommaker-ai",
+    "name": "RoomMaker AI",
+    "type": null,
+    "category": "image",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://roommakerai.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "roommaker-ai",
+        "name": "RoomMaker AI",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://roommakerai.org/"
+      }
+    ]
+  },
+  {
+    "id": "rundiffusion",
+    "name": "RunDiffusion",
+    "type": "platform",
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rundiffusion.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rundiffusion",
+        "name": "RunDiffusion",
+        "label": "image-generation",
+        "url": "https://rundiffusion.com/"
+      }
+    ]
+  },
+  {
+    "id": "rupert-ai",
+    "name": "Rupert AI",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://getrupert.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rupert-ai",
+        "name": "Rupert AI",
+        "label": "image-generation",
+        "url": "https://getrupert.com/"
+      }
+    ]
+  },
+  {
+    "id": "scenario",
+    "name": "Scenario",
+    "type": "platform",
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://scenario.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "scenario",
+        "name": "Scenario",
+        "label": "image-generation",
+        "url": "https://scenario.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "scenario",
+        "name": "Scenario",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://www.scenario.gg/"
+      }
+    ]
+  },
+  {
+    "id": "sharpniq-unblur-image",
+    "name": "Sharpniq Unblur Image",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://unblurimage.me/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sharpniq-unblur-image",
+        "name": "Sharpniq Unblur Image",
+        "label": "image-generation",
+        "url": "https://unblurimage.me/"
+      }
+    ]
+  },
+  {
+    "id": "smartly-io",
+    "name": "Smartly.io",
+    "type": "platform",
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://smartly.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "smartly-io",
+        "name": "Smartly.io",
+        "label": "image-generation",
+        "url": "https://smartly.io/"
+      }
+    ]
+  },
+  {
+    "id": "spritecanvas",
+    "name": "SpriteCanvas",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://spritecanvas.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "spritecanvas",
+        "name": "SpriteCanvas",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://spritecanvas.com/"
+      }
+    ]
+  },
+  {
+    "id": "stable-diffusion-webui",
+    "name": "Stable Diffusion Web UI (AUTOMATIC1111)",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "repositories": [
+      "AUTOMATIC1111/stable-diffusion-webui"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "stable-diffusion-webui",
+        "name": "Stable Diffusion Web UI (AUTOMATIC1111)",
+        "label": "image-generation",
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+      }
+    ]
+  },
+  {
+    "id": "stable-horde",
+    "name": "AI Horde (Stable Horde)",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://stablehorde.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "stable-horde",
+        "name": "AI Horde (Stable Horde)",
+        "label": "image-generation",
+        "url": "https://stablehorde.net/"
+      }
+    ]
+  },
+  {
+    "id": "stunna",
+    "name": "Stunna",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://stunna-app.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "stunna",
+        "name": "Stunna",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://stunna-app.com/"
+      }
+    ]
+  },
+  {
+    "id": "suitmeup",
+    "name": "SuitMeUp",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://suitmeup.pictures/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "suitmeup",
+        "name": "SuitMeUp",
+        "label": "image-generation",
+        "url": "https://suitmeup.pictures/"
+      }
+    ]
+  },
+  {
+    "id": "upscayl",
+    "name": "Upscayl",
+    "type": null,
+    "category": "image",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://upscayl.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "upscayl",
+        "name": "Upscayl",
+        "label": "image-generation",
+        "url": "https://upscayl.org/"
+      }
+    ]
+  },
+  {
+    "id": "voxelyo",
+    "name": "voxelyo",
+    "type": null,
+    "category": "image",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://voxelyo.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "voxelyo",
+        "name": "voxelyo",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://voxelyo.com/"
+      }
+    ]
+  }
+]

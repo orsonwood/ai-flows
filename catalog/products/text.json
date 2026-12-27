@@ -1,0 +1,3029 @@
+[
+  {
+    "id": "ai-dungeon",
+    "name": "AI Dungeon",
+    "type": "platform",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://aidungeon.io/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-dungeon",
+        "name": "AI Dungeon",
+        "label": "writing",
+        "url": "https://aidungeon.io/"
+      },
+      {
+        "source": "awesome",
+        "key": "ai-dungeon",
+        "name": "AI Dungeon",
+        "label": "gaming-and-entertainment",
+        "sub": "entertainment-and-media",
+        "url": "https://aidungeon.io/"
+      }
+    ]
+  },
+  {
+    "id": "ai-poem-generator",
+    "name": "AI Poem Generator",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aipoemgenerator.org/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-poem-generator",
+        "name": "AI Poem Generator",
+        "label": "writing",
+        "url": "https://aipoemgenerator.org/"
+      }
+    ]
+  },
+  {
+    "id": "ai-prompt-genius",
+    "name": "AI Prompt Genius",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-prompt-genius",
+        "name": "AI Prompt Genius",
+        "label": "writing",
+        "url": "https://chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo"
+      }
+    ]
+  },
+  {
+    "id": "ai-text-cleaner",
+    "name": "AI Text Cleaner",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aitextcleaner.pro/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-text-cleaner",
+        "name": "AI Text Cleaner",
+        "label": "writing",
+        "url": "https://aitextcleaner.pro/"
+      }
+    ]
+  },
+  {
+    "id": "ai-toolbox",
+    "name": "AI Toolbox",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.ai-toolbox.co",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-toolbox",
+        "name": "AI Toolbox",
+        "label": "writing",
+        "url": "https://www.ai-toolbox.co"
+      }
+    ]
+  },
+  {
+    "id": "ai-wedding-toast",
+    "name": "AI Wedding Toast",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aiweddingtoast.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ai-wedding-toast",
+        "name": "AI Wedding Toast",
+        "label": "writing",
+        "url": "https://aiweddingtoast.com/"
+      }
+    ]
+  },
+  {
+    "id": "aicamp",
+    "name": "AICamp",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://aicamp.so/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "aicamp",
+        "name": "AICamp",
+        "label": "writing",
+        "url": "https://aicamp.so/"
+      }
+    ]
+  },
+  {
+    "id": "ailearnhub",
+    "name": "AILearnHub",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ailearnhub.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ailearnhub",
+        "name": "AILearnHub",
+        "label": "writing",
+        "url": "https://ailearnhub.net/"
+      }
+    ]
+  },
+  {
+    "id": "anyword",
+    "name": "Anyword",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://anyword.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "anyword",
+        "name": "Anyword",
+        "label": "writing",
+        "url": "https://anyword.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "anyword",
+        "name": "Anyword",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://anyword.com/"
+      }
+    ]
+  },
+  {
+    "id": "apple-intelligence",
+    "name": "Apple Intelligence",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.apple.com/apple-intelligence",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "apple-intelligence",
+        "name": "Apple Intelligence",
+        "label": "writing",
+        "url": "https://www.apple.com/apple-intelligence"
+      }
+    ]
+  },
+  {
+    "id": "ask-ai-watchos",
+    "name": "Ask AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sindresorhus.com/ask-ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ask-ai-watchos",
+        "name": "Ask AI",
+        "label": "writing",
+        "url": "https://sindresorhus.com/ask-ai"
+      }
+    ]
+  },
+  {
+    "id": "chai",
+    "name": "Chai",
+    "type": "platform",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://chai.ml/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "chai",
+        "name": "Chai",
+        "label": "gaming-and-entertainment",
+        "sub": "entertainment-and-media",
+        "url": "https://chai.ml/"
+      }
+    ]
+  },
+  {
+    "id": "character-ai",
+    "name": "Character.AI",
+    "type": "platform",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://character.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "character-ai",
+        "name": "Character.AI",
+        "label": "writing",
+        "url": "https://character.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "character-ai",
+        "name": "Character.AI",
+        "label": "gaming-and-entertainment",
+        "sub": "entertainment-and-media",
+        "url": "https://beta.character.ai/"
+      }
+    ]
+  },
+  {
+    "id": "chatbar",
+    "name": "ChatBar",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chatbar.top/",
+    "repositories": [
+      "rabrain/ai-chat"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatbar",
+        "name": "ChatBar",
+        "label": "writing",
+        "url": "https://chatbar.top/"
+      }
+    ]
+  },
+  {
+    "id": "chatbot-ui",
+    "name": "Chatbot UI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/mckaywrigley/chatbot-ui",
+    "repositories": [
+      "mckaywrigley/chatbot-ui"
+    ],
+    "flags": [
+      "repository_inactive"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatbot-ui",
+        "name": "Chatbot UI",
+        "label": "writing",
+        "url": "https://github.com/mckaywrigley/chatbot-ui"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "type": "service",
+    "category": "text",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "document_analysis",
+        "source": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://chatgpt.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "chatgpt",
+        "name": "ChatGPT",
+        "label": "text",
+        "vendor": "OpenAI"
+      },
+      {
+        "source": "bible",
+        "key": "chatgpt",
+        "name": "ChatGPT",
+        "label": "writing",
+        "url": "https://chatgpt.com/"
+      },
+      {
+        "source": "bible",
+        "key": "gpt-builder",
+        "name": "GPT Builder",
+        "label": "agents",
+        "url": "https://chatgpt.com/gpts/editor"
+      },
+      {
+        "source": "awesome",
+        "key": "chatgpt-search",
+        "name": "ChatGPT Search",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+      },
+      {
+        "source": "awesome",
+        "key": "deep-research",
+        "name": "Deep Research",
+        "label": "ai-search-and-research",
+        "sub": "research-and-knowledge-tools",
+        "url": "https://openai.com/index/introducing-deep-research/"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-shortcut",
+    "name": "ChatGPT Shortcut",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.aishort.top/en",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatgpt-shortcut",
+        "name": "ChatGPT Shortcut",
+        "label": "writing",
+        "url": "https://www.aishort.top/en"
+      }
+    ]
+  },
+  {
+    "id": "chatsonic",
+    "name": "ChatSonic",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://writesonic.com/chat",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "chatsonic",
+        "name": "ChatSonic",
+        "label": "writing",
+        "url": "https://writesonic.com/chat"
+      }
+    ]
+  },
+  {
+    "id": "cherry-studio",
+    "name": "Cherry Studio",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://cherryai.com/",
+    "repositories": [
+      "CherryHQ/cherry-studio"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cherry-studio",
+        "name": "Cherry Studio",
+        "label": "agents",
+        "url": "https://cherryai.com/"
+      }
+    ]
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "type": "service",
+    "category": "text",
+    "rule": "prototype",
+    "capabilities": [
+      {
+        "capability": "document_analysis",
+        "source": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "status": "candidate",
+    "url": "https://claude.ai",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "claude",
+        "name": "Claude",
+        "label": "text",
+        "vendor": "Anthropic"
+      },
+      {
+        "source": "bible",
+        "key": "claude",
+        "name": "Claude",
+        "label": "writing",
+        "url": "https://claude.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "claude",
+        "name": "Claude",
+        "label": "large-language-models",
+        "sub": "general-purpose-llms",
+        "url": "https://anthropic.com/claude"
+      }
+    ]
+  },
+  {
+    "id": "clean-paste-ai",
+    "name": "Clean Paste AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cleanpasteai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "clean-paste-ai",
+        "name": "Clean Paste AI",
+        "label": "writing",
+        "url": "https://cleanpasteai.com/"
+      }
+    ]
+  },
+  {
+    "id": "cluely",
+    "name": "Cluely",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cluely.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cluely",
+        "name": "Cluely",
+        "label": "writing",
+        "url": "https://cluely.com/"
+      }
+    ]
+  },
+  {
+    "id": "compose-ai",
+    "name": "Compose AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://compose.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "compose-ai",
+        "name": "Compose AI",
+        "label": "writing",
+        "url": "https://compose.ai/"
+      }
+    ]
+  },
+  {
+    "id": "cookbook-ai",
+    "name": "Cookbook AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://cookbookai.io",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "cookbook-ai",
+        "name": "Cookbook AI",
+        "label": "writing",
+        "url": "https://cookbookai.io"
+      }
+    ]
+  },
+  {
+    "id": "copy-ai",
+    "name": "Copy.ai",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.copy.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "copy-ai",
+        "name": "Copy.ai",
+        "label": "writing",
+        "url": "https://www.copy.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "copy-ai",
+        "name": "Copy.ai",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://www.copy.ai/"
+      }
+    ]
+  },
+  {
+    "id": "copysmith",
+    "name": "Copysmith",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://copysmith.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "copysmith",
+        "name": "Copysmith",
+        "label": "writing",
+        "url": "https://copysmith.ai/"
+      }
+    ]
+  },
+  {
+    "id": "deepl",
+    "name": "DeepL",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.deepl.com/translator",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "deepl",
+        "name": "DeepL",
+        "label": "communication-and-writing",
+        "sub": "translation-and-localization",
+        "url": "https://www.deepl.com/translator"
+      }
+    ]
+  },
+  {
+    "id": "deepl-write",
+    "name": "DeepL Write",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.deepl.com/write",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "deepl-write",
+        "name": "DeepL Write",
+        "label": "writing",
+        "url": "https://www.deepl.com/write"
+      }
+    ]
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "type": null,
+    "category": "text",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://chat.deepseek.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "deepseek",
+        "name": "DeepSeek",
+        "label": "text",
+        "vendor": "DeepSeek"
+      },
+      {
+        "source": "bible",
+        "key": "deepseek",
+        "name": "DeepSeek",
+        "label": "coding",
+        "url": "https://deepseek.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "deepseek",
+        "name": "DeepSeek",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://deepseek.com/"
+      }
+    ]
+  },
+  {
+    "id": "descriptra",
+    "name": "Descriptra",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://descriptra.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "descriptra",
+        "name": "Descriptra",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://descriptra.com/"
+      }
+    ]
+  },
+  {
+    "id": "doubao",
+    "name": "Doubao",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://www.doubao.com/chat",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "doubao",
+        "name": "Doubao",
+        "label": "agents",
+        "url": "https://www.doubao.com/chat"
+      }
+    ]
+  },
+  {
+    "id": "dropslop",
+    "name": "DropSlop",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://dropslop.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "dropslop",
+        "name": "DropSlop",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://dropslop.ai/"
+      }
+    ]
+  },
+  {
+    "id": "earndraft",
+    "name": "EarnDraft",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.earndraft.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "earndraft",
+        "name": "EarnDraft",
+        "label": "writing",
+        "url": "https://www.earndraft.com/"
+      }
+    ]
+  },
+  {
+    "id": "easychat-ai",
+    "name": "EasyChat AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://easychat-ai.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "easychat-ai",
+        "name": "EasyChat AI",
+        "label": "writing",
+        "url": "https://easychat-ai.app/"
+      }
+    ]
+  },
+  {
+    "id": "editgpt",
+    "name": "editGPT",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://editgpt.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "editgpt",
+        "name": "editGPT",
+        "label": "writing",
+        "url": "https://editgpt.app/"
+      }
+    ]
+  },
+  {
+    "id": "elephas",
+    "name": "Elephas",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://elephas.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "elephas",
+        "name": "Elephas",
+        "label": "writing",
+        "url": "https://elephas.app/"
+      }
+    ]
+  },
+  {
+    "id": "emailtriager",
+    "name": "EmailTriager",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://emailtriager.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "emailtriager",
+        "name": "EmailTriager",
+        "label": "writing",
+        "url": "https://emailtriager.com/"
+      }
+    ]
+  },
+  {
+    "id": "enhance-dating",
+    "name": "Enhance.Dating",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://enhance.dating/en/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "enhance-dating",
+        "name": "Enhance.Dating",
+        "label": "writing",
+        "url": "https://enhance.dating/en/"
+      }
+    ]
+  },
+  {
+    "id": "ernie-bot",
+    "name": "Ernie Bot",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://yiyan.baidu.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "ernie-bot",
+        "name": "Ernie Bot",
+        "label": "agents",
+        "url": "https://yiyan.baidu.com/"
+      }
+    ]
+  },
+  {
+    "id": "flowgpt",
+    "name": "FlowGPT",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://flowgpt.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "flowgpt",
+        "name": "FlowGPT",
+        "label": "writing",
+        "url": "https://flowgpt.com/"
+      }
+    ]
+  },
+  {
+    "id": "frase",
+    "name": "Frase",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.frase.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "frase",
+        "name": "Frase",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://www.frase.io/"
+      }
+    ]
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "type": "service",
+    "category": "text",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://gemini.google.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "gemini",
+        "name": "Gemini",
+        "label": "text",
+        "vendor": "Google DeepMind"
+      },
+      {
+        "source": "bible",
+        "key": "gemini",
+        "name": "Gemini",
+        "label": "writing",
+        "url": "https://gemini.google.com/"
+      },
+      {
+        "source": "bible",
+        "key": "gemini-advanced",
+        "name": "Gemini Advanced",
+        "label": "writing",
+        "url": "https://gemini.google.com"
+      },
+      {
+        "source": "awesome",
+        "key": "gemini",
+        "name": "Gemini",
+        "label": "large-language-models",
+        "sub": "general-purpose-llms",
+        "url": "https://deepmind.google/gemini/"
+      }
+    ]
+  },
+  {
+    "id": "gg-translator",
+    "name": "GG Translator",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://ggtranslator.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gg-translator",
+        "name": "GG Translator",
+        "label": "writing",
+        "url": "https://ggtranslator.com"
+      }
+    ]
+  },
+  {
+    "id": "gist-ai",
+    "name": "Gist AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gistai.tech/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gist-ai",
+        "name": "Gist AI",
+        "label": "writing",
+        "url": "https://gistai.tech/"
+      }
+    ]
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://translate.google.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "google-translate",
+        "name": "Google Translate",
+        "label": "communication-and-writing",
+        "sub": "translation-and-localization",
+        "url": "https://translate.google.com/"
+      }
+    ]
+  },
+  {
+    "id": "gpt-for-gmail",
+    "name": "GPT for Gmail",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://workspace.google.com/marketplace/app/gpt_for_gmail_ai_email_assistant_gemini/899305976589",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gpt-for-gmail",
+        "name": "GPT for Gmail",
+        "label": "writing",
+        "url": "https://workspace.google.com/marketplace/app/gpt_for_gmail_ai_email_assistant_gemini/899305976589"
+      }
+    ]
+  },
+  {
+    "id": "gptlocalhost",
+    "name": "GPTLocalhost",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gptlocalhost.com/demo",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gptlocalhost",
+        "name": "GPTLocalhost",
+        "label": "writing",
+        "url": "https://gptlocalhost.com/demo"
+      }
+    ]
+  },
+  {
+    "id": "gradgpt",
+    "name": "GradGPT",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gradgpt.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "gradgpt",
+        "name": "GradGPT",
+        "label": "writing",
+        "url": "https://gradgpt.com/"
+      }
+    ]
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.grammarly.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "grammarly",
+        "name": "Grammarly",
+        "label": "writing",
+        "url": "https://www.grammarly.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "grammarly",
+        "name": "Grammarly",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://www.grammarly.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "type": null,
+    "category": "text",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://grok.x.ai/",
+    "flags": [
+      "request_failed",
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "grok",
+        "name": "Grok",
+        "label": "text",
+        "vendor": "xAI"
+      },
+      {
+        "source": "bible",
+        "key": "grok",
+        "name": "Grok",
+        "label": "writing",
+        "url": "https://grok.x.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "grok",
+        "name": "Grok",
+        "label": "large-language-models",
+        "sub": "general-purpose-llms",
+        "url": "https://x.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hello-history",
+    "name": "Hello History",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hellohistory.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hello-history",
+        "name": "Hello History",
+        "label": "writing",
+        "url": "https://hellohistory.ai/"
+      }
+    ]
+  },
+  {
+    "id": "hemingway-editor",
+    "name": "Hemingway Editor",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hemingwayapp.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "hemingway-editor",
+        "name": "Hemingway Editor",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://hemingwayapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "huntr-ai-resume-builder",
+    "name": "Huntr AI Resume Builder",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://huntr.co/product/ai-resume-builder",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "huntr-ai-resume-builder",
+        "name": "Huntr AI Resume Builder",
+        "label": "writing",
+        "url": "https://huntr.co/product/ai-resume-builder"
+      }
+    ]
+  },
+  {
+    "id": "hypercritica",
+    "name": "Hypercritica",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hypercritica.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "hypercritica",
+        "name": "Hypercritica",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://hypercritica.com/"
+      }
+    ]
+  },
+  {
+    "id": "hyperwrite",
+    "name": "HyperWrite",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hyperwriteai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hyperwrite",
+        "name": "HyperWrite",
+        "label": "writing",
+        "url": "https://hyperwriteai.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "hyperwrite",
+        "name": "Hyperwrite",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://hyperwriteai.com/"
+      }
+    ]
+  },
+  {
+    "id": "hypotenuse-ai",
+    "name": "Hypotenuse AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://hypotenuse.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "hypotenuse-ai",
+        "name": "Hypotenuse AI",
+        "label": "writing",
+        "url": "https://hypotenuse.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "hypotenuse-ai",
+        "name": "Hypotenuse AI",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://hypotenuse.ai/"
+      }
+    ]
+  },
+  {
+    "id": "inkos",
+    "name": "InkOS",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://github.com/Narcooo/inkos",
+    "repositories": [
+      "Narcooo/inkos",
+      "narcooo/inkos"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "inkos",
+        "name": "InkOS",
+        "label": "writing",
+        "url": "https://github.com/Narcooo/inkos"
+      }
+    ]
+  },
+  {
+    "id": "intellibar",
+    "name": "IntelliBar",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://intellibar.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "intellibar",
+        "name": "IntelliBar",
+        "label": "writing",
+        "url": "https://intellibar.app/"
+      }
+    ]
+  },
+  {
+    "id": "jacquard",
+    "name": "Jacquard (formerly Phrasee)",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.jacquard.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "jacquard",
+        "name": "Jacquard (formerly Phrasee)",
+        "label": "writing",
+        "url": "https://www.jacquard.com/"
+      }
+    ]
+  },
+  {
+    "id": "jan",
+    "name": "Jan",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://jan.ai/",
+    "repositories": [
+      "janhq/jan"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "jan",
+        "name": "Jan",
+        "label": "writing",
+        "url": "https://jan.ai/"
+      }
+    ]
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.jasper.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "jasper",
+        "name": "Jasper",
+        "label": "writing",
+        "url": "https://www.jasper.ai"
+      },
+      {
+        "source": "awesome",
+        "key": "jasper-art",
+        "name": "Jasper Art",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.jasper.ai/art"
+      },
+      {
+        "source": "awesome",
+        "key": "jasper",
+        "name": "Jasper",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://www.jasper.ai/"
+      }
+    ]
+  },
+  {
+    "id": "jetwriter-ai",
+    "name": "Jetwriter AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://jetwriter.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "jetwriter-ai",
+        "name": "Jetwriter AI",
+        "label": "writing",
+        "url": "https://jetwriter.ai/"
+      }
+    ]
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://kimi.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "kimi",
+        "name": "Kimi",
+        "label": "writing",
+        "url": "https://kimi.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "kimi",
+        "name": "Kimi",
+        "label": "large-language-models",
+        "sub": "open-source-llms",
+        "url": "https://moonshot.cn/"
+      }
+    ]
+  },
+  {
+    "id": "kissable",
+    "name": "Kissable",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://kissable.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "kissable",
+        "name": "Kissable",
+        "label": "gaming-and-entertainment",
+        "sub": "entertainment-and-media",
+        "url": "https://kissable.app/"
+      }
+    ]
+  },
+  {
+    "id": "koala-writer",
+    "name": "Koala Writer",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://koala.sh/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "koala-writer",
+        "name": "Koala Writer",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://koala.sh/"
+      }
+    ]
+  },
+  {
+    "id": "landing-page-grader",
+    "name": "Landing Page Grader",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://1h-money-store.vercel.app/grader",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "landing-page-grader",
+        "name": "Landing Page Grader",
+        "label": "writing",
+        "url": "https://1h-money-store.vercel.app/grader"
+      }
+    ]
+  },
+  {
+    "id": "langmagic",
+    "name": "LangMagic",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://easytolearn.io/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "langmagic",
+        "name": "LangMagic",
+        "label": "writing",
+        "url": "https://easytolearn.io/"
+      }
+    ]
+  },
+  {
+    "id": "latitude-ai",
+    "name": "Latitude AI",
+    "type": "platform",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://latitude.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "latitude-ai",
+        "name": "Latitude AI",
+        "label": "gaming-and-entertainment",
+        "sub": "game-development",
+        "url": "https://latitude.io/"
+      }
+    ]
+  },
+  {
+    "id": "lavender",
+    "name": "Lavender",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lavender.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lavender",
+        "name": "Lavender",
+        "label": "writing",
+        "url": "https://lavender.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "lavender",
+        "name": "Lavender",
+        "label": "business-and-marketing",
+        "sub": "marketing-and-sales",
+        "url": "https://www.lavender.ai/"
+      }
+    ]
+  },
+  {
+    "id": "lechat",
+    "name": "Le Chat",
+    "type": null,
+    "category": "text",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://chat.mistral.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "lechat",
+        "name": "Le Chat",
+        "label": "text",
+        "vendor": "Mistral AI"
+      },
+      {
+        "source": "bible",
+        "key": "le-chat",
+        "name": "Le Chat",
+        "label": "writing",
+        "url": "https://chat.mistral.ai/"
+      }
+    ]
+  },
+  {
+    "id": "lex",
+    "name": "Lex",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://lex.page/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "lex",
+        "name": "Lex",
+        "label": "writing",
+        "url": "https://lex.page/"
+      },
+      {
+        "source": "awesome",
+        "key": "lex",
+        "name": "Lex",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://lex.page/"
+      }
+    ]
+  },
+  {
+    "id": "librechat",
+    "name": "LibreChat",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://librechat.ai/",
+    "repositories": [
+      "danny-avila/LibreChat"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "librechat",
+        "name": "LibreChat",
+        "label": "writing",
+        "url": "https://librechat.ai/"
+      }
+    ]
+  },
+  {
+    "id": "linguee",
+    "name": "Linguee",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.linguee.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "linguee",
+        "name": "Linguee",
+        "label": "communication-and-writing",
+        "sub": "translation-and-localization",
+        "url": "https://www.linguee.com/"
+      }
+    ]
+  },
+  {
+    "id": "logicballs",
+    "name": "LogicBalls",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://logicballs.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "logicballs",
+        "name": "LogicBalls",
+        "label": "writing",
+        "url": "https://logicballs.com/"
+      }
+    ]
+  },
+  {
+    "id": "macgpt",
+    "name": "MacGPT",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://macgpt.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "macgpt",
+        "name": "MacGPT",
+        "label": "writing",
+        "url": "https://macgpt.com/"
+      }
+    ]
+  },
+  {
+    "id": "magic-potion",
+    "name": "Magic Potion",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://magicpotion.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "magic-potion",
+        "name": "Magic Potion",
+        "label": "writing",
+        "url": "https://magicpotion.app/"
+      }
+    ]
+  },
+  {
+    "id": "mangatranslate",
+    "name": "MangaTranslate",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.mangatranslate.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "mangatranslate",
+        "name": "MangaTranslate",
+        "label": "communication-and-writing",
+        "sub": "translation-and-localization",
+        "url": "https://www.mangatranslate.com/"
+      }
+    ]
+  },
+  {
+    "id": "mathos-ai",
+    "name": "Mathos AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mathgptpro.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "mathos-ai",
+        "name": "Mathos AI",
+        "label": "writing",
+        "url": "https://mathgptpro.com/"
+      }
+    ]
+  },
+  {
+    "id": "merlin-ai",
+    "name": "Merlin AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.getmerlin.in/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "merlin-ai",
+        "name": "Merlin AI",
+        "label": "writing",
+        "url": "https://www.getmerlin.in/"
+      }
+    ]
+  },
+  {
+    "id": "meta-ai",
+    "name": "Meta AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://meta.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "meta-ai",
+        "name": "Meta AI",
+        "label": "writing",
+        "url": "https://meta.ai/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-translator",
+    "name": "Microsoft Translator",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.microsoft.com/en-us/translator/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "microsoft-translator",
+        "name": "Microsoft Translator",
+        "label": "communication-and-writing",
+        "sub": "translation-and-localization",
+        "url": "https://www.microsoft.com/en-us/translator/"
+      }
+    ]
+  },
+  {
+    "id": "moonbeam",
+    "name": "Moonbeam",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://gomoonbeam.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "moonbeam",
+        "name": "Moonbeam",
+        "label": "writing",
+        "url": "https://gomoonbeam.com/"
+      }
+    ]
+  },
+  {
+    "id": "mscopilot",
+    "name": "Microsoft Copilot",
+    "type": null,
+    "category": "text",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://copilot.microsoft.com",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "mscopilot",
+        "name": "Microsoft Copilot",
+        "label": "text",
+        "vendor": "Microsoft"
+      },
+      {
+        "source": "bible",
+        "key": "microsoft-copilot",
+        "name": "Microsoft Copilot",
+        "label": "writing",
+        "url": "https://copilot.microsoft.com"
+      },
+      {
+        "source": "awesome",
+        "key": "bing-chat",
+        "name": "Bing Chat",
+        "label": "ai-search-and-research",
+        "sub": "ai-powered-search-engines",
+        "url": "https://www.microsoft.com/en-us/edge/features/bing-chat"
+      }
+    ]
+  },
+  {
+    "id": "msty",
+    "name": "Msty",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://msty.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "msty",
+        "name": "Msty",
+        "label": "writing",
+        "url": "https://msty.ai/"
+      }
+    ]
+  },
+  {
+    "id": "multi-upload-tool",
+    "name": "Multi Upload Tool",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://multi-upload-tool.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "multi-upload-tool",
+        "name": "Multi Upload Tool",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://multi-upload-tool.com/"
+      }
+    ]
+  },
+  {
+    "id": "nexus-ai",
+    "name": "Nexus AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://mynexusai.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nexus-ai",
+        "name": "Nexus AI",
+        "label": "writing",
+        "url": "https://mynexusai.com/"
+      }
+    ]
+  },
+  {
+    "id": "novelai",
+    "name": "NovelAI",
+    "type": "platform",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://novelai.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "novelai",
+        "name": "NovelAI",
+        "label": "gaming-and-entertainment",
+        "sub": "entertainment-and-media",
+        "url": "https://novelai.net/"
+      }
+    ]
+  },
+  {
+    "id": "novelcrafter",
+    "name": "NovelCrafter",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.novelcrafter.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "novelcrafter",
+        "name": "NovelCrafter",
+        "label": "writing",
+        "url": "https://www.novelcrafter.com/"
+      }
+    ]
+  },
+  {
+    "id": "nudge-ai",
+    "name": "Nudge AI",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://getnudgeai.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nudge-ai",
+        "name": "Nudge AI",
+        "label": "writing",
+        "url": "https://getnudgeai.com/"
+      }
+    ]
+  },
+  {
+    "id": "nyamuru-manga-name-studio",
+    "name": "Nyamuru Manga Name Studio",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sa-san10.github.io/nyamuru-manga-name-studio/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "nyamuru-manga-name-studio",
+        "name": "Nyamuru Manga Name Studio",
+        "label": "writing",
+        "url": "https://sa-san10.github.io/nyamuru-manga-name-studio/"
+      }
+    ]
+  },
+  {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "type": "platform",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://openwebui.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "open-webui",
+        "name": "Open WebUI",
+        "label": "agents",
+        "url": "https://openwebui.com/"
+      }
+    ]
+  },
+  {
+    "id": "palettebrain",
+    "name": "PaletteBrain",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://palettebrain.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "palettebrain",
+        "name": "PaletteBrain",
+        "label": "writing",
+        "url": "https://palettebrain.com/"
+      }
+    ]
+  },
+  {
+    "id": "persuva",
+    "name": "Persuva",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://persuva.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "persuva",
+        "name": "Persuva",
+        "label": "writing",
+        "url": "https://persuva.ai/"
+      }
+    ]
+  },
+  {
+    "id": "podify",
+    "name": "Podify",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://podify.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "podify",
+        "name": "Podify",
+        "label": "writing",
+        "url": "https://podify.io/"
+      }
+    ]
+  },
+  {
+    "id": "poe",
+    "name": "Poe",
+    "type": "aggregator",
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://poe.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "poe",
+        "name": "Poe",
+        "label": "writing",
+        "url": "https://poe.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "poe",
+        "name": "Poe",
+        "label": "large-language-models",
+        "sub": "llm-tools-and-frameworks",
+        "url": "https://poe.com/"
+      }
+    ]
+  },
+  {
+    "id": "postwise",
+    "name": "Postwise",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://postwise.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "postwise",
+        "name": "Postwise",
+        "label": "writing",
+        "url": "https://postwise.ai/"
+      }
+    ]
+  },
+  {
+    "id": "presspulse-ai",
+    "name": "PressPulse AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://presspulse.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "presspulse-ai",
+        "name": "PressPulse AI",
+        "label": "writing",
+        "url": "https://presspulse.ai/"
+      }
+    ]
+  },
+  {
+    "id": "promptbase",
+    "name": "PromptBase",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://promptbase.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "promptbase",
+        "name": "PromptBase",
+        "label": "writing",
+        "url": "https://promptbase.com/"
+      }
+    ]
+  },
+  {
+    "id": "prompteams",
+    "name": "Prompteams",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://prompteams.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "prompteams",
+        "name": "Prompteams",
+        "label": "writing",
+        "url": "https://prompteams.com/"
+      }
+    ]
+  },
+  {
+    "id": "prompthub",
+    "name": "PromptHub",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://prompthub.us/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "prompthub",
+        "name": "PromptHub",
+        "label": "writing",
+        "url": "https://prompthub.us/"
+      }
+    ]
+  },
+  {
+    "id": "promptperfect",
+    "name": "PromptPerfect",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://promptperfect.jina.ai/prompts",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "promptperfect",
+        "name": "PromptPerfect",
+        "label": "writing",
+        "url": "https://promptperfect.jina.ai/prompts"
+      }
+    ]
+  },
+  {
+    "id": "propi",
+    "name": "Propi",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.propi.pro",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "propi",
+        "name": "Propi",
+        "label": "writing",
+        "url": "https://www.propi.pro"
+      }
+    ]
+  },
+  {
+    "id": "prowritingaid",
+    "name": "ProWritingAid",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://prowritingaid.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "prowritingaid",
+        "name": "ProWritingAid",
+        "label": "writing",
+        "url": "https://prowritingaid.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "prowritingaid",
+        "name": "ProWritingAid",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://prowritingaid.com/"
+      }
+    ]
+  },
+  {
+    "id": "pulsepost",
+    "name": "PulsePost",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pulsepost.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pulsepost",
+        "name": "PulsePost",
+        "label": "writing",
+        "url": "https://pulsepost.io/"
+      }
+    ]
+  },
+  {
+    "id": "pygpt",
+    "name": "PyGPT",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://pygpt.net/",
+    "repositories": [
+      "szczyglis-dev/py-gpt"
+    ],
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "pygpt",
+        "name": "PyGPT",
+        "label": "writing",
+        "url": "https://pygpt.net/"
+      }
+    ]
+  },
+  {
+    "id": "quickcreator",
+    "name": "QuickCreator",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://quickcreator.io/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "quickcreator",
+        "name": "QuickCreator",
+        "label": "writing",
+        "url": "https://quickcreator.io/"
+      }
+    ]
+  },
+  {
+    "id": "quillbot",
+    "name": "QuillBot",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://quillbot.com/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "quillbot",
+        "name": "QuillBot",
+        "label": "writing",
+        "url": "https://quillbot.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "quillbot",
+        "name": "QuillBot",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://quillbot.com/"
+      }
+    ]
+  },
+  {
+    "id": "qurate",
+    "name": "Qurate",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://qurate.appcradle.net/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "qurate",
+        "name": "Qurate",
+        "label": "writing",
+        "url": "https://qurate.appcradle.net/"
+      }
+    ]
+  },
+  {
+    "id": "qwen",
+    "name": "Qwen Chat",
+    "type": null,
+    "category": "text",
+    "rule": "prototype",
+    "status": "candidate",
+    "url": "https://chat.qwen.ai/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "base",
+        "key": "qwen",
+        "name": "Qwen",
+        "label": "text",
+        "vendor": "Alibaba"
+      },
+      {
+        "source": "bible",
+        "key": "qwen-chat",
+        "name": "Qwen Chat",
+        "label": "writing",
+        "url": "https://chat.qwen.ai/"
+      }
+    ]
+  },
+  {
+    "id": "rapidtextai",
+    "name": "RapidTextAI",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rapidtextai.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rapidtextai",
+        "name": "RapidTextAI",
+        "label": "writing",
+        "url": "https://rapidtextai.com/"
+      }
+    ]
+  },
+  {
+    "id": "replika",
+    "name": "Replika",
+    "type": null,
+    "category": "text",
+    "rule": "curated",
+    "status": "candidate",
+    "url": "https://replika.ai/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "replika",
+        "name": "Replika",
+        "label": "gaming-and-entertainment",
+        "sub": "entertainment-and-media",
+        "url": "https://replika.ai/"
+      }
+    ]
+  },
+  {
+    "id": "resumedive",
+    "name": "ResumeDive",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://resumedive.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "resumedive",
+        "name": "ResumeDive",
+        "label": "writing",
+        "url": "https://resumedive.com/"
+      }
+    ]
+  },
+  {
+    "id": "reverso",
+    "name": "Reverso",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.reverso.net/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "reverso",
+        "name": "Reverso",
+        "label": "communication-and-writing",
+        "sub": "translation-and-localization",
+        "url": "https://www.reverso.net/"
+      }
+    ]
+  },
+  {
+    "id": "rytr",
+    "name": "Rytr",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://rytr.me/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "rytr",
+        "name": "Rytr",
+        "label": "writing",
+        "url": "https://rytr.me/"
+      },
+      {
+        "source": "awesome",
+        "key": "rytr",
+        "name": "Rytr",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://rytr.me/"
+      }
+    ]
+  },
+  {
+    "id": "screensnap-ai",
+    "name": "ScreenSnapAI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://screensnap.ai/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "screensnap-ai",
+        "name": "ScreenSnapAI",
+        "label": "writing",
+        "url": "https://screensnap.ai/"
+      }
+    ]
+  },
+  {
+    "id": "seventh-sense",
+    "name": "Seventh Sense",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://theseventhsense.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "seventh-sense",
+        "name": "Seventh Sense",
+        "label": "writing",
+        "url": "https://theseventhsense.com/"
+      }
+    ]
+  },
+  {
+    "id": "shyeditor",
+    "name": "ShyEditor",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://shyeditor.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "shyeditor",
+        "name": "ShyEditor",
+        "label": "writing",
+        "url": "https://shyeditor.com/"
+      }
+    ]
+  },
+  {
+    "id": "sillytavern",
+    "name": "SillyTavern",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://sillytavern.app/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sillytavern",
+        "name": "SillyTavern",
+        "label": "writing",
+        "url": "https://sillytavern.app/"
+      }
+    ]
+  },
+  {
+    "id": "smmry",
+    "name": "SMMRY",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://smmry.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "smmry",
+        "name": "SMMRY",
+        "label": "writing",
+        "url": "https://smmry.com/"
+      }
+    ]
+  },
+  {
+    "id": "socialbu",
+    "name": "SocialBu",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://socialbu.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "socialbu",
+        "name": "SocialBu",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://socialbu.com/"
+      }
+    ]
+  },
+  {
+    "id": "socialsonic",
+    "name": "Socialsonic",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://socialsonic.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "socialsonic",
+        "name": "Socialsonic",
+        "label": "writing",
+        "url": "https://socialsonic.com/"
+      }
+    ]
+  },
+  {
+    "id": "spell",
+    "name": "Spell",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://spellapp.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "spell",
+        "name": "Spell",
+        "label": "writing",
+        "url": "https://spellapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "sudowrite",
+    "name": "Sudowrite",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://www.sudowrite.com",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "sudowrite",
+        "name": "Sudowrite",
+        "label": "writing",
+        "url": "https://www.sudowrite.com"
+      },
+      {
+        "source": "awesome",
+        "key": "sudowrite",
+        "name": "Sudowrite",
+        "label": "communication-and-writing",
+        "sub": "content-creation",
+        "url": "https://www.sudowrite.com/"
+      }
+    ]
+  },
+  {
+    "id": "surfer-seo",
+    "name": "Surfer SEO",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://surferseo.com/",
+    "flags": [
+      "host_changed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "surfer-seo",
+        "name": "Surfer SEO",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://surferseo.com/"
+      }
+    ]
+  },
+  {
+    "id": "taplio",
+    "name": "Taplio",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://taplio.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "taplio",
+        "name": "Taplio",
+        "label": "writing",
+        "url": "https://taplio.com/"
+      }
+    ]
+  },
+  {
+    "id": "telborg",
+    "name": "Telborg",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://telborg.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "telborg",
+        "name": "Telborg",
+        "label": "writing",
+        "url": "https://telborg.com/"
+      }
+    ]
+  },
+  {
+    "id": "transept",
+    "name": "Transept",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://transept.ai",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "transept",
+        "name": "Transept",
+        "label": "writing",
+        "url": "https://transept.ai"
+      }
+    ]
+  },
+  {
+    "id": "type-ai",
+    "name": "Type.ai",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://type.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "type-ai",
+        "name": "Type.ai",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://type.ai/"
+      }
+    ]
+  },
+  {
+    "id": "typingmind",
+    "name": "TypingMind",
+    "type": "aggregator",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://typingmind.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "typingmind",
+        "name": "TypingMind",
+        "label": "writing",
+        "url": "https://typingmind.com/"
+      }
+    ]
+  },
+  {
+    "id": "weddingspeech",
+    "name": "WeddingSpeech",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://weddingspeech.xyz/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "weddingspeech",
+        "name": "WeddingSpeech",
+        "label": "writing",
+        "url": "https://weddingspeech.xyz/"
+      }
+    ]
+  },
+  {
+    "id": "wordtune",
+    "name": "Wordtune",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://wordtune.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "wordtune",
+        "name": "Wordtune",
+        "label": "writing",
+        "url": "https://wordtune.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "wordtune",
+        "name": "Wordtune",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://www.wordtune.com/"
+      }
+    ]
+  },
+  {
+    "id": "writemage",
+    "name": "WriteMage",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://writemage.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "writemage",
+        "name": "WriteMage",
+        "label": "writing",
+        "url": "https://writemage.com/"
+      }
+    ]
+  },
+  {
+    "id": "writer",
+    "name": "Writer",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://writer.com/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "writer",
+        "name": "Writer",
+        "label": "writing",
+        "url": "https://writer.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "writer",
+        "name": "Writer",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://writer.com/"
+      }
+    ]
+  },
+  {
+    "id": "writesonic",
+    "name": "Writesonic",
+    "type": "platform",
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://writesonic.com",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "writesonic",
+        "name": "Writesonic",
+        "label": "writing",
+        "url": "https://writesonic.com"
+      },
+      {
+        "source": "awesome",
+        "key": "writesonic",
+        "name": "Writesonic",
+        "label": "communication-and-writing",
+        "sub": "writing-assistants",
+        "url": "https://writesonic.com/"
+      }
+    ]
+  },
+  {
+    "id": "writingmate-ai",
+    "name": "WritingMate.ai",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chromewebstore.google.com/detail/writingmateai-1-chatgpt-a/iihamopomflffiecicbgelncanmfionp",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "writingmate-ai",
+        "name": "WritingMate.ai",
+        "label": "writing",
+        "url": "https://chromewebstore.google.com/detail/writingmateai-1-chatgpt-a/iihamopomflffiecicbgelncanmfionp"
+      }
+    ]
+  },
+  {
+    "id": "yomu-ai",
+    "name": "Yomu AI",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://yomu.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "yomu-ai",
+        "name": "Yomu AI",
+        "label": "writing",
+        "url": "https://yomu.ai/"
+      }
+    ]
+  },
+  {
+    "id": "z-ai-chat",
+    "name": "Z.ai",
+    "type": null,
+    "category": "text",
+    "rule": "inferred",
+    "status": "candidate",
+    "url": "https://chat.z.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "bible",
+        "key": "z-ai-chat",
+        "name": "Z.ai",
+        "label": "writing",
+        "url": "https://chat.z.ai/"
+      }
+    ]
+  }
+]
