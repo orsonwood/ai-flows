@@ -471,6 +471,12 @@
     ],
     "capabilities": [
       {
+        "capability": "ai_diagram",
+        "source": "https://github.com/DayuanJiang/next-ai-draw-io",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
         "capability": "diagram",
         "source": "https://next-ai-drawio.jiang.jp/en/about",
         "checkedAt": "2026-12-27",
@@ -481,7 +487,7 @@
       "role": "handoff",
       "decision": "related",
       "output": "Редактируемая схема draw.io",
-      "controls": "Текст, изображение или PDF превращаются в диаграмму. Есть история изменений.",
+      "controls": "ИИ формирует схему по запросу и правит выбранные элементы диаграммы. Текст, изображение или PDF превращаются в диаграмму. Есть история изменений.",
       "handoff": "Передача файла draw.io и подключение через MCP.",
       "access": "Демо с лимитами, собственный ключ или самостоятельная установка.",
       "limits": "Для этого этапа нужен файл диаграммы. Согласовать обработку входных данных у поставщика модели.",
@@ -489,7 +495,8 @@
         "features": "https://next-ai-drawio.jiang.jp/en/about",
         "plans": "https://next-ai-drawio.jiang.jp/en/about",
         "terms": "https://github.com/DayuanJiang/next-ai-draw-io",
-        "news": "https://github.com/DayuanJiang/next-ai-draw-io"
+        "news": "https://github.com/DayuanJiang/next-ai-draw-io",
+        "ai": "https://github.com/DayuanJiang/next-ai-draw-io"
       },
       "checkedAt": "2026-12-27"
     },

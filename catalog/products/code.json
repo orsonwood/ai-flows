@@ -536,6 +536,12 @@
     ],
     "capabilities": [
       {
+        "capability": "ai_app",
+        "source": "https://docs.animaapp.com/docs/chat-input-and-prompting",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
         "capability": "ui_code",
         "source": "https://www.animaapp.com/",
         "checkedAt": "2026-12-27",
@@ -552,7 +558,7 @@
       "role": "handoff",
       "decision": "related",
       "output": "Код из готового дизайна",
-      "controls": "Преобразует макет из Figma в код. Подходит для этапа реализации.",
+      "controls": "Чат принимает текст, скриншоты или макет и предлагает интерфейс в коде. Преобразует макет из Figma в код. Подходит для этапа реализации.",
       "handoff": "Заявлены React и HTML, работа через плагин и API.",
       "access": "Плагин и веб. Есть бесплатные генерации с лимитами.",
       "limits": "Разделять генерацию кода и автономный выпуск приложения.",
@@ -561,7 +567,8 @@
         "plans": "https://www.animaapp.com/pricing/",
         "terms": "https://www.animaapp.com/tos/TOS.pdf",
         "privacy": "https://docs.animaapp.com/docs/training-data-and-privacy",
-        "news": "https://www.animaapp.com/changelog"
+        "news": "https://www.animaapp.com/changelog",
+        "ai": "https://docs.animaapp.com/docs/chat-input-and-prompting"
       },
       "checkedAt": "2026-12-27"
     },
@@ -1197,6 +1204,12 @@
     ],
     "capabilities": [
       {
+        "capability": "ai_app",
+        "source": "https://bubble.io/ai-app-builder",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
         "capability": "app_builder",
         "source": "https://bubble.io/",
         "checkedAt": "2026-12-27",
@@ -1213,7 +1226,7 @@
       "role": "handoff",
       "decision": "related",
       "output": "Работающее веб- или мобильное приложение",
-      "controls": "Визуальный редактор объединяет интерфейс и логику приложения.",
+      "controls": "Встроенный генератор создаёт заготовку приложения по описанию. Визуальный редактор объединяет интерфейс и логику приложения.",
       "handoff": "Публикация приложения на платформе Bubble.",
       "access": "Веб. Разработка доступна бесплатно, запуск на платном плане.",
       "limits": "Для сметы требуется профиль нагрузки и способ запуска.",
@@ -1223,7 +1236,8 @@
         "terms": "https://bubble.io/terms",
         "privacy": "https://bubble.io/privacy",
         "news": "https://bubble.io/releases",
-        "statusPage": "https://status.bubble.io/"
+        "statusPage": "https://status.bubble.io/",
+        "ai": "https://bubble.io/ai-app-builder"
       },
       "checkedAt": "2026-12-27"
     },

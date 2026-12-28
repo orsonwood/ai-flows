@@ -1,11 +1,92 @@
 [
   {
+    "id": "adcreative",
+    "name": "AdCreative.ai",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_ads",
+        "source": "https://www.adcreative.ai/ai-product-ads-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ad_variants",
+        "source": "https://www.adcreative.ai/ai-product-ads-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_ads",
+      "decision": "core",
+      "output": "Серия рекламных макетов товара",
+      "controls": "ИИ компонует рекламные материалы с изображениями товара и оформлением бренда. Можно подготовить варианты для разных форматов.",
+      "handoff": "Отбор и скачивание макетов для дальнейшего размещения. Доступ к рекламному кабинету не предполагается.",
+      "access": "Веб. Пробный период, далее подписка. Сверять лимиты брендов, кредитов и скачиваний.",
+      "limits": "Прогноз поставщика не измеряет продажи пользователя. Согласовать материалы и права до размещения.",
+      "sources": {
+        "features": "https://www.adcreative.ai/ai-product-ads-generator",
+        "plans": "https://www.adcreative.ai/",
+        "terms": "https://www.adcreative.ai/legal/en/terms-of-service-for-online-subscribers",
+        "privacy": "https://www.adcreative.ai/privacy-policy",
+        "ai": "https://www.adcreative.ai/ai-product-ads-generator"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.adcreative.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "adcreative",
+        "name": "AdCreative.ai",
+        "label": "graphic_design",
+        "url": "https://www.adcreative.ai/"
+      }
+    ]
+  },
+  {
     "id": "addogs",
     "name": "AdDogs",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_ads",
+        "source": "https://www.addogs.ai/static-ad-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "ad_variants",
+        "source": "https://www.addogs.ai/static-ad-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_ads",
+      "decision": "reserve",
+      "output": "Рекламная композиция по образцу и фото товара",
+      "controls": "ИИ анализирует расположение элементов образца и собирает новое объявление с материалами пользователя.",
+      "handoff": "Готовое объявление заданного размера. Наличие слоёв для дальнейшей правки не подтверждено.",
+      "access": "Поставщик указывает стартовые кредиты и планы по количеству объявлений. При запросе основной страницы получен HTTP 451.",
+      "limits": "Уточнить региональный доступ и право на исходные материалы.",
+      "sources": {
+        "features": "https://www.addogs.ai/static-ad-generator",
+        "plans": "https://www.addogs.ai/pricing",
+        "ai": "https://www.addogs.ai/static-ad-generator"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://www.addogs.ai/",
     "flags": [
       "request_failed"
@@ -22,12 +103,163 @@
     ]
   },
   {
+    "id": "adobe-express",
+    "name": "Adobe Express",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_layout",
+        "source": "https://helpx.adobe.com/express/web/create-with-templates/text-to-template.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://helpx.adobe.com/express/web/create-with-templates/text-to-template.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "brand_kit",
+        "source": "https://helpx.adobe.com/express/web/create-with-templates/text-to-template.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "core",
+      "output": "Редактируемый шаблон для публикации",
+      "controls": "Генерация шаблона по описанию даёт варианты макета. Блоки можно править, менять текст и оформление.",
+      "handoff": "Скачать готовый материал или поделиться проектом. Для совместной работы сверять права команды.",
+      "access": "Веб и приложение. Есть Free и Premium. Объём генераций зависит от плана.",
+      "limits": "До выбора тарифа проверить доступность генератора шаблонов для языка, региона и аккаунта.",
+      "sources": {
+        "features": "https://helpx.adobe.com/express/web/create-with-templates/text-to-template.html",
+        "plans": "https://www.adobe.com/express/pricing",
+        "terms": "https://www.adobe.com/legal/terms.html",
+        "privacy": "https://www.adobe.com/privacy/policy.html",
+        "details": "https://www.adobe.com/express/",
+        "ai": "https://helpx.adobe.com/express/web/create-with-templates/text-to-template.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.adobe.com/express/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "adobe-express",
+        "name": "Adobe Express",
+        "label": "graphic_design",
+        "url": "https://www.adobe.com/express/"
+      }
+    ]
+  },
+  {
+    "id": "affinity",
+    "name": "Affinity",
+    "type": "tool",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "image"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_composite",
+        "source": "https://www.affinity.studio/canva-integrations",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layers",
+        "source": "https://www.affinity.studio/canva-integrations",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://www.affinity.studio/canva-integrations",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_composite",
+      "decision": "core",
+      "output": "Композиция с растровыми и векторными элементами",
+      "controls": "Canva AI Studio внутри Affinity поддерживает генеративное заполнение, расширение и создание графики. Доступны полноценные ручные правки.",
+      "handoff": "Редактирование и выпуск макета в одном приложении. Для переноса в другой редактор проверить сохранение эффектов.",
+      "access": "Базовый редактор бесплатен. Для функций Canva AI Studio нужен подходящий премиальный план Canva.",
+      "limits": "Бесплатная установка не включает необходимый доступ к ИИ. Сверить общий план с Canva, не дублировать расходы.",
+      "sources": {
+        "features": "https://www.affinity.studio/canva-integrations",
+        "plans": "https://www.affinity.studio/get-affinity",
+        "ai": "https://www.affinity.studio/canva-integrations"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.affinity.studio/",
+    "flags": [
+      "request_failed",
+      "review_page"
+    ],
+    "refs": [
+      {
+        "source": "official",
+        "key": "affinity",
+        "name": "Affinity",
+        "label": "graphic_design",
+        "url": "https://www.affinity.studio/"
+      }
+    ]
+  },
+  {
     "id": "applore",
     "name": "APPLORE",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_icon",
+        "source": "https://applore.app/ai-app-icon-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://applore.app/ai-app-icon-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_vector",
+      "decision": "specialist",
+      "output": "Иконка приложения и варианты для площадок",
+      "controls": "Модель получает описание, стиль и визуальный пример. Доступны варианты и подготовка отдельных слоёв.",
+      "handoff": "Есть PNG и конвертация в SVG. Условия набора файлов и форматов зависят от выбранного режима.",
+      "access": "Веб. Есть стартовые кредиты, помесячные планы и разовая покупка.",
+      "limits": "Генерация и некоторые варианты экспорта расходуют кредиты отдельно. Проверить правила конкретной площадки.",
+      "sources": {
+        "features": "https://applore.app/ai-app-icon-generator",
+        "plans": "https://applore.app/pricing",
+        "terms": "https://applore.app/terms",
+        "privacy": "https://applore.app/privacy",
+        "news": "https://applore.app/changelog",
+        "ai": "https://applore.app/ai-app-icon-generator"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://applore.app/ai-app-icon-generator",
     "flags": [],
     "refs": [
@@ -44,10 +276,42 @@
   {
     "id": "brandmark",
     "name": "Brandmark",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_logo",
+        "source": "https://brandmark.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "brand_kit",
+        "source": "https://brandmark.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_brand",
+      "decision": "core",
+      "output": "Знак, палитра и оформление бренда",
+      "controls": "Генератор по названию и ключевым словам подбирает логотипы. Можно корректировать цвета, шрифты и расположение.",
+      "handoff": "Состав файлов, исходников и руководства по стилю определяется пакетом.",
+      "access": "Веб. Генерация вариантов доступна бесплатно, финальные наборы приобретаются по пакетам.",
+      "limits": "Уточнить состав выдачи и права. Генерация знака сама по себе не подтверждает его уникальность.",
+      "sources": {
+        "features": "https://brandmark.io/",
+        "plans": "https://brandmark.io/pricing/",
+        "terms": "https://brandmark.io/terms.html",
+        "privacy": "https://brandmark.io/privacy.html",
+        "ai": "https://brandmark.io/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://brandmark.io/",
     "flags": [],
     "refs": [
@@ -71,10 +335,37 @@
   {
     "id": "breatic",
     "name": "Breatic",
-    "type": null,
+    "type": "platform",
     "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_canvas",
+        "source": "https://github.com/orime-org/breatic",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "reserve",
+      "output": "Общий холст с материалами и предложениями ИИ",
+      "controls": "Встроенный помощник использует контекст документа и холста для предложений, которые участники могут рассмотреть.",
+      "handoff": "Проект объединяет файлы и заметки. Порядок экспорта финального макета в типографию не подтверждён.",
+      "access": "Самостоятельная установка с подключением провайдера моделей. Учитывать стоимость инфраструктуры и внешних запросов.",
+      "limits": "Часть функций зависит от провайдеров. Проверить лицензию развертывания и зрелость редактора для целевого формата.",
+      "sources": {
+        "features": "https://github.com/orime-org/breatic",
+        "plans": "https://github.com/orime-org/breatic",
+        "news": "https://github.com/orime-org/breatic/commits/main/",
+        "ai": "https://github.com/orime-org/breatic"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://github.com/orime-org/breatic",
     "repositories": [
       "orime-org/breatic"
@@ -96,8 +387,26 @@
     "name": "Canva",
     "type": "platform",
     "category": "graphic_design",
-    "rule": "prototype",
+    "rule": "curated",
     "capabilities": [
+      {
+        "capability": "ai_layout",
+        "source": "https://www.canva.com/help/use-magic-design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://www.canva.com/help/use-magic-design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "brand_kit",
+        "source": "https://www.canva.com/help/use-magic-design/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
       {
         "capability": "presentation",
         "source": "https://www.canva.com/create/presentations/",
@@ -105,7 +414,28 @@
         "status": "documented"
       }
     ],
-    "status": "candidate",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "core",
+      "output": "Серия материалов в фирменном стиле",
+      "controls": "Magic Design создаёт варианты композиции по описанию или медиа. Текст, иллюстрации и цвета можно менять в редакторе.",
+      "handoff": "Экспорт готовой графики и совместное редактирование проекта по ссылке.",
+      "access": "Веб и приложения. Есть бесплатный план. Лимиты ИИ, фирменные наборы и библиотека зависят от плана.",
+      "limits": "Для клиентского заказа проверить лицензию каждого платного элемента и права на исходные файлы.",
+      "sources": {
+        "features": "https://www.canva.com/help/use-magic-design/",
+        "plans": "https://www.canva.com/pricing/",
+        "terms": "https://www.canva.com/policies/terms-of-use/",
+        "privacy": "https://www.canva.com/policies/privacy-policy/",
+        "statusPage": "https://www.canvastatus.com/",
+        "ai": "https://www.canva.com/help/use-magic-design/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://www.canva.com/",
     "flags": [
       "request_failed"
@@ -152,10 +482,46 @@
   {
     "id": "editableimage",
     "name": "EditableImage",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [
+      "image",
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_layers",
+        "source": "https://editableimage.com/image-to-layers",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layers",
+        "source": "https://editableimage.com/image-to-layers",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_composite",
+      "decision": "specialist",
+      "output": "Слои PSD из плоской картинки",
+      "controls": "ИИ выделяет объекты и восстанавливает скрытый фон. Полученные части можно менять в редакторе.",
+      "handoff": "Экспорт PSD с прозрачными слоями. Для презентации и диаграммы предусмотрены отдельные режимы.",
+      "access": "Веб. Оплата кредитами из подписки или разового пакета. Расход зависит от числа слоёв.",
+      "limits": "Это реконструкция, точность восстановления исходной структуры не гарантируется. Проверить обработку клиентских изображений.",
+      "sources": {
+        "features": "https://editableimage.com/image-to-layers",
+        "plans": "https://editableimage.com/pricing",
+        "news": "https://editableimage.com/changelog",
+        "terms": "https://editableimage.com/terms",
+        "privacy": "https://editableimage.com/privacy",
+        "ai": "https://editableimage.com/image-to-layers"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://editableimage.com/",
     "flags": [],
     "refs": [
@@ -170,24 +536,60 @@
     ]
   },
   {
-    "id": "freepik-ai",
-    "name": "Freepik AI",
-    "type": null,
+    "id": "illustrator",
+    "name": "Adobe Illustrator",
+    "type": "tool",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
-    "url": "https://www.freepik.com/ai",
-    "flags": [
-      "request_failed"
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_vector",
+        "source": "https://www.adobe.com/products/illustrator.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layers",
+        "source": "https://www.adobe.com/products/illustrator.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://www.adobe.com/products/illustrator.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
     ],
+    "designReview": {
+      "role": "g_vector",
+      "decision": "core",
+      "output": "Редактируемая векторная иллюстрация",
+      "controls": "Генеративная заливка фигур дополняет контур графикой. Контуры и цвета можно доработать вручную.",
+      "handoff": "Передача векторного исходника и экспорт SVG. Перед печатью проверить шрифты и контуры.",
+      "access": "Приложение по подписке с пробным периодом. Для генерации действуют квоты и условия моделей.",
+      "limits": "Проверить версию программы, состав подписки и лимит генеративных кредитов. Не дублировать расходы на общий пакет.",
+      "sources": {
+        "features": "https://www.adobe.com/products/illustrator.html",
+        "plans": "https://www.adobe.com/products/illustrator.html",
+        "terms": "https://www.adobe.com/legal/terms.html",
+        "privacy": "https://www.adobe.com/privacy/policy.html",
+        "details": "https://www.adobe.com/creativecloud/plans.html",
+        "ai": "https://www.adobe.com/products/illustrator.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.adobe.com/products/illustrator.html",
+    "flags": [],
     "refs": [
       {
-        "source": "awesome",
-        "key": "freepik-ai",
-        "name": "Freepik AI",
-        "label": "creativity-and-design",
-        "sub": "image-generation-and-art",
-        "url": "https://www.freepik.com/ai"
+        "source": "official",
+        "key": "illustrator",
+        "name": "Adobe Illustrator",
+        "label": "graphic_design",
+        "url": "https://www.adobe.com/products/illustrator.html"
       }
     ]
   },
@@ -197,7 +599,41 @@
     "type": "platform",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_layout",
+        "source": "https://www.kittl.com/features/ai/flows",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://www.kittl.com/features/ai/flows",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "core",
+      "output": "Макет с векторной иллюстрацией для печати",
+      "controls": "Kittl Flows создаёт варианты дизайна из идеи или шаблона. Генератор вектора и редактор позволяют доработать графику, шрифты и композицию.",
+      "handoff": "Печатный и векторный экспорт зависят от тарифа.",
+      "access": "Веб. Есть ограниченный Free и платные планы с расширенным экспортом.",
+      "limits": "Для тиража сверить коммерческие права, разрешение и формат. Бесплатный просмотр для печати недостаточен.",
+      "sources": {
+        "features": "https://www.kittl.com/features/ai/flows",
+        "plans": "https://www.kittl.com/pricing",
+        "guide": "https://www.kittl.com/tools/vector-generator",
+        "details": "https://help.kittl.com/subscription-billing/about-free-plan/",
+        "terms": "https://www.kittl.com/licensing",
+        "news": "https://www.kittl.com/blogs/product-updates",
+        "ai": "https://www.kittl.com/features/ai/flows"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://www.kittl.com/",
     "flags": [],
     "refs": [
@@ -219,86 +655,48 @@
     ]
   },
   {
-    "id": "klaruvo",
-    "name": "Klaruvo",
-    "type": null,
-    "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
-    "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo",
-    "flags": [],
-    "refs": [
-      {
-        "source": "awesome",
-        "key": "klaruvo",
-        "name": "Klaruvo",
-        "label": "creativity-and-design",
-        "sub": "design-tools",
-        "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo"
-      }
-    ]
-  },
-  {
-    "id": "krea",
-    "name": "Krea",
-    "type": null,
-    "category": "graphic_design",
-    "rule": "prototype",
-    "status": "candidate",
-    "url": "https://krea.ai/",
-    "flags": [],
-    "refs": [
-      {
-        "source": "base",
-        "key": "krea",
-        "name": "Krea AI",
-        "label": "graphic_design",
-        "vendor": "Krea"
-      },
-      {
-        "source": "bible",
-        "key": "krea",
-        "name": "Krea",
-        "label": "image-generation",
-        "url": "https://krea.ai/"
-      },
-      {
-        "source": "awesome",
-        "key": "krea-ai",
-        "name": "Krea AI",
-        "label": "creativity-and-design",
-        "sub": "image-generation-and-art",
-        "url": "https://www.krea.ai/"
-      }
-    ]
-  },
-  {
-    "id": "launch-automation-redesign",
-    "name": "Launch Automation Redesign",
-    "type": null,
-    "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
-    "url": "https://launchautomation.ai/redesign",
-    "flags": [],
-    "refs": [
-      {
-        "source": "awesome",
-        "key": "launch-automation-redesign",
-        "name": "Launch Automation Redesign",
-        "label": "creativity-and-design",
-        "sub": "design-tools",
-        "url": "https://launchautomation.ai/redesign"
-      }
-    ]
-  },
-  {
     "id": "logoai",
     "name": "LogoAI",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_logo",
+        "source": "https://www.logoai.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "brand_kit",
+        "source": "https://www.logoai.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://www.logoai.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_brand",
+      "decision": "specialist",
+      "output": "Фирменный набор и серия материалов на основе логотипа",
+      "controls": "ИИ предлагает варианты знака и собирает носители в едином стиле. В редакторе меняются оформление и элементы.",
+      "handoff": "На сайте заявлены SVG, PNG и PDF. Передача зависит от доступа к Design Studio.",
+      "access": "Веб. Для LogoAI 2.0 опубликован платный семидневный пробный период с дальнейшим продлением.",
+      "limits": "Сверять условия текущей версии. Не переносить старые разовые цены. Уточнить автопродление и кредиты.",
+      "sources": {
+        "features": "https://www.logoai.com/",
+        "plans": "https://www.logoai.com/pricing",
+        "ai": "https://www.logoai.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://www.logoai.com/",
     "flags": [],
     "refs": [
@@ -315,10 +713,41 @@
   {
     "id": "looka",
     "name": "Looka",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_logo",
+        "source": "https://looka.com/logo-maker/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "brand_kit",
+        "source": "https://looka.com/logo-maker/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_brand",
+      "decision": "core",
+      "output": "Логотип и комплект фирменных материалов",
+      "controls": "ИИ предлагает знаки по названию, отрасли и визуальным предпочтениям. Цвета и компоновку можно менять.",
+      "handoff": "Файлы логотипа и оформление носителей доступны в зависимости от купленного пакета.",
+      "access": "Веб. Подбор вариантов бесплатный. Скачивание логотипа оплачивается отдельно или в составе подписки.",
+      "limits": "Проверить наличие векторного формата и фирменного набора. Превью нельзя учитывать как бесплатный готовый файл.",
+      "sources": {
+        "features": "https://looka.com/logo-maker/",
+        "plans": "https://looka.com/pricing/",
+        "details": "https://help.looka.com/en/articles/1370653-is-this-logo-free",
+        "ai": "https://looka.com/logo-maker/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://looka.com/",
     "flags": [
       "request_failed",
@@ -343,12 +772,98 @@
     ]
   },
   {
-    "id": "microsoft-designer",
-    "name": "Microsoft Designer",
-    "type": null,
+    "id": "lovart",
+    "name": "Lovart",
+    "type": "platform",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_layout",
+        "source": "https://www.lovart.ai/features/rapid-poster-ai-creation",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://www.lovart.ai/features/rapid-poster-ai-creation",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layers",
+        "source": "https://www.lovart.ai/features/rapid-poster-ai-creation",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "core",
+      "output": "Плакат с отдельно редактируемыми элементами",
+      "controls": "ИИ создаёт композицию по брифу и помогает разделить текст, объект и фон. На холсте можно менять расположение элементов.",
+      "handoff": "Результат остаётся на холсте. Для передачи в другой редактор проверить сохранение структуры в нужном формате.",
+      "access": "Веб. Стартовые кредиты и подписки. Расход зависит от выбранной модели и запроса.",
+      "limits": "Проверить цену повторных правок и лицензию конкретной модели. Редактируемость в другом приложении не подтверждена.",
+      "sources": {
+        "features": "https://www.lovart.ai/features/rapid-poster-ai-creation",
+        "plans": "https://www.lovart.ai/pricing",
+        "ai": "https://www.lovart.ai/features/rapid-poster-ai-creation"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.lovart.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "lovart",
+        "name": "Lovart",
+        "label": "graphic_design",
+        "url": "https://www.lovart.ai/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-designer",
+    "name": "Microsoft Designer",
+    "type": "service",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_layout",
+        "source": "https://support.microsoft.com/en-us/designer/welcome-to-microsoft-designer",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://support.microsoft.com/en-us/designer/welcome-to-microsoft-designer",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "specialist",
+      "output": "Карточка, приглашение или иллюстрированная публикация",
+      "controls": "ИИ формирует графику по описанию. Можно менять изображения, текст и расположение элементов.",
+      "handoff": "Скачивание готового изображения. Переход в другой продукт Microsoft зависит от аккаунта.",
+      "access": "Веб с учётной записью Microsoft. Для личного использования есть бесплатный вход. Действуют квоты ИИ.",
+      "limits": "FAQ ограничивает использование с личной учётной записью некоммерческими задачами. Исключить этот вариант из коммерческих Flow.",
+      "sources": {
+        "features": "https://support.microsoft.com/en-us/designer/welcome-to-microsoft-designer",
+        "plans": "https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer",
+        "privacy": "https://privacy.microsoft.com/privacystatement",
+        "ai": "https://support.microsoft.com/en-us/designer/welcome-to-microsoft-designer"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://designer.microsoft.com/",
     "flags": [],
     "refs": [
@@ -364,10 +879,48 @@
   {
     "id": "napkin-ai",
     "name": "Napkin AI",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_info",
+        "source": "https://napkin.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "diagram",
+        "source": "https://napkin.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://napkin.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_info",
+      "decision": "core",
+      "output": "Схема или визуальное объяснение фрагмента текста",
+      "controls": "ИИ превращает фрагмент текста в варианты визуализации. Можно менять элементы, подписи и стиль.",
+      "handoff": "PNG, PDF, SVG или PowerPoint по условиям плана. Смысл связей требует редакторской проверки.",
+      "access": "Веб. Есть бесплатный план с недельным лимитом кредитов. Доступность экспорта зависит от тарифа.",
+      "limits": "Структура объяснения создаётся по тексту. Проверить точность данных и логики перед публикацией.",
+      "sources": {
+        "features": "https://napkin.ai/",
+        "plans": "https://www.napkin.ai/pricing/",
+        "ai": "https://napkin.ai/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://napkin.ai/",
     "flags": [],
     "refs": [
@@ -381,34 +934,161 @@
     ]
   },
   {
-    "id": "objekto",
-    "name": "objekto.io",
-    "type": null,
+    "id": "photoshop",
+    "name": "Adobe Photoshop",
+    "type": "tool",
     "category": "graphic_design",
-    "rule": "inferred",
-    "status": "candidate",
-    "url": "https://objekto.io/en",
-    "flags": [
-      "request_failed"
+    "rule": "curated",
+    "secondaryCategories": [
+      "image"
     ],
+    "capabilities": [
+      {
+        "capability": "ai_composite",
+        "source": "https://www.adobe.com/products/photoshop/generative-fill.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layers",
+        "source": "https://www.adobe.com/products/photoshop/generative-fill.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_composite",
+      "decision": "core",
+      "output": "Многослойная композиция с изменяемыми объектами",
+      "controls": "Generative Fill заполняет выделенную область по запросу. Можно доработать слои, маски и типографику вручную.",
+      "handoff": "Сохранить редактируемый исходник PSD и подготовить растровый результат для макета.",
+      "access": "Подписка с пробным периодом. Доступ к стандартным и премиальным моделям и расход кредитов различаются.",
+      "limits": "Набор функций зависит от версии и платформы. Для расчёта проверить общий пакет Adobe и остаток кредитов.",
+      "sources": {
+        "features": "https://www.adobe.com/products/photoshop/generative-fill.html",
+        "plans": "https://www.adobe.com/products/photoshop/plans.html",
+        "terms": "https://www.adobe.com/legal/terms.html",
+        "privacy": "https://www.adobe.com/privacy/policy.html",
+        "details": "https://www.adobe.com/products/photoshop.html",
+        "ai": "https://www.adobe.com/products/photoshop/generative-fill.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.adobe.com/products/photoshop.html",
+    "flags": [],
     "refs": [
       {
-        "source": "awesome",
-        "key": "objekto",
-        "name": "objekto.io",
-        "label": "creativity-and-design",
-        "sub": "design-tools",
-        "url": "https://objekto.io/en"
+        "source": "official",
+        "key": "photoshop",
+        "name": "Adobe Photoshop",
+        "label": "graphic_design",
+        "url": "https://www.adobe.com/products/photoshop.html"
+      }
+    ]
+  },
+  {
+    "id": "piktochart",
+    "name": "Piktochart",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_info",
+        "source": "https://piktochart.com/generative-ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://piktochart.com/generative-ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_info",
+      "decision": "core",
+      "output": "Инфографика на основе документа или темы",
+      "controls": "ИИ предлагает структуру и макет. Секции, диаграммы и подписи можно отредактировать.",
+      "handoff": "Экспорт и совместный доступ зависят от тарифа. Для загрузки конфиденциального документа сверить обработку данных.",
+      "access": "Веб. Free включает 60 кредитов ИИ в месяц. Скачивания учитываются отдельно.",
+      "limits": "Проверить лимит скачиваний, нужное разрешение и исходные цифры. Кредиты не равны числу готовых материалов.",
+      "sources": {
+        "features": "https://piktochart.com/generative-ai/",
+        "plans": "https://piktochart.com/pricing/",
+        "details": "https://support.piktochart.com/article/39-free-account",
+        "terms": "https://piktochart.com/terms-of-use/",
+        "privacy": "https://piktochart.com/privacy-policy/",
+        "ai": "https://piktochart.com/generative-ai/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://piktochart.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "piktochart",
+        "name": "Piktochart",
+        "label": "graphic_design",
+        "url": "https://piktochart.com/"
       }
     ]
   },
   {
     "id": "recraft",
     "name": "Recraft",
-    "type": null,
+    "type": "platform",
     "category": "graphic_design",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [
+      "image"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_vector",
+        "source": "https://www.recraft.ai/ai-vector-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://www.recraft.ai/ai-vector-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://www.recraft.ai/ai-vector-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_vector",
+      "decision": "core",
+      "output": "Серия векторных иллюстраций в одном стиле",
+      "controls": "ИИ генерирует вектор по описанию. Редактор поддерживает настройку стиля, цвета и композиции.",
+      "handoff": "Экспорт SVG для дальнейшей доводки. Для API проверить поддержку выбранной модели отдельно.",
+      "access": "Веб. Есть бесплатный план и подписки с кредитами.",
+      "limits": "На Free результаты публичны и коммерческие права ограничены. Для клиента проверить платный доступ в момент создания.",
+      "sources": {
+        "features": "https://www.recraft.ai/ai-vector-generator",
+        "plans": "https://www.recraft.ai/pricing",
+        "details": "https://www.recraft.ai/vector-editor",
+        "terms": "https://www.recraft.ai/terms",
+        "privacy": "https://www.recraft.ai/privacy",
+        "ai": "https://www.recraft.ai/ai-vector-generator"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://recraft.ai/",
     "flags": [],
     "refs": [
@@ -439,10 +1119,44 @@
   {
     "id": "seede-ai",
     "name": "Seede AI",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_layout",
+        "source": "https://docs.seede.ai/guide/getting-started.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://docs.seede.ai/guide/getting-started.html",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_canvas",
+      "decision": "specialist",
+      "output": "Постер или длинная публикация по исходному тексту",
+      "controls": "ИИ компоновки превращает текст в макет, в котором можно изменить элементы, оформление и содержание.",
+      "handoff": "Скачать графику из редактора. Размер экспорта зависит от плана.",
+      "access": "Веб. В документации есть пробный доступ и платные функции.",
+      "limits": "Качество вёрстки кириллицы и доступность нужных шрифтов в выбранном формате неизвестны.",
+      "sources": {
+        "features": "https://docs.seede.ai/guide/getting-started.html",
+        "plans": "https://seede.ai/pricing",
+        "details": "https://docs.seede.ai/guide/faq.html",
+        "terms": "https://seede.ai/terms",
+        "privacy": "https://seede.ai/privacy",
+        "news": "https://seede.ai/release",
+        "ai": "https://docs.seede.ai/guide/getting-started.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://seede.ai/",
     "flags": [],
     "refs": [
@@ -456,32 +1170,43 @@
     ]
   },
   {
-    "id": "simplified-ai",
-    "name": "Simplified AI",
-    "type": "platform",
-    "category": "graphic_design",
-    "rule": "curated",
-    "status": "candidate",
-    "url": "https://simplified.com/",
-    "flags": [],
-    "refs": [
-      {
-        "source": "awesome",
-        "key": "simplified-ai",
-        "name": "Simplified AI",
-        "label": "creativity-and-design",
-        "sub": "design-tools",
-        "url": "https://simplified.com/"
-      }
-    ]
-  },
-  {
     "id": "svgstud-io",
     "name": "SVGStud.io",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_vector",
+        "source": "https://svgstud.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://svgstud.io/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_vector",
+      "decision": "reserve",
+      "output": "SVG по описанию с доработкой в редакторе",
+      "controls": "Генератор ИИ создаёт SVG по тексту или примеру. На сайте есть инструменты редактирования.",
+      "handoff": "Публикация и обмен SVG. Условия открытой лицензии нужно сверить до передачи клиенту.",
+      "access": "На сайте заявлен бесплатный доступ с дневным лимитом генератора.",
+      "limits": "Указана лицензия CC BY-SA 4.0. Актуальность поддержки и условия для закрытого проекта требуют уточнения.",
+      "sources": {
+        "features": "https://svgstud.io/",
+        "plans": "https://svgstud.io/",
+        "details": "https://svgstud.io/getting_started.html",
+        "ai": "https://svgstud.io/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://svgstud.io/",
     "flags": [],
     "refs": [
@@ -497,10 +1222,42 @@
   {
     "id": "vectorart-ai",
     "name": "VectorArt.ai",
-    "type": null,
+    "type": "service",
     "category": "graphic_design",
     "rule": "curated",
-    "status": "candidate",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_vector",
+        "source": "https://vectorart.ai/get-started/ai-svg-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "export_svg",
+        "source": "https://vectorart.ai/get-started/ai-svg-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_vector",
+      "decision": "specialist",
+      "output": "Векторный файл из текста или изображения",
+      "controls": "Модель строит изображение по описанию, затем сервис переводит результат в контуры SVG.",
+      "handoff": "SVG можно открыть в векторном редакторе. Качество путей требует оценки для своего формата.",
+      "access": "Веб. У бесплатного аккаунта есть недельный лимит. Доступны покупка файла и подписка.",
+      "limits": "Бесплатный доступ предназначен для личных и учебных задач. Коммерческие условия сверять по платному плану.",
+      "sources": {
+        "features": "https://vectorart.ai/get-started/ai-svg-generator",
+        "plans": "https://vectorart.ai/pricing",
+        "terms": "https://vectorart.ai/terms",
+        "privacy": "https://vectorart.ai/privacy",
+        "ai": "https://vectorart.ai/get-started/ai-svg-generator"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://vectorart.ai/",
     "flags": [],
     "refs": [
@@ -510,6 +1267,118 @@
         "name": "VectorArt.ai",
         "label": "image-generation",
         "url": "https://vectorart.ai/"
+      }
+    ]
+  },
+  {
+    "id": "venngage",
+    "name": "Venngage",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_info",
+        "source": "https://venngage.com/ai-tools/infographic-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://venngage.com/ai-tools/infographic-generator",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_info",
+      "decision": "specialist",
+      "output": "Инфографика с проверками доступности",
+      "controls": "ИИ предлагает инфографику по описанию. Можно доработать структуру и применить проверки доступности для поддерживаемых форматов.",
+      "handoff": "На Free доступна публичная ссылка. Для приватного распространения и скачивания сверять план.",
+      "access": "Веб. У бесплатного доступа есть лимит ИИ, расширенные варианты экспорта и доступа зависят от тарифа.",
+      "limits": "Проверка редактора не гарантирует доступность конечного файла. Для закрытых данных исключить публичный режим.",
+      "sources": {
+        "features": "https://venngage.com/ai-tools/infographic-generator",
+        "plans": "https://venngage.com/pricing",
+        "details": "https://help.venngage.com/hc/en-us/articles/11013113071885-Create-an-Accessible-Design-with-Venngage",
+        "ai": "https://venngage.com/ai-tools/infographic-generator"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://venngage.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "official",
+        "key": "venngage",
+        "name": "Venngage",
+        "label": "graphic_design",
+        "url": "https://venngage.com/"
+      }
+    ]
+  },
+  {
+    "id": "visme",
+    "name": "Visme",
+    "type": "platform",
+    "category": "graphic_design",
+    "rule": "curated",
+    "secondaryCategories": [
+      "documents"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_info",
+        "source": "https://www.visme.co/ai-design-generator/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "edit_layout",
+        "source": "https://www.visme.co/ai-design-generator/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      },
+      {
+        "capability": "brand_kit",
+        "source": "https://www.visme.co/ai-design-generator/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_info",
+      "decision": "specialist",
+      "output": "Инфографика или брендированный материал с несколькими экранами",
+      "controls": "AI Designer создаёт макет из описания. Можно заменить контент, иллюстрации, цвета и шрифты.",
+      "handoff": "Публикация по ссылке или экспорт с учётом плана. При передаче статичного файла проверить сохранение интерактивности.",
+      "access": "Веб. В бесплатном плане указано 10 кредитов ИИ в месяц. Требования к выгрузке проверяются отдельно.",
+      "limits": "Не считать слайды, графику и интерактивную публикацию взаимозаменяемыми результатами.",
+      "sources": {
+        "features": "https://www.visme.co/ai-design-generator/",
+        "plans": "https://www.visme.co/pricing/",
+        "news": "https://www.visme.co/newsroom/ai-designer-launch/",
+        "ai": "https://www.visme.co/ai-design-generator/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.visme.co/",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "official",
+        "key": "visme",
+        "name": "Visme",
+        "label": "graphic_design",
+        "url": "https://www.visme.co/"
       }
     ]
   }

@@ -14,7 +14,7 @@ const products = Object.keys(categories).flatMap(category => {
   for (const p of list) {
     assert.equal(p.category, category);
     assert.equal(p.status, p.designReview ? 'identified' : 'candidate');
-    if (p.category === 'product_design') assert.ok(p.designReview);
+    if (['product_design', 'graphic_design'].includes(p.category)) assert.ok(p.designReview);
     if (p.designReview) {
       const {role, decision, sources, checkedAt} = p.designReview;
       assert.ok(p.type && p.capabilities.length);
@@ -22,8 +22,17 @@ const products = Object.keys(categories).flatMap(category => {
       assert.equal(new Set(p.capabilities.map(c => c.capability)).size, p.capabilities.length);
       for (const alias of p.aliases ?? []) assert.ok(alias.trim());
       assert.ok(Object.hasOwn(designRoles, role) && Object.hasOwn(designDecisions, decision));
-      assert.equal(decision === 'related', category !== 'product_design');
-      assert.equal(p.secondaryCategories.includes('product_design'), decision === 'related');
+      const origin = role.startsWith('g_') ? 'graphic_design' : 'product_design';
+      if (['core', 'specialist', 'reserve'].includes(decision)) assert.equal(category, origin);
+      if (decision === 'related') assert.notEqual(category, origin);
+      const ai = p.capabilities.filter(c => c.capability.startsWith('ai_'));
+      if (['core', 'specialist'].includes(decision)) {
+        assert.ok(ai.length && sources.ai, 'Missing AI evidence for ' + p.id);
+      }
+      if (decision === 'hold') assert.equal(ai.length, 0);
+      for (const c of ai) assert.equal(c.source, sources.ai);
+      assert.equal(Boolean(sources.ai), ai.length > 0);
+      if (role === 'handoff') assert.ok(p.secondaryCategories.includes('product_design'));
       assert.ok(p.secondaryCategories.every(id => id !== category && Object.hasOwn(categories, id)));
       assert.equal(new Set(p.secondaryCategories).size, p.secondaryCategories.length);
       assert.ok(sources.features && sources.plans);
@@ -87,6 +96,11 @@ assert.equal(stats.primaryHttp200, products.filter(p => urls[p.url].http === 200
 assert.equal(stats.flagged, products.filter(p => p.flags.length).length);
 for (const [key, count] of Object.entries(stats.separate)) assert.equal(separate.filter(x => x.reason === key).length, count);
 for (const [key, count] of Object.entries(stats.byRule)) assert.equal(products.filter(x => x.rule === key).length, count);
+for (const category of Object.keys(categories)) {
+  const selected = products.filter(p => p.category === category && ['core', 'specialist'].includes(p.designReview?.decision));
+  assert.ok(selected.length <= 100, 'Selection too large for ' + category);
+  assert.ok(selected.every(p => p.status === 'identified' && p.designReview.sources.ai));
+}
 const providers = read('models/provider-ids.json');
 unique(providers.map(p => p.provider));
 assert.equal(providers.length, stats.providers);

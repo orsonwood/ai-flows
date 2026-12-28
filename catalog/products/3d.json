@@ -22,6 +22,52 @@
     ]
   },
   {
+    "id": "objekto",
+    "name": "Objekto",
+    "type": "service",
+    "category": "3d",
+    "rule": "curated",
+    "secondaryCategories": [],
+    "capabilities": [
+      {
+        "capability": "ai_print",
+        "source": "https://objekto.io/en/faq",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_other",
+      "decision": "related",
+      "output": "Модель физического объекта для 3D-печати",
+      "controls": "ИИ предлагает форму по запросу и помогает разбить изделие на печатаемые детали.",
+      "handoff": "Спецификацию, размеры, подходящие файлы и способ изготовления проверять отдельно.",
+      "access": "Веб. Есть стартовый доступ и платные функции с кредитами. Изготовление и доставка учитываются отдельно.",
+      "limits": "Не считать автоматически пригодным для конкретного принтера. Запрос главной страницы требует повторной сверки.",
+      "sources": {
+        "features": "https://objekto.io/en/faq",
+        "plans": "https://objekto.io/en/faq",
+        "ai": "https://objekto.io/en/faq"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://objekto.io/en",
+    "flags": [
+      "request_failed"
+    ],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "objekto",
+        "name": "objekto.io",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://objekto.io/en"
+      }
+    ]
+  },
+  {
     "id": "promethean-ai",
     "name": "Promethean AI",
     "type": null,

@@ -732,6 +732,52 @@
     ]
   },
   {
+    "id": "klaruvo",
+    "name": "Klaruvo",
+    "type": "tool",
+    "category": "image",
+    "rule": "curated",
+    "secondaryCategories": [
+      "graphic_design"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_cleanup",
+        "source": "https://www.powersoftware.app/en-US/product/detail/klaruvo",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_other",
+      "decision": "related",
+      "output": "Подготовленная фотография для макета",
+      "controls": "Локальные модели помогают отделить объект, очистить фон, восстановить детали и увеличить изображение.",
+      "handoff": "Обработанный файл передаётся вручную. Формат и сохранение прозрачности сверять для конкретного задания.",
+      "access": "Настольная программа. По описанию автора после пробного доступа нужна лицензия.",
+      "limits": "Производитель заявляет локальную обработку. Системные требования и работа с конкретными данными требуют уточнения.",
+      "sources": {
+        "features": "https://www.powersoftware.app/en-US/product/detail/klaruvo",
+        "plans": "https://www.powersoftware.app/en-US/product/detail/klaruvo",
+        "ai": "https://www.powersoftware.app/en-US/product/detail/klaruvo"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "klaruvo",
+        "name": "Klaruvo",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo"
+      }
+    ]
+  },
+  {
     "id": "kosmik",
     "name": "Kosmik",
     "type": null,
@@ -747,6 +793,70 @@
         "name": "Kosmik",
         "label": "image-generation",
         "url": "https://kosmik.app/"
+      }
+    ]
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "type": "platform",
+    "category": "image",
+    "rule": "curated",
+    "secondaryCategories": [
+      "graphic_design",
+      "video"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_visual",
+        "source": "https://www.krea.ai/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_other",
+      "decision": "related",
+      "output": "Изображение или ролик как исходник макета",
+      "controls": "ИИ создаёт и изменяет изображения, а в режиме реального времени можно направлять результат визуально.",
+      "handoff": "Готовое изображение можно вручную перенести в редактор макета. Наличие редактируемых слоёв не предполагается.",
+      "access": "Веб. Есть Free с ограничениями вычислений и платные планы. Уточнить расход для выбранной модели.",
+      "limits": "Отдельно проверять условия использования модели и качество экспорта. Не считать эквивалентом редактора вёрстки.",
+      "sources": {
+        "features": "https://www.krea.ai/",
+        "plans": "https://www.krea.ai/pricing",
+        "news": "https://www.krea.ai/docs/changelog",
+        "terms": "https://www.krea.ai/terms",
+        "privacy": "https://www.krea.ai/privacy",
+        "ai": "https://www.krea.ai/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://krea.ai/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "base",
+        "key": "krea",
+        "name": "Krea AI",
+        "label": "graphic_design",
+        "vendor": "Krea"
+      },
+      {
+        "source": "bible",
+        "key": "krea",
+        "name": "Krea",
+        "label": "image-generation",
+        "url": "https://krea.ai/"
+      },
+      {
+        "source": "awesome",
+        "key": "krea-ai",
+        "name": "Krea AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.krea.ai/"
       }
     ]
   },
@@ -869,13 +979,48 @@
   {
     "id": "magnific",
     "name": "Magnific",
-    "type": null,
+    "type": "platform",
     "category": "image",
-    "rule": "prototype",
-    "status": "candidate",
+    "rule": "curated",
+    "secondaryCategories": [
+      "graphic_design",
+      "video"
+    ],
+    "aliases": [
+      "Freepik AI",
+      "Freepik",
+      "Magnific.ai"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_visual",
+        "source": "https://www.magnific.com/ai",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_other",
+      "decision": "related",
+      "output": "Сгенерированные или улучшенные изображения и медиаматериалы",
+      "controls": "Инструменты ИИ создают и улучшают изображения. Magnific Upscaler входит в ту же платформу, что и бывший Freepik AI.",
+      "handoff": "Передача готового ассета или работа в Spaces. Поддержку конкретного формата уточнять по инструменту.",
+      "access": "Веб. Тарифы и кредиты платформы зависят от модели. Для старого доступа сверить перенос аккаунта.",
+      "limits": "Сопоставить тип подписки перед расчётом. Нельзя автоматически складывать плату за прежнее и новое название продукта.",
+      "sources": {
+        "features": "https://www.magnific.com/ai",
+        "plans": "https://www.magnific.com/pricing",
+        "details": "https://www.magnific.com/ai/docs/freepik-is-now-magnific",
+        "news": "https://www.magnific.com/magnific-ai",
+        "ai": "https://www.magnific.com/ai"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
     "url": "https://magnific.com/",
     "flags": [
-      "request_failed"
+      "request_failed",
+      "renamed"
     ],
     "refs": [
       {
@@ -891,6 +1036,14 @@
         "name": "Magnific",
         "label": "image-generation",
         "url": "https://magnific.com/"
+      },
+      {
+        "source": "awesome",
+        "key": "freepik-ai",
+        "name": "Freepik AI",
+        "label": "creativity-and-design",
+        "sub": "image-generation-and-art",
+        "url": "https://www.freepik.com/ai"
       }
     ]
   },

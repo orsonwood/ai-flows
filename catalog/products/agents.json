@@ -4551,6 +4551,58 @@
     ]
   },
   {
+    "id": "simplified-ai",
+    "name": "Simplified",
+    "type": "platform",
+    "category": "agents",
+    "rule": "curated",
+    "secondaryCategories": [
+      "graphic_design"
+    ],
+    "aliases": [
+      "Simplified AI"
+    ],
+    "capabilities": [
+      {
+        "capability": "ai_campaign",
+        "source": "https://simplified.com/",
+        "checkedAt": "2026-12-27",
+        "status": "documented"
+      }
+    ],
+    "designReview": {
+      "role": "g_other",
+      "decision": "related",
+      "output": "Материалы и план публикаций для маркетинга",
+      "controls": "Встроенный помощник Riley планирует и создаёт материалы с возможностью согласования и публикации.",
+      "handoff": "Для автопубликации нужны подключённый канал и подходящие разрешения. Создание графики доступно отдельно.",
+      "access": "Веб. План зависит от набора инструментов. Точные лимиты помощника не подтверждены.",
+      "limits": "Не считать подключение к социальной сети включённым без проверки разрешений, плана и возможностей канала.",
+      "sources": {
+        "features": "https://simplified.com/",
+        "plans": "https://simplified.com/pricing",
+        "news": "https://simplified.com/blog/product-updates",
+        "terms": "https://simplified.com/termsofservice",
+        "privacy": "https://simplified.com/privacy",
+        "ai": "https://simplified.com/"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    "status": "identified",
+    "url": "https://simplified.com/",
+    "flags": [],
+    "refs": [
+      {
+        "source": "awesome",
+        "key": "simplified-ai",
+        "name": "Simplified AI",
+        "label": "creativity-and-design",
+        "sub": "design-tools",
+        "url": "https://simplified.com/"
+      }
+    ]
+  },
+  {
     "id": "skyvern",
     "name": "Skyvern",
     "type": null,

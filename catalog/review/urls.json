@@ -3929,6 +3929,10 @@
       "http": 200,
       "flags": []
     },
+    "https://piktochart.com/": {
+      "http": 200,
+      "flags": []
+    },
     "https://pinpoint.maferland.com/": {
       "http": 200,
       "flags": []
@@ -5182,6 +5186,10 @@
       "http": 200,
       "flags": []
     },
+    "https://venngage.com/": {
+      "http": 200,
+      "flags": []
+    },
     "https://vercel.com/": {
       "http": 200,
       "flags": []
@@ -5411,15 +5419,38 @@
       "http": 200,
       "flags": []
     },
+    "https://www.adcreative.ai/": {
+      "http": 200,
+      "flags": []
+    },
     "https://www.addogs.ai/": {
       "http": 451,
       "flags": [
         "request_failed"
       ]
     },
+    "https://www.adobe.com/express/": {
+      "http": 200,
+      "flags": []
+    },
     "https://www.adobe.com/products/firefly.html": {
       "http": 200,
       "flags": []
+    },
+    "https://www.adobe.com/products/illustrator.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.adobe.com/products/photoshop.html": {
+      "http": 200,
+      "flags": []
+    },
+    "https://www.affinity.studio/": {
+      "http": 403,
+      "flags": [
+        "request_failed",
+        "review_page"
+      ]
     },
     "https://www.agent-zero.ai/": {
       "http": 200,
@@ -6173,6 +6204,10 @@
       "http": 200,
       "flags": []
     },
+    "https://www.lovart.ai/": {
+      "http": 200,
+      "flags": []
+    },
     "https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/": {
       "http": 200,
       "flags": []
@@ -6750,6 +6785,12 @@
     "https://www.visla.us/": {
       "http": 200,
       "flags": []
+    },
+    "https://www.visme.co/": {
+      "http": 403,
+      "flags": [
+        "request_failed"
+      ]
     },
     "https://www.voiceflow.com/": {
       "http": 200,

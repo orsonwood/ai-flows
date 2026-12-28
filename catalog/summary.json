@@ -1,32 +1,32 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "importedAt": "2026-12-27",
   "inputs": {
     "base": 72,
     "bible": 1024,
     "awesome": 510,
-    "official": 15
+    "official": 24
   },
-  "grouped": 232,
-  "products": 1271,
+  "grouped": 233,
+  "products": 1279,
   "byCategory": {
     "text": 137,
-    "image": 75,
+    "image": 77,
     "video": 83,
     "music": 21,
     "voice": 58,
-    "3d": 7,
-    "product_design": 25,
-    "graphic_design": 21,
+    "3d": 8,
+    "product_design": 26,
+    "graphic_design": 24,
     "documents": 33,
     "search": 131,
     "code": 417,
-    "agents": 263
+    "agents": 264
   },
   "byRule": {
-    "curated": 272,
-    "inferred": 938,
-    "prototype": 61
+    "curated": 292,
+    "inferred": 931,
+    "prototype": 56
   },
   "separate": {
     "reference": 24,
@@ -37,22 +37,23 @@
     "archive": 5,
     "organization": 4
   },
-  "checkedUrls": 1501,
-  "primaryHttp200": 1092,
-  "flagged": 278,
+  "checkedUrls": 1510,
+  "primaryHttp200": 1099,
+  "flagged": 279,
   "providers": 330,
   "offers": 10872,
   "distinctIdStrings": 4538,
-  "sourceRows": 1623,
+  "sourceRows": 1632,
   "excludedBeforeGrouping": 2,
   "byStatus": {
-    "candidate": 1243,
-    "identified": 28
+    "candidate": 1221,
+    "identified": 58
   },
   "designDecisions": {
-    "core": 15,
-    "reserve": 2,
-    "specialist": 8,
-    "related": 3
+    "related": 8,
+    "hold": 7,
+    "core": 24,
+    "reserve": 5,
+    "specialist": 14
   }
 }
